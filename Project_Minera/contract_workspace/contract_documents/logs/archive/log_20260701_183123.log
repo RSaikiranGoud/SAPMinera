@@ -1,0 +1,55 @@
+================================================================================
+PROCESS STARTED : 2026-07-01 18:31:23.871526
+================================================================================
+[INFO]    [P0] 2026-07-01 18:31:28 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-01 18:31:28 | Run Mode: TEST
+[META] 2026-07-01 18:31:28 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-01 18:31:28
+================================================================================
+[INFO]    [P1] 2026-07-01 18:31:32 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-01 18:31:32 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 03s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-01 18:31:32
+================================================================================
+[INFO]    [P2] 2026-07-01 18:31:32 | Fetching access token...
+[INFO]    [P2] 2026-07-01 18:31:59 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578
+[INFO]    [P2] 2026-07-01 18:32:04 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Documentos de contrato
+[INFO]    [P2] 2026-07-01 18:32:18 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Contrato firmado
+[INFO]    [P2] 2026-07-01 18:32:29 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P2] 2026-07-01 18:32:29 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-01 18:32:52 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Requerimientos
+[ERROR]   [P2] 2026-07-01 18:33:08 | 
+Error downloading Doc5711491631 of contract Test/Contracts/CW2243578/Requerimientos: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\00914220\\AppData\\Local\\Temp\\62\\tmp7f410uat'
+[INFO]    [P2] 2026-07-01 18:33:16 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588
+[INFO]    [P2] 2026-07-01 18:33:20 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Documentos de contrato
+[ERROR]   [P2] 2026-07-01 18:33:36 | 
+Error downloading Doc5713521824 of contract Test/Contracts/CW2243588/Documentos de contrato: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\00914220\\AppData\\Local\\Temp\\62\\tmpjgwdt6ll'
+[INFO]    [P2] 2026-07-01 18:33:40 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Contrato firmado
+[INFO]    [P2] 2026-07-01 18:33:48 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[INFO]    [P2] 2026-07-01 18:34:01 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Requerimientos
+[INFO]    [P2] 2026-07-01 18:34:15 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-01 18:34:15 | No. of Documents Processed: 8 for total 2 Contracts!!!
+[INFO]    [P2] 2026-07-01 18:34:15 | No. of contract error: 0
+[INFO]    [P2] 2026-07-01 18:34:15 | Documents available in F:\Ariba_share_test
+
+PHASE 2 COMPLETE
+DURATION : 00h 02m 43s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-01 18:34:15
+DURATION : 00h 02m 51s
+================================================================================

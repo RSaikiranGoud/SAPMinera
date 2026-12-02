@@ -1,0 +1,57 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 05:01:28.863255
+================================================================================
+[INFO]    [P0] 2026-07-05 05:01:33 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-05 05:01:33 | Run Mode: TEST
+[META] 2026-07-05 05:01:33 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-05 05:01:33
+================================================================================
+[INFO]    [P1] 2026-07-05 05:01:39 | Loop 1.0: 4 contracts fetched
+[SUCCESS] [P1] 2026-07-05 05:01:39 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-05 05:01:39 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-05 05:01:53 | Run Mode: TEST
+[META] 2026-07-05 05:01:53 | Test Run: True
+[INFO]    [P1] 2026-07-05 05:01:58 | 2 Processed Ids: {'CW2243588', 'CW2243578'}
+[INFO]    [P1] 2026-07-05 05:01:58 | 2 Unprocessed Ids: ['CW2243470', 'CW2234340']
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 24s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-05 05:01:58
+================================================================================
+[ITEM]    [P2] [Contract: 1/2] 2026-07-05 05:02:03 | Fetching Documnets for Contract [CW2243470]
+[INFO]    [P2] 2026-07-05 05:02:38 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-05 05:03:00 | API Call Rate limited. Waiting 1 seconds...
+[INFO]    [P2] 2026-07-05 05:03:51 | API Call Rate limited. Waiting 9 seconds...
+[ITEM]    [P2] [Contract: 2/2] 2026-07-05 05:04:34 | Fetching Documnets for Contract [CW2234340]
+[INFO]    [P2] 2026-07-05 05:04:46 | API Call Rate limited. Waiting 14 seconds...
+[INFO]    [P2] 2026-07-05 05:07:32 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-05 05:07:32 | No. of Documents Processed: 15 for total 2 Contracts
+[INFO]    [P2] 2026-07-05 05:07:32 | No. of Documents Downloaded: 15 for total 2 Contracts
+[INFO]    [P2] 2026-07-05 05:07:32 | No. of Contract error: 0
+[INFO]    [P2] 2026-07-05 05:07:32 | No. of Document error: 0
+[INFO]    [P2] 2026-07-05 05:07:32 | Check contract_documents_error excel file for more info on errors.
+[INFO]    [P2] 2026-07-05 05:07:32 | Documents available in SharePoint
+
+PHASE 2 COMPLETE
+DURATION : 00h 05m 34s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-05 05:07:32
+DURATION : 00h 06m 03s
+================================================================================

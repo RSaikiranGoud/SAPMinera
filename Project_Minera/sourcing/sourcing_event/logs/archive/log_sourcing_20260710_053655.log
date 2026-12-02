@@ -1,0 +1,30 @@
+================================================================================
+PROCESS STARTED : 2026-07-10 05:36:55.344246
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-10 05:36:55 | Run Mode: TEST
+[META] 2026-07-10 05:36:55 | Test Run: False
+[LIST_FETCH]    [P0] 2026-07-10 05:36:55 | Fetching Sourcing Projects Page 1 (Skip=0)...
+[AUTH]    [P0] 2026-07-10 05:36:55 | Requesting Sourcing OAuth token for Environment: TEST...
+[AUTH]    [P0] 2026-07-10 05:36:56 | Sourcing OAuth Token Cache Refreshed (TTL=1440s)
+[LIST_FETCH]    [P0] 2026-07-10 05:36:57 |    -> Appended 400 records (Total Master Count = 400)
+[LIST_FETCH]    [P0] 2026-07-10 05:36:57 | Fetching Sourcing Projects Page 2 (Skip=400)...
+[LIST_FETCH]    [P0] 2026-07-10 05:37:01 |    -> Appended 400 records (Total Master Count = 800)
+[LIST_FETCH]    [P0] 2026-07-10 05:37:02 | Fetching Sourcing Projects Page 3 (Skip=800)...
+[LIST_FETCH]    [P0] 2026-07-10 05:37:07 |    -> Appended 338 records (Total Master Count = 1138)
+[LIST_FETCH]    [P0] 2026-07-10 05:37:07 | Fetching Sourcing Projects Page 4 (Skip=1200)...
+[LIST_FETCH]    [P0] 2026-07-10 05:37:12 | No payload returned or terminal endpoint iteration achieved.
+[INFO]    [P0] 2026-07-10 05:37:17 | Sourcing Event Access Token Fetched
+[METADATA]    [P0] 2026-07-10 05:37:17 | [1/1138] Processing Dependent Profiles for: WS5692024658
+[DOCS_WS5692024658]    [P0] 2026-07-10 05:37:21 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-10 05:37:35 | [2/1138] Processing Dependent Profiles for: SR3340000663
+[DOCS_SR3340000663]    [P0] 2026-07-10 05:37:41 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-10 05:37:59 | [3/1138] Processing Dependent Profiles for: SR3334605337
+[DOCS_SR3334605337]    [P0] 2026-07-10 05:38:04 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-10 05:38:19 | [4/1138] Processing Dependent Profiles for: SR3334605320
+[DOCS_SR3334605320]    [P0] 2026-07-10 05:38:25 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-10 05:38:43 | [5/1138] Processing Dependent Profiles for: SR3329467815
+[DOCS_SR3329467815]    [P0] 2026-07-10 05:38:48 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).

@@ -1,0 +1,85 @@
+================================================================================
+PROCESS STARTED : 2026-08-05 05:36:53.685679
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-08-05 05:36:53 | Run Mode: PROD
+[META] 2026-08-05 05:36:53 | Test Run: False
+[INFO]    [P0] 2026-08-05 05:36:57 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-08-05 05:36:57
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-08-05 05:37:09 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-08-05 05:37:09 | Events Ids Extracted!
+[INFO]    [P1] 2026-08-05 05:37:09 | Fetching SharePoint access token...
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 26s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_events_contents
+START : 2026-08-05 05:37:23
+================================================================================
+[SUCCESS] [P2] 2026-08-05 05:38:02 | contents_merged_processed data exported to Excel
+[SUCCESS] [P2] 2026-08-05 05:38:37 | contents_flattened_no_attachments data exported to Excel
+[INFO]    [P2] 2026-08-05 05:38:49 | Attachments pending download: 6
+[ITEM]    [P2] [Document: 7187/6] 2026-08-05 05:38:49 | Downloading Attachment [Id: AJOAAEkLJLz33Fz]
+[ERROR]   [P2] 2026-08-05 05:38:54 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJLz33Fz/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJLz33Fz/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000694&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:38:54 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000694; fieldId: RQAATTACH; attachmentId: AJOAAEkLJLz33Fz'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJLz33Fz] 2026-08-05 05:38:59 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7192/6] 2026-08-05 05:38:59 | Downloading Attachment [Id: AJOAAEkLIwrnUSj]
+[ERROR]   [P2] 2026-08-05 05:39:04 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSj/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSj/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000695&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:39:04 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000695; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSj'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSj] 2026-08-05 05:39:10 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7197/6] 2026-08-05 05:39:10 | Downloading Attachment [Id: AJOAAEkLIwrnUSq]
+[ERROR]   [P2] 2026-08-05 05:39:15 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSq/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSq/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000698&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:39:15 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000698; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSq'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSq] 2026-08-05 05:39:21 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7202/6] 2026-08-05 05:39:21 | Downloading Attachment [Id: AJOAAEkLIwrnUSx]
+[ERROR]   [P2] 2026-08-05 05:39:26 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSx/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSx/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000699&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:39:26 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000699; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSx'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSx] 2026-08-05 05:39:30 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7212/6] 2026-08-05 05:39:30 | Downloading Attachment [Id: AJOAAEkLJMFWv!0]
+[ERROR]   [P2] 2026-08-05 05:39:35 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJMFWv!0/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJMFWv!0/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506003101&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:39:35 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506003101; fieldId: RQAATTACH; attachmentId: AJOAAEkLJMFWv!0'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJMFWv!0] 2026-08-05 05:39:39 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7217/6] 2026-08-05 05:39:39 | Downloading Attachment [Id: AJOAAEkLJO2eviN]
+[ERROR]   [P2] 2026-08-05 05:39:44 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJO2eviN/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJO2eviN/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506003102&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:39:44 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506003102; fieldId: RQAATTACH; attachmentId: AJOAAEkLJO2eviN'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJO2eviN] 2026-08-05 05:39:49 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[SUCCESS] [P2] 2026-08-05 05:40:11 | sourcing_events_contents_key data exported to Excel
+
+PHASE 2 COMPLETE
+DURATION : 00h 02m 47s
+
+
+================================================================================
+PHASE 3 : Initiating KEY Layer Data Upload
+START : 2026-08-05 05:40:11
+================================================================================
+[INFO]    [P3] 2026-08-05 05:40:11 | AribaProduction DB Connection Successful
+[SUCCESS] [P3] 2026-08-05 05:40:50 | sourcing_events_contents data loaded into sourcing_events_contents table successfully!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 38s
+
+
+================================================================================
+PHASE 4 : Convert Key Sourcing and Events Details into Excel
+START : 2026-08-05 05:40:50
+================================================================================
+[SUCCESS] [P4] 2026-08-05 05:41:12 | sourcing_events_contents_key data exported to Excel
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 21s
+
+
+================================================================================
+PROCESS FINISHED : 2026-08-05 05:41:12
+DURATION : 00h 04m 18s
+================================================================================

@@ -1,0 +1,183 @@
+================================================================================
+PROCESS STARTED : 2026-07-29 11:57:33.713939
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-29 11:57:33 | Run Mode: PROD
+[META] 2026-07-29 11:57:33 | Test Run: False
+[INFO]    [P0] 2026-07-29 11:57:43 | Sourcing Event Access Token Fetched
+[LIST_FETCH]    [P0] 2026-07-29 11:57:43 | Fetching Sourcing Projects Page 1 (Skip=0)...
+[AUTH]    [P0] 2026-07-29 11:57:43 | Requesting Sourcing OAuth token for Environment: PROD...
+[AUTH]    [P0] 2026-07-29 11:57:50 | Sourcing OAuth Token Cache Refreshed (TTL=1440s)
+[LIST_FETCH]    [P0] 2026-07-29 11:57:56 |    -> Appended 79 records (Total Master Count = 79)
+[LIST_FETCH]    [P0] 2026-07-29 11:57:56 | Fetching Sourcing Projects Page 2 (Skip=400)...
+[LIST_FETCH]    [P0] 2026-07-29 11:58:01 | No payload returned or terminal endpoint iteration achieved.
+[INFO]    [P0] 2026-07-29 11:58:01 | Fetching SharePoint access token...
+[METADATA]    [P0] 2026-07-29 11:58:18 | [1/79] Processing Dependent Profiles for: WS5597616066
+[METADATA]    [P0] 2026-07-29 11:58:28 | [2/79] Processing Dependent Profiles for: WS5563916756
+[METADATA]    [P0] 2026-07-29 11:58:38 | [3/79] Processing Dependent Profiles for: WS5556274637
+[METADATA]    [P0] 2026-07-29 11:58:48 | [4/79] Processing Dependent Profiles for: WS5490725955
+[METADATA]    [P0] 2026-07-29 11:58:56 | [5/79] Processing Dependent Profiles for: WS5480085898
+[METADATA]    [P0] 2026-07-29 11:59:06 | [6/79] Processing Dependent Profiles for: WS5375058379
+[METADATA]    [P0] 2026-07-29 11:59:14 | [7/79] Processing Dependent Profiles for: WS5293273710
+[METADATA]    [P0] 2026-07-29 11:59:23 | [8/79] Processing Dependent Profiles for: WS5284483752
+[METADATA]    [P0] 2026-07-29 11:59:30 | [9/79] Processing Dependent Profiles for: WS5272039007
+[METADATA]    [P0] 2026-07-29 11:59:39 | [10/79] Processing Dependent Profiles for: WS5259669150
+[METADATA]    [P0] 2026-07-29 11:59:47 | [11/79] Processing Dependent Profiles for: WS5200307572
+[METADATA]    [P0] 2026-07-29 11:59:55 | [12/79] Processing Dependent Profiles for: WS5027796048
+[METADATA]    [P0] 2026-07-29 12:00:05 | [13/79] Processing Dependent Profiles for: WS4930053608
+[METADATA]    [P0] 2026-07-29 12:00:16 | [14/79] Processing Dependent Profiles for: WS4879202466
+[METADATA]    [P0] 2026-07-29 12:00:24 | [15/79] Processing Dependent Profiles for: WS4772316821
+[METADATA]    [P0] 2026-07-29 12:00:31 | [16/79] Processing Dependent Profiles for: WS4772305094
+[METADATA]    [P0] 2026-07-29 12:00:38 | [17/79] Processing Dependent Profiles for: WS4772278071
+[METADATA]    [P0] 2026-07-29 12:00:49 | [18/79] Processing Dependent Profiles for: WS4772220621
+[METADATA]    [P0] 2026-07-29 12:00:59 | [19/79] Processing Dependent Profiles for: WS4740019175
+[METADATA]    [P0] 2026-07-29 12:01:08 | [20/79] Processing Dependent Profiles for: WS4712437717
+[METADATA]    [P0] 2026-07-29 12:01:16 | [21/79] Processing Dependent Profiles for: WS4558109369
+[METADATA]    [P0] 2026-07-29 12:01:25 | [22/79] Processing Dependent Profiles for: WS4523398629
+[METADATA]    [P0] 2026-07-29 12:01:35 | [23/79] Processing Dependent Profiles for: WS4498021020
+[METADATA]    [P0] 2026-07-29 12:01:45 | [24/79] Processing Dependent Profiles for: WS4498061790
+[METADATA]    [P0] 2026-07-29 12:01:52 | [25/79] Processing Dependent Profiles for: WS4474879968
+[METADATA]    [P0] 2026-07-29 12:01:58 | [26/79] Processing Dependent Profiles for: WS4366022155
+[METADATA]    [P0] 2026-07-29 12:02:04 | [27/79] Processing Dependent Profiles for: WS4312334650
+[METADATA]    [P0] 2026-07-29 12:02:10 | [28/79] Processing Dependent Profiles for: WS4279625729
+[METADATA]    [P0] 2026-07-29 12:02:16 | [29/79] Processing Dependent Profiles for: WS4276186906
+[METADATA]    [P0] 2026-07-29 12:02:23 | [30/79] Processing Dependent Profiles for: WS4114209557
+[METADATA]    [P0] 2026-07-29 12:02:30 | [31/79] Processing Dependent Profiles for: WS4092139737
+[METADATA]    [P0] 2026-07-29 12:02:37 | [32/79] Processing Dependent Profiles for: WS4010637394
+[METADATA]    [P0] 2026-07-29 12:02:45 | [33/79] Processing Dependent Profiles for: WS4010627880
+[METADATA]    [P0] 2026-07-29 12:02:52 | [34/79] Processing Dependent Profiles for: WS4010515664
+[METADATA]    [P0] 2026-07-29 12:03:01 | [35/79] Processing Dependent Profiles for: WS3938215861
+[METADATA]    [P0] 2026-07-29 12:03:12 | [36/79] Processing Dependent Profiles for: WS3905352134
+[METADATA]    [P0] 2026-07-29 12:03:19 | [37/79] Processing Dependent Profiles for: WS3830157723
+[METADATA]    [P0] 2026-07-29 12:03:26 | [38/79] Processing Dependent Profiles for: WS3773934878
+[METADATA]    [P0] 2026-07-29 12:03:36 | [39/79] Processing Dependent Profiles for: WS3768821536
+[CONN_DROP]    [P0] 2026-07-29 12:03:48 |    -> 🔌 Connection dropped for Docs_WS3768821536 (1/4). Retrying in 4s...
+[METADATA]    [P0] 2026-07-29 12:03:58 | [40/79] Processing Dependent Profiles for: WS3674368965
+[METADATA]    [P0] 2026-07-29 12:04:10 | [41/79] Processing Dependent Profiles for: WS3591865510
+[METADATA]    [P0] 2026-07-29 12:04:19 | [42/79] Processing Dependent Profiles for: WS3532725039
+[METADATA]    [P0] 2026-07-29 12:04:29 | [43/79] Processing Dependent Profiles for: WS3276504053
+[METADATA]    [P0] 2026-07-29 12:04:38 | [44/79] Processing Dependent Profiles for: WS3192747923
+[DOCS_WS3192747923]    [P0] 2026-07-29 12:04:47 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-29 12:04:48 | [45/79] Processing Dependent Profiles for: WS3192747893
+[DOCS_WS3192747893]    [P0] 2026-07-29 12:04:57 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-29 12:04:57 | [46/79] Processing Dependent Profiles for: WS3128221300
+[METADATA]    [P0] 2026-07-29 12:05:08 | [47/79] Processing Dependent Profiles for: WS2860260663
+[METADATA]    [P0] 2026-07-29 12:05:20 | [48/79] Processing Dependent Profiles for: WS2858948465
+[METADATA]    [P0] 2026-07-29 12:05:28 | [49/79] Processing Dependent Profiles for: WS2849085921
+[METADATA]    [P0] 2026-07-29 12:05:39 | [50/79] Processing Dependent Profiles for: WS2838698480
+[METADATA]    [P0] 2026-07-29 12:05:47 | [51/79] Processing Dependent Profiles for: WS2612328801
+[METADATA]    [P0] 2026-07-29 12:05:53 | [52/79] Processing Dependent Profiles for: WS2580476992
+[METADATA]    [P0] 2026-07-29 12:06:00 | [53/79] Processing Dependent Profiles for: WS2573838842
+[METADATA]    [P0] 2026-07-29 12:06:07 | [54/79] Processing Dependent Profiles for: WS2467600417
+[METADATA]    [P0] 2026-07-29 12:06:13 | [55/79] Processing Dependent Profiles for: WS2224045763
+[METADATA]    [P0] 2026-07-29 12:06:21 | [56/79] Processing Dependent Profiles for: WS2210685716
+[METADATA]    [P0] 2026-07-29 12:06:27 | [57/79] Processing Dependent Profiles for: WS2106165494
+[METADATA]    [P0] 2026-07-29 12:06:33 | [58/79] Processing Dependent Profiles for: WS1658403212
+[METADATA]    [P0] 2026-07-29 12:06:39 | [59/79] Processing Dependent Profiles for: WS1498314186
+[METADATA]    [P0] 2026-07-29 12:06:45 | [60/79] Processing Dependent Profiles for: WS1498281730
+[METADATA]    [P0] 2026-07-29 12:06:53 | [61/79] Processing Dependent Profiles for: WS1482948246
+[METADATA]    [P0] 2026-07-29 12:07:00 | [62/79] Processing Dependent Profiles for: WS1417362389
+[METADATA]    [P0] 2026-07-29 12:07:10 | [63/79] Processing Dependent Profiles for: WS1410047957
+[METADATA]    [P0] 2026-07-29 12:07:19 | [64/79] Processing Dependent Profiles for: WS1409961633
+[METADATA]    [P0] 2026-07-29 12:07:25 | [65/79] Processing Dependent Profiles for: WS1390847861
+[METADATA]    [P0] 2026-07-29 12:07:34 | [66/79] Processing Dependent Profiles for: WS1390823755
+[METADATA]    [P0] 2026-07-29 12:07:44 | [67/79] Processing Dependent Profiles for: WS1390651849
+[METADATA]    [P0] 2026-07-29 12:07:50 | [68/79] Processing Dependent Profiles for: WS1389117311
+[METADATA]    [P0] 2026-07-29 12:07:58 | [69/79] Processing Dependent Profiles for: WS1130036315
+[METADATA]    [P0] 2026-07-29 12:08:06 | [70/79] Processing Dependent Profiles for: WS1129129377
+[METADATA]    [P0] 2026-07-29 12:08:15 | [71/79] Processing Dependent Profiles for: WS1129116859
+[METADATA]    [P0] 2026-07-29 12:08:22 | [72/79] Processing Dependent Profiles for: WS1128943941
+[METADATA]    [P0] 2026-07-29 12:08:29 | [73/79] Processing Dependent Profiles for: WS1122720252
+[METADATA]    [P0] 2026-07-29 12:08:35 | [74/79] Processing Dependent Profiles for: WS1120380873
+[METADATA]    [P0] 2026-07-29 12:08:41 | [75/79] Processing Dependent Profiles for: WS1063134031
+[METADATA]    [P0] 2026-07-29 12:08:48 | [76/79] Processing Dependent Profiles for: WS1063103525
+[METADATA]    [P0] 2026-07-29 12:08:58 | [77/79] Processing Dependent Profiles for: WS995367940
+[DOCS_WS995367940]    [P0] 2026-07-29 12:09:05 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-29 12:09:06 | [78/79] Processing Dependent Profiles for: WS944086855
+[DOCS_WS944086855]    [P0] 2026-07-29 12:09:13 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[METADATA]    [P0] 2026-07-29 12:09:14 | [79/79] Processing Dependent Profiles for: WS944086674
+[DOCS_WS944086674]    [P0] 2026-07-29 12:09:21 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+
+================================================================================
+PHASE 1 : Initiating STAGE Layer Data Upload
+START : 2026-07-29 12:09:22
+================================================================================
+[INFO]    [P1] 2026-07-29 12:09:22 | AribaProduction DB Connection Successful
+[ERROR]   [P1] 2026-07-29 12:09:22 | Error in stg_sourcing_metadata_details Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-29 12:09:22 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-29 12:09:22 | Error in stg_sourcing_tasks Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-29 12:09:22 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-29 12:09:22 | Error in stg_sourcing_teams Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-29 12:09:22 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-29 12:09:22 | Error in stg_sourcing_history Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-29 12:09:22 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-29 12:09:36 | Error in stg_sourcing_documents_headers Table: Execution failed on sql 'INSERT INTO stg_sourcing_documents_headers (title, description, "internalId", "parentId", type, "docType", "docVersion", "iconType", "versionComment", "baseLanguage", "createDate", "parentProjectTitle", "parentProjectType", "parentProjectId", "parentIdsTitlesMap", "lastModified", "allowedTasks", "availableDocumentActions", "flattenedOwnerUsers", "isLocked", "localizedParentProjectTitle", "localizedTitle", "processId", "internalStatus", parent_project_id, "owner_uniqueName", owner_name, "owner_isRecommended", "docAttachmentId", "docSize", status, "lastModifiedBy_uniqueName", "lastModifiedBy_passwordAdapter", "lastModifiedBy_name", "lastModifiedBy_emailAddress", "lastModifiedBy_organization", "lastModifiedBy_orgName", "lastModifiedBy_timeZoneID", "lastModifiedBy_localeID", "lastModifiedBy_isRecommended", "lastModifiedBy_orgANId", "owner_passwordAdapter", "documentCreateType", "lockedBy_uniqueName", "lockedBy_passwordAdapter", "lockedBy_name", "lockedBy_isRecommended", "lastModifiedBy_phone", permissions) VALUES (:title, :description, :internalId, :parentId, :type, :docType, :docVersion, :iconType, :versionComment, :baseLanguage, :createDate, :parentProjectTitle, :parentProjectType, :parentProjectId, :parentIdsTitlesMap, :lastModified, :allowedTasks, :availableDocumentActions, :flattenedOwnerUsers, :isLocked, :localizedParentProjectTitle, :localizedTitle, :processId, :internalStatus, :parent_project_id, :owner_uniqueName, :owner_name, :owner_isRecommended, :docAttachmentId, :docSize, :status, :lastModifiedBy_uniqueName, :lastModifiedBy_passwordAdapter, :lastModifiedBy_name, :lastModifiedBy_emailAddress, :lastModifiedBy_organization, :lastModifiedBy_orgName, :lastModifiedBy_timeZoneID, :lastModifiedBy_localeID, :lastModifiedBy_isRecommended, :lastModifiedBy_orgANId, :owner_passwordAdapter, :documentCreateType, :lockedBy_uniqueName, :lockedBy_passwordAdapter, :lockedBy_name, :lockedBy_isRecommended, :lastModifiedBy_phone, :permissions)': (pyodbc.ProgrammingError) ('42S22', "[42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'permissions'. (207) (SQLExecDirectW); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'permissions'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Statement(s) could not be prepared. (8180)")
+[SQL: INSERT INTO stg_sourcing_documents_headers (title, description, [internalId], [parentId], type, [docType], [docVersion], [iconType], [versionComment], [baseLanguage], [createDate], [parentProjectTitle], [parentProjectType], [parentProjectId], [parent ... 6931 characters truncated ... , ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('I - Análisis de Categoría', '', 'WS5597714075', 'WS5597616066', 'Folder', 'Folder', 'Original', 'Folder', '', 'Spanish', '2026-03-12T22:56:53.251+0000', 'ABA_Hidrocarburos_Diluyente SPCC 2026', 'CLASSIC_FULL_PROJECT', 'WS5597616066', '[{"key": "WS5597616066", "value": "ABA_Hidrocarburos_Diluyente SPCC 2026"}]', '2026-03-12T22:56:53.251+0000', '[]', '["moveDocumentAction", "editDocumentAction", "addDocumentToQuickLinkAction"]', '[{"uniqueName": "559643", "passwordAdapter": "PasswordAdapter1", "name": "RICARDO RAMIREZ HERNANDEZ", "emailAddress": "ricardo.ramirez@mm.gmexico.com ... (53 characters truncated) ... gName": "Americas Mining Corporation", "timeZoneID": "America/Mexico_City", "localeID": "es_MX", "isRecommended": false, "orgANId": "AN01052527210"}]', 0, '[{"localeID": "es", "translation": "ABA_Hidrocarburos_Diluyente SPCC 2026"}]', '[{"localeID": "es", "translation": "I - An\\u00e1lisis de Categor\\u00eda"}]', 'PI1019998144', '', 'WS5597616066', 'PG5597616068', 'Project Owner', 0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, 'RFI_Interno.xlsx' ... 1958 parameters truncated ... None, 'II - Análsis de Mercado', '', 'WS5563916772', 'WS5563916756', 'Folder', 'Folder', 'Original', 'Folder', '', 'Spanish', '2026-02-17T15:33:08.559+0000', 'AMC_CAPEX 2026', 'CLASSIC_FULL_PROJECT', 'WS5563916756', '[{"key": "WS5563916756", "value": "AMC_CAPEX 2026"}]', '2026-02-17T15:33:08.559+0000', '[]', '["moveDocumentAction", "editDocumentAction", "addDocumentToQuickLinkAction"]', '[{"uniqueName": "559598", "passwordAdapter": "PasswordAdapter1", "name": "SILVIA MARIANA CASTILLA BARAJAS", "emailAddress": "SILVIA.CASTILLA@MM.GMEXI ... (1124 characters truncated) ... gName": "Americas Mining Corporation", "timeZoneID": "America/Mexico_City", "localeID": "es_MX", "isRecommended": false, "orgANId": "AN01052527210"}]', 0, '[{"localeID": "es", "translation": "AMC_CAPEX 2026"}]', '[{"localeID": "es", "translation": "II - An\\u00e1lsis de Mercado"}]', 'PI1019998151', '', 'WS5563916756', 'PG5563916758', 'Project Owner', 0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P1] 2026-07-29 12:09:36 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-29 12:09:36 | Error in stg_sourcing_document_file_registry Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-29 12:09:36 | Please check the error_log.txt for more details
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 14s
+
+
+================================================================================
+PHASE 2 : Convert Stage Sourcing and Events Details into Excel
+START : 2026-07-29 12:09:36
+================================================================================
+[SUCCESS] [P2] 2026-07-29 12:09:36 | sourcing_metadata_details_stg data exported to Excel
+[SUCCESS] [P2] 2026-07-29 12:09:36 | sourcing_tasks_stg data exported to Excel
+[SUCCESS] [P2] 2026-07-29 12:09:36 | sourcing_teams_stg data exported to Excel
+[SUCCESS] [P2] 2026-07-29 12:09:36 | sourcing_history_stg data exported to Excel
+[SUCCESS] [P2] 2026-07-29 12:09:43 | sourcing_documents_headers_stg data exported to Excel
+[SUCCESS] [P2] 2026-07-29 12:09:43 | sourcing_document_file_registry_stg data exported to Excel
+[SUCCESS] [P2] 2026-07-29 12:09:43 | sourcing_metadata_failed_ids_stg data exported to Excel
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 06s
+
+
+================================================================================
+PHASE 3 : Extracting Key Metrics for sourcing_document_file_registry
+START : 2026-07-29 12:09:43
+================================================================================
+[INFO]    [P3] 2026-07-29 12:09:43 | Number of Duplicate Records Removed: 0
+[SUCCESS] [P3] 2026-07-29 12:09:43 | sourcing_document_duplicates data exported to Excel
+[INFO]    [P3] 2026-07-29 12:09:43 | Check sourcing_document_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P3] 2026-07-29 12:09:43 | sourcing_document_file_registry key metrics extracted
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Initiating KEY Layer Data Upload
+START : 2026-07-29 12:09:43
+================================================================================
+[INFO]    [P4] 2026-07-29 12:09:43 | AribaProduction DB Connection Successful
+[ERROR]   [P4] 2026-07-29 12:09:43 | Error in sourcing_document_details Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P4] 2026-07-29 12:09:43 | Please check the error_log.txt for more details
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 5 : Convert Key Sourcing and Events Details into Excel
+START : 2026-07-29 12:09:43
+================================================================================
+[SUCCESS] [P5] 2026-07-29 12:09:43 | sourcing_document_details_key data exported to Excel
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-29 12:09:43
+DURATION : 00h 12m 10s
+================================================================================

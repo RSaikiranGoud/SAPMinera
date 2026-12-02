@@ -1,0 +1,26 @@
+================================================================================
+PROCESS STARTED : 2026-06-21 12:14:42.892648
+================================================================================
+[INFO]    [P0] 2026-06-21 12:14:47 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-06-21 12:14:47
+================================================================================
+[INFO]    [P1] 2026-06-21 12:14:47 | Running Extraction Loop for Endpoint: /events/identifiers
+[INFO]    [P1] 2026-06-21 12:14:52 | Loop 1.0: 2 records fetched
+[INFO]    [P1] 2026-06-21 12:14:52 | Extraction Loop Completed (/events/identifiers)
+[SUCCESS] [P1] 2026-06-21 12:14:52 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 5.26 sec
+
+
+================================================================================
+PHASE 2 : Extrating rounds of Events
+START : 2026-06-21 12:14:52
+================================================================================
+[INFO]    [P2] 2026-06-21 12:14:52 | Fetching Events rounds Details of Project: WS5690780600
+[INFO]    [P2] 2026-06-21 12:14:52 | Running Extraction Loop for Endpoint: /events/Doc5690780609/rounds
+[ERROR]   [P2] 2026-06-21 12:14:57 | Error in API Endpoint /events/Doc5690780609/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-06-21 12:14:57 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc5690780609 is not found. Event is not a multi-round event'}}

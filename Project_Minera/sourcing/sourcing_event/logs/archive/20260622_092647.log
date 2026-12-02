@@ -1,0 +1,293 @@
+================================================================================
+PROCESS STARTED : 2026-06-22 09:26:47.950842
+================================================================================
+[INFO]    [P0] 2026-06-22 09:26:48 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-06-22 09:26:48
+================================================================================
+[INFO]    [P1] 2026-06-22 09:26:48 | Running Extraction Loop for Endpoint: /events/identifiers
+[INFO]    [P1] 2026-06-22 09:26:49 | Loop 1.0: 2 records fetched
+[INFO]    [P1] 2026-06-22 09:26:49 | Extraction Loop Completed (/events/identifiers)
+[SUCCESS] [P1] 2026-06-22 09:26:49 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 2 : Extrating metadata of Events
+START : 2026-06-22 09:26:49
+================================================================================
+[INFO]    [P2] 2026-06-22 09:26:49 | Fetching Events metadata Details of Project: WS5690780600
+[INFO]    [P2] 2026-06-22 09:26:49 | Running Extraction Loop for Endpoint: /events
+[INFO]    [P2] 2026-06-22 09:26:51 | Loop 1.0: 1 records fetched
+[INFO]    [P2] 2026-06-22 09:26:51 | Extraction Loop Completed (/events)
+[INFO]    [P2] 2026-06-22 09:26:51 | Fetching Events metadata Details of Project: WS4549224281
+[INFO]    [P2] 2026-06-22 09:26:51 | Running Extraction Loop for Endpoint: /events
+[INFO]    [P2] 2026-06-22 09:26:51 | Loop 1.0: 1 records fetched
+[INFO]    [P2] 2026-06-22 09:26:51 | Extraction Loop Completed (/events)
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 3 : Extrating items of Events
+START : 2026-06-22 09:26:51
+================================================================================
+[INFO]    [P3] 2026-06-22 09:26:51 | Fetching Events items Details of Project: WS5690780600
+[INFO]    [P3] 2026-06-22 09:26:51 | Running Extraction Loop for Endpoint: /events/Doc5690780609/items
+[INFO]    [P3] 2026-06-22 09:26:52 | Loop 1.0: 1 records fetched
+[INFO]    [P3] 2026-06-22 09:26:52 | Extraction Loop Completed (/events/Doc5690780609/items)
+[INFO]    [P3] 2026-06-22 09:26:52 | Fetching Events items Details of Project: WS4549224281
+[INFO]    [P3] 2026-06-22 09:26:52 | Running Extraction Loop for Endpoint: /events/Doc4549224290/items
+[INFO]    [P3] 2026-06-22 09:26:53 | Loop 1.0: 3 records fetched
+[INFO]    [P3] 2026-06-22 09:26:53 | Extraction Loop Completed (/events/Doc4549224290/items)
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 4 : Extrating terms of Events
+START : 2026-06-22 09:26:53
+================================================================================
+[INFO]    [P4] 2026-06-22 09:26:53 | Fetching Events terms Details of Project: WS5690780600
+[INFO]    [P4] 2026-06-22 09:26:53 | Running Extraction Loop for Endpoint: /events/Doc5690780609/terms
+[INFO]    [P4] 2026-06-22 09:26:54 | Loop 1.0: 0 records fetched
+[INFO]    [P4] 2026-06-22 09:26:54 | Loop Ended: Totally 0 records fetched
+[INFO]    [P4] 2026-06-22 09:26:54 | Extraction Loop Completed (/events/Doc5690780609/terms)
+[ALERT]   [P4] 2026-06-22 09:26:54 | Empty Response: terms data couldn't be fetched for event: Doc5690780609
+[INFO]    [P4] 2026-06-22 09:26:54 | Fetching Events terms Details of Project: WS4549224281
+[INFO]    [P4] 2026-06-22 09:26:54 | Running Extraction Loop for Endpoint: /events/Doc4549224290/terms
+[INFO]    [P4] 2026-06-22 09:26:55 | Loop 1.0: 5 records fetched
+[INFO]    [P4] 2026-06-22 09:26:55 | Extraction Loop Completed (/events/Doc4549224290/terms)
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 5 : Extrating tasks of Events
+START : 2026-06-22 09:26:55
+================================================================================
+[INFO]    [P5] 2026-06-22 09:26:55 | Fetching Events tasks Details of Project: WS5690780600
+[INFO]    [P5] 2026-06-22 09:26:55 | Running Extraction Loop for Endpoint: /events/Doc5690780609/tasks
+[INFO]    [P5] 2026-06-22 09:26:56 | Loop 1.0: 2 records fetched
+[INFO]    [P5] 2026-06-22 09:26:56 | Extraction Loop Completed (/events/Doc5690780609/tasks)
+[INFO]    [P5] 2026-06-22 09:26:56 | Fetching Events tasks Details of Project: WS4549224281
+[INFO]    [P5] 2026-06-22 09:26:56 | Running Extraction Loop for Endpoint: /events/Doc4549224290/tasks
+[INFO]    [P5] 2026-06-22 09:26:57 | Loop 1.0: 2 records fetched
+[INFO]    [P5] 2026-06-22 09:26:57 | Extraction Loop Completed (/events/Doc4549224290/tasks)
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 6 : Extrating supplierInvitations of Events
+START : 2026-06-22 09:26:57
+================================================================================
+[INFO]    [P6] 2026-06-22 09:26:57 | Fetching Events supplierInvitations Details of Project: WS5690780600
+[INFO]    [P6] 2026-06-22 09:26:57 | Running Extraction Loop for Endpoint: /events/Doc5690780609/supplierInvitations
+[INFO]    [P6] 2026-06-22 09:26:58 | Loop 1.0: 4 records fetched
+[INFO]    [P6] 2026-06-22 09:26:58 | Extraction Loop Completed (/events/Doc5690780609/supplierInvitations)
+[INFO]    [P6] 2026-06-22 09:26:58 | Fetching Events supplierInvitations Details of Project: WS4549224281
+[INFO]    [P6] 2026-06-22 09:26:58 | Running Extraction Loop for Endpoint: /events/Doc4549224290/supplierInvitations
+[INFO]    [P6] 2026-06-22 09:26:59 | Loop 1.0: 0 records fetched
+[INFO]    [P6] 2026-06-22 09:26:59 | Loop Ended: Totally 0 records fetched
+[INFO]    [P6] 2026-06-22 09:26:59 | Extraction Loop Completed (/events/Doc4549224290/supplierInvitations)
+[ALERT]   [P6] 2026-06-22 09:26:59 | Empty Response: supplierInvitations data couldn't be fetched for event: Doc4549224290
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 7 : Extrating supplierBids of Events
+START : 2026-06-22 09:26:59
+================================================================================
+[INFO]    [P7] 2026-06-22 09:26:59 | Fetching Events supplierBids Details of Project: WS5690780600
+[INFO]    [P7] 2026-06-22 09:26:59 | Running Extraction Loop for Endpoint: /events/Doc5690780609/supplierBids
+[INFO]    [P7] 2026-06-22 09:27:00 | Loop 1.0: 0 records fetched
+[INFO]    [P7] 2026-06-22 09:27:00 | Loop Ended: Totally 0 records fetched
+[INFO]    [P7] 2026-06-22 09:27:00 | Extraction Loop Completed (/events/Doc5690780609/supplierBids)
+[ALERT]   [P7] 2026-06-22 09:27:00 | Empty Response: supplierBids data couldn't be fetched for event: Doc5690780609
+[INFO]    [P7] 2026-06-22 09:27:00 | Fetching Events supplierBids Details of Project: WS4549224281
+[INFO]    [P7] 2026-06-22 09:27:00 | Running Extraction Loop for Endpoint: /events/Doc4549224290/supplierBids
+[INFO]    [P7] 2026-06-22 09:27:01 | Loop 1.0: 0 records fetched
+[INFO]    [P7] 2026-06-22 09:27:01 | Loop Ended: Totally 0 records fetched
+[INFO]    [P7] 2026-06-22 09:27:01 | Extraction Loop Completed (/events/Doc4549224290/supplierBids)
+[ALERT]   [P7] 2026-06-22 09:27:01 | Empty Response: supplierBids data couldn't be fetched for event: Doc4549224290
+
+PHASE 7 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 8 : Extrating bidSummary of Events
+START : 2026-06-22 09:27:01
+================================================================================
+[INFO]    [P8] 2026-06-22 09:27:01 | Fetching Events bidSummary Details of Project: WS5690780600
+[INFO]    [P8] 2026-06-22 09:27:01 | Running Extraction Loop for Endpoint: /events/Doc5690780609/bidSummary
+[INFO]    [P8] 2026-06-22 09:27:02 | Loop 1.0: 3 records fetched
+[INFO]    [P8] 2026-06-22 09:27:02 | Loop Ended: Totally 1 records fetched
+[INFO]    [P8] 2026-06-22 09:27:02 | Extraction Loop Completed (/events/Doc5690780609/bidSummary)
+[INFO]    [P8] 2026-06-22 09:27:02 | Fetching Events bidSummary Details of Project: WS4549224281
+[INFO]    [P8] 2026-06-22 09:27:02 | Running Extraction Loop for Endpoint: /events/Doc4549224290/bidSummary
+[INFO]    [P8] 2026-06-22 09:27:02 | Loop 1.0: 3 records fetched
+[INFO]    [P8] 2026-06-22 09:27:02 | Loop Ended: Totally 1 records fetched
+[INFO]    [P8] 2026-06-22 09:27:02 | Extraction Loop Completed (/events/Doc4549224290/bidSummary)
+
+PHASE 8 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 9 : Extrating awards of Events
+START : 2026-06-22 09:27:03
+================================================================================
+[INFO]    [P9] 2026-06-22 09:27:03 | Fetching Events awards Details of Project: WS5690780600
+[INFO]    [P9] 2026-06-22 09:27:03 | Running Extraction Loop for Endpoint: /events/Doc5690780609/awards
+[INFO]    [P9] 2026-06-22 09:27:03 | Loop 1.0: 0 records fetched
+[INFO]    [P9] 2026-06-22 09:27:03 | Loop Ended: Totally 0 records fetched
+[INFO]    [P9] 2026-06-22 09:27:03 | Extraction Loop Completed (/events/Doc5690780609/awards)
+[ALERT]   [P9] 2026-06-22 09:27:03 | Empty Response: awards data couldn't be fetched for event: Doc5690780609
+[INFO]    [P9] 2026-06-22 09:27:03 | Fetching Events awards Details of Project: WS4549224281
+[INFO]    [P9] 2026-06-22 09:27:03 | Running Extraction Loop for Endpoint: /events/Doc4549224290/awards
+[INFO]    [P9] 2026-06-22 09:27:04 | Loop 1.0: 0 records fetched
+[INFO]    [P9] 2026-06-22 09:27:04 | Loop Ended: Totally 0 records fetched
+[INFO]    [P9] 2026-06-22 09:27:04 | Extraction Loop Completed (/events/Doc4549224290/awards)
+[ALERT]   [P9] 2026-06-22 09:27:04 | Empty Response: awards data couldn't be fetched for event: Doc4549224290
+
+PHASE 9 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 10 : Extrating scenarios of Events
+START : 2026-06-22 09:27:04
+================================================================================
+[INFO]    [P10] 2026-06-22 09:27:04 | Fetching Events scenarios Details of Project: WS5690780600
+[INFO]    [P10] 2026-06-22 09:27:04 | Running Extraction Loop for Endpoint: /events/Doc5690780609/scenarios
+[INFO]    [P10] 2026-06-22 09:27:05 | Loop 1.0: 0 records fetched
+[INFO]    [P10] 2026-06-22 09:27:05 | Loop Ended: Totally 0 records fetched
+[INFO]    [P10] 2026-06-22 09:27:05 | Extraction Loop Completed (/events/Doc5690780609/scenarios)
+[ALERT]   [P10] 2026-06-22 09:27:05 | Empty Response: scenarios data couldn't be fetched for event: Doc5690780609
+[INFO]    [P10] 2026-06-22 09:27:05 | Fetching Events scenarios Details of Project: WS4549224281
+[INFO]    [P10] 2026-06-22 09:27:05 | Running Extraction Loop for Endpoint: /events/Doc4549224290/scenarios
+[INFO]    [P10] 2026-06-22 09:27:06 | Loop 1.0: 0 records fetched
+[INFO]    [P10] 2026-06-22 09:27:06 | Loop Ended: Totally 0 records fetched
+[INFO]    [P10] 2026-06-22 09:27:06 | Extraction Loop Completed (/events/Doc4549224290/scenarios)
+[ALERT]   [P10] 2026-06-22 09:27:06 | Empty Response: scenarios data couldn't be fetched for event: Doc4549224290
+
+PHASE 10 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 11 : Extrating rules of Events
+START : 2026-06-22 09:27:06
+================================================================================
+[INFO]    [P11] 2026-06-22 09:27:06 | Fetching Events rules Details of Project: WS5690780600
+[INFO]    [P11] 2026-06-22 09:27:06 | Running Extraction Loop for Endpoint: /events/Doc5690780609/rules
+[INFO]    [P11] 2026-06-22 09:27:07 | Loop 1.0: 127 records fetched
+[INFO]    [P11] 2026-06-22 09:27:07 | Extraction Loop Completed (/events/Doc5690780609/rules)
+[INFO]    [P11] 2026-06-22 09:27:07 | Fetching Events rules Details of Project: WS4549224281
+[INFO]    [P11] 2026-06-22 09:27:07 | Running Extraction Loop for Endpoint: /events/Doc4549224290/rules
+[INFO]    [P11] 2026-06-22 09:27:08 | Loop 1.0: 127 records fetched
+[INFO]    [P11] 2026-06-22 09:27:08 | Extraction Loop Completed (/events/Doc4549224290/rules)
+
+PHASE 11 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 12 : Extrating messages of Events
+START : 2026-06-22 09:27:08
+================================================================================
+[INFO]    [P12] 2026-06-22 09:27:08 | Fetching Events messages Details of Project: WS5690780600
+[INFO]    [P12] 2026-06-22 09:27:08 | Running Extraction Loop for Endpoint: /events/Doc5690780609/messages
+[INFO]    [P12] 2026-06-22 09:27:11 | Loop 1.0: 1 records fetched
+[INFO]    [P12] 2026-06-22 09:27:11 | Extraction Loop Completed (/events/Doc5690780609/messages)
+[INFO]    [P12] 2026-06-22 09:27:11 | Fetching Events messages Details of Project: WS4549224281
+[INFO]    [P12] 2026-06-22 09:27:11 | Running Extraction Loop for Endpoint: /events/Doc4549224290/messages
+[INFO]    [P12] 2026-06-22 09:27:16 | Loop 1.0: 0 records fetched
+[INFO]    [P12] 2026-06-22 09:27:16 | Loop Ended: Totally 0 records fetched
+[INFO]    [P12] 2026-06-22 09:27:16 | Extraction Loop Completed (/events/Doc4549224290/messages)
+[ALERT]   [P12] 2026-06-22 09:27:16 | Empty Response: messages data couldn't be fetched for event: Doc4549224290
+
+PHASE 12 COMPLETE
+DURATION : 00h 00m 08s
+
+
+================================================================================
+PHASE 13 : Extrating auditLogs of Events
+START : 2026-06-22 09:27:16
+================================================================================
+[INFO]    [P13] 2026-06-22 09:27:16 | Fetching Events auditLogs Details of Project: WS5690780600
+[INFO]    [P13] 2026-06-22 09:27:16 | Running Extraction Loop for Endpoint: /events/Doc5690780609/auditLogs
+[INFO]    [P13] 2026-06-22 09:27:21 | Loop 1.0: 10 records fetched
+[INFO]    [P13] 2026-06-22 09:27:21 | Extraction Loop Completed (/events/Doc5690780609/auditLogs)
+[INFO]    [P13] 2026-06-22 09:27:21 | Fetching Events auditLogs Details of Project: WS4549224281
+[INFO]    [P13] 2026-06-22 09:27:21 | Running Extraction Loop for Endpoint: /events/Doc4549224290/auditLogs
+[INFO]    [P13] 2026-06-22 09:27:25 | Loop 1.0: 0 records fetched
+[INFO]    [P13] 2026-06-22 09:27:25 | Loop Ended: Totally 0 records fetched
+[INFO]    [P13] 2026-06-22 09:27:25 | Extraction Loop Completed (/events/Doc4549224290/auditLogs)
+[ALERT]   [P13] 2026-06-22 09:27:25 | Empty Response: auditLogs data couldn't be fetched for event: Doc4549224290
+
+PHASE 13 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 14 : Extrating rounds of Events
+START : 2026-06-22 09:27:25
+================================================================================
+[INFO]    [P14] 2026-06-22 09:27:25 | Fetching Events rounds Details of Project: WS5690780600
+[INFO]    [P14] 2026-06-22 09:27:25 | Running Extraction Loop for Endpoint: /events/Doc5690780609/rounds
+[ERROR]   [P14] 2026-06-22 09:27:30 | Error in API Endpoint /events/Doc5690780609/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P14] 2026-06-22 09:27:30 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc5690780609 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-22 09:27:30 | Empty Response: rounds data couldn't be fetched for event: Doc5690780609
+[INFO]    [P14] 2026-06-22 09:27:30 | Fetching Events rounds Details of Project: WS4549224281
+[INFO]    [P14] 2026-06-22 09:27:30 | Running Extraction Loop for Endpoint: /events/Doc4549224290/rounds
+[ERROR]   [P14] 2026-06-22 09:27:34 | Error in API Endpoint /events/Doc4549224290/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc4549224290/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P14] 2026-06-22 09:27:34 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc4549224290 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-22 09:27:34 | Empty Response: rounds data couldn't be fetched for event: Doc4549224290
+
+PHASE 14 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 15 : Extrating grades of Events
+START : 2026-06-22 09:27:34
+================================================================================
+[INFO]    [P15] 2026-06-22 09:27:34 | Fetching Events grades Details of Project: WS5690780600
+[INFO]    [P15] 2026-06-22 09:27:34 | Running Extraction Loop for Endpoint: /events/Doc5690780609/grades
+[INFO]    [P15] 2026-06-22 09:27:39 | Loop 1.0: 1 records fetched
+[INFO]    [P15] 2026-06-22 09:27:39 | Extraction Loop Completed (/events/Doc5690780609/grades)
+[INFO]    [P15] 2026-06-22 09:27:39 | Fetching Events grades Details of Project: WS4549224281
+[INFO]    [P15] 2026-06-22 09:27:39 | Running Extraction Loop for Endpoint: /events/Doc4549224290/grades
+[INFO]    [P15] 2026-06-22 09:27:43 | Loop 1.0: 1 records fetched
+[INFO]    [P15] 2026-06-22 09:27:43 | Extraction Loop Completed (/events/Doc4549224290/grades)
+
+PHASE 15 COMPLETE
+DURATION : 00h 00m 08s
+
+
+================================================================================
+PHASE 16 : Convert Events Details into Excel
+START : 2026-06-22 09:27:43
+================================================================================
+[SUCCESS] [P16] 2026-06-22 09:27:44 | Events Details Excel are uploaded in data folder!
+
+PHASE 16 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-06-22 09:27:44
+================================================================================

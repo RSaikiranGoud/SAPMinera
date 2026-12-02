@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="m5ST9CL-bU6TKAJIeg6qEw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="1841, 119, 27, 18" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl class='awtMMMax' tag='DIV' /&gt;" Guid="37d2dd66-d453-4ffb-a8d1-6fc8dd6b65d2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="f8fd76a1e1c3182aa38bd63e2a5bdf91.jpg" xmlns="">0zL4nUrqM3Eure5wxb-Ev5w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VF53iQE91U2OkSVBoSDTzQ" Reference="dG1J3-IAcUa6xBjAaFO9Bg/9Nnjb0L_fk2zzuciVmMbww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="166, 499, 224, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aw-collabel='Name' aw-name='PopupMenuLink' aw-tabledetailrow='0' tag='A' /&gt;" Guid="6c5a33d3-6a14-4acc-a1fb-77abe59d90fb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="4ba92c297df9f5cada16fc775d2fa48f.jpg" xmlns="">0tE4pjXvQS0iKmSNYmynWBw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

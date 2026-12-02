@@ -1,0 +1,45 @@
+================================================================================
+PROCESS STARTED : 2026-06-25 17:17:21.958031
+================================================================================
+[INFO]    [P0] 2026-06-25 17:17:26 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Key Metrics for sourcing_metadata_detail
+START : 2026-06-25 17:17:26
+================================================================================
+[INFO]    [P1] 2026-06-25 17:17:28 | Number of Duplicate Records Removed: 0
+[INFO]    [P1] 2026-06-25 17:17:28 | Check sourcing_project_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P1] 2026-06-25 17:17:28 | sourcing_metadata_detail key metrics extracted
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 2 : Initiating KEY Layer Data Upload
+START : 2026-06-25 17:17:28
+================================================================================
+[INFO]    [P2] 2026-06-25 17:17:28 | AribaStaging DB Connection Successful
+[ERROR]   [P2] 2026-06-25 17:17:29 | Error in sourcing_metadata_detail Table: (pyodbc.ProgrammingError) ('42S02', '[42S02] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot find the object "sourcing_metadata_detail" because it does not exist or you do not have permissions. (4701) (SQLExecDirectW)')
+[SQL: TRUNCATE TABLE sourcing_metadata_detail;]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P2] 2026-06-25 17:17:29 | Please check the error_log.txt for more details
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 3 : Convert Sourcing and Events Details into Excel
+START : 2026-06-25 17:17:29
+================================================================================
+[SUCCESS] [P3] 2026-06-25 17:17:29 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-06-25 17:17:29
+DURATION : 00h 00m 07s
+================================================================================

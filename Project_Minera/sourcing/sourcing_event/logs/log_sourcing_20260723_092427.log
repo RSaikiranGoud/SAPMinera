@@ -1,0 +1,76 @@
+================================================================================
+PROCESS STARTED : 2026-07-23 09:24:27.311432
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-23 09:24:27 | Run Mode: PROD
+[META] 2026-07-23 09:24:27 | Test Run: False
+[INFO]    [P0] 2026-07-23 09:24:28 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-23 09:24:28
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-23 09:24:35 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-23 09:24:35 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 07s
+
+
+================================================================================
+PHASE 2 : Extrating messages of Events
+START : 2026-07-23 09:24:35
+================================================================================
+[ITEM]    [P2] [Project: 1/1 :: Event: 1/1] 2026-07-23 09:24:35 | Fetching messages Details of Event: Doc5531807385 [Project ID: WS5375058379]
+[ITEM]    [P2] [/events/Doc5531807385/messages] 2026-07-23 09:24:51 | Loop Ended: Totally 6 records fetched [Loop Count: 2.0]
+[INFO]    [P2] 2026-07-23 09:24:51 | Fetching SharePoint access token...
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 38s
+
+
+================================================================================
+PHASE 3 : Extracting Key Metrics for sourcing_events_messages
+START : 2026-07-23 09:25:13
+================================================================================
+[INFO]    [P3] 2026-07-23 09:25:13 | AJOAAGVMTGdCjQT False
+[INFO]    [P3] 2026-07-23 09:25:46 | AJOAAGVMTGdCjJe False
+[INFO]    [P3] 2026-07-23 09:26:18 | AJOAAGVMRqqyJCO False
+[INFO]    [P3] 2026-07-23 09:26:47 | AJOAAGVMRqko+k7 False
+[INFO]    [P3] 2026-07-23 09:27:17 | nan True
+[INFO]    [P3] 2026-07-23 09:27:17 | nan True
+[SUCCESS] [P3] 2026-07-23 09:27:17 | sourcing_events_messages key metrics extracted
+
+PHASE 3 COMPLETE
+DURATION : 00h 02m 03s
+
+
+================================================================================
+PHASE 4 : Initiating KEY Layer Data Upload
+START : 2026-07-23 09:27:17
+================================================================================
+[INFO]    [P4] 2026-07-23 09:27:17 | AribaProduction DB Connection Successful
+[SUCCESS] [P4] 2026-07-23 09:27:17 | sourcing_events_messages data loaded into sourcing_events_messages table successfully!
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 5 : Convert Sourcing and Events Details into Excel
+START : 2026-07-23 09:27:17
+================================================================================
+[SUCCESS] [P5] 2026-07-23 09:27:18 | sourcing_events_messages_stg data exported to Excel
+[SUCCESS] [P5] 2026-07-23 09:27:18 | sourcing_events_messages_key data exported to Excel
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-23 09:27:18
+DURATION : 00h 02m 50s
+================================================================================

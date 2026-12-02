@@ -1,0 +1,277 @@
+================================================================================
+PROCESS STARTED : 2026-06-29 18:38:35.939752
+================================================================================
+[INFO]    [P0] 2026-06-29 18:38:37 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-06-29 18:38:37
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-06-29 18:38:38 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[SUCCESS] [P1] 2026-06-29 18:38:38 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 2 : Extrating metadata of Events
+START : 2026-06-29 18:38:38
+================================================================================
+[ITEM]    [P2] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:38:38 | Fetching metadata Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P2] [/events] 2026-06-29 18:38:44 | 1 Records Fetched
+[ITEM]    [P2] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:38:44 | Fetching metadata Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P2] [/events] 2026-06-29 18:38:51 | 1 Records Fetched
+[ITEM]    [P2] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:38:51 | Fetching metadata Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events] 2026-06-29 18:38:58 | 1 Records Fetched
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 19s
+
+
+================================================================================
+PHASE 3 : Extrating items of Events
+START : 2026-06-29 18:38:58
+================================================================================
+[ITEM]    [P3] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:38:58 | Fetching items Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P3] [/events/Doc2908901484/items] 2026-06-29 18:39:06 | 3 Records Fetched
+[ITEM]    [P3] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:39:06 | Fetching items Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P3] [/events/Doc3177542740/items] 2026-06-29 18:39:14 | 50 Records Fetched
+[ITEM]    [P3] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:39:14 | Fetching items Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P3] [/events/Doc5690780609/items] 2026-06-29 18:39:20 | 1 Records Fetched
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 22s
+
+
+================================================================================
+PHASE 4 : Extrating terms of Events
+START : 2026-06-29 18:39:20
+================================================================================
+[ITEM]    [P4] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:39:20 | Fetching terms Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P4] [/events/Doc2908901484/terms] 2026-06-29 18:39:27 | 16 Records Fetched
+[ITEM]    [P4] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:39:27 | Fetching terms Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P4] [/events/Doc3177542740/terms] 2026-06-29 18:39:37 | 30 Records Fetched
+[ITEM]    [P4] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:39:37 | Fetching terms Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P4] [/events/Doc5690780609/terms] 2026-06-29 18:39:42 | 0 Records Fetched
+[ALERT]   [P4] 2026-06-29 18:39:42 | Empty Response: terms data couldn't be fetched for event: Doc5690780609
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 21s
+
+
+================================================================================
+PHASE 5 : Extrating tasks of Events
+START : 2026-06-29 18:39:42
+================================================================================
+[ITEM]    [P5] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:39:42 | Fetching tasks Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P5] [/events/Doc2908901484/tasks] 2026-06-29 18:39:48 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[ITEM]    [P5] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:39:48 | Fetching tasks Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P5] [/events/Doc3177542740/tasks] 2026-06-29 18:39:54 | Loop Ended: Totally 3 records fetched [Loop Count: 1.0]
+[ITEM]    [P5] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:39:54 | Fetching tasks Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P5] [/events/Doc5690780609/tasks] 2026-06-29 18:40:01 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 18s
+
+
+================================================================================
+PHASE 6 : Extrating supplierInvitations of Events
+START : 2026-06-29 18:40:01
+================================================================================
+[ITEM]    [P6] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:40:01 | Fetching supplierInvitations Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P6] [/events/Doc2908901484/supplierInvitations] 2026-06-29 18:40:07 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P6] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:40:07 | Fetching supplierInvitations Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P6] [/events/Doc3177542740/supplierInvitations] 2026-06-29 18:40:13 | Loop Ended: Totally 3 records fetched [Loop Count: 1.0]
+[ITEM]    [P6] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:40:13 | Fetching supplierInvitations Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P6] [/events/Doc5690780609/supplierInvitations] 2026-06-29 18:40:20 | Loop Ended: Totally 4 records fetched [Loop Count: 1.0]
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 18s
+
+
+================================================================================
+PHASE 7 : Extrating supplierBids of Events
+START : 2026-06-29 18:40:20
+================================================================================
+[ITEM]    [P7] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:40:20 | Fetching supplierBids Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P7] [/events/Doc2908901484/supplierBids] 2026-06-29 18:40:26 | 4 Records Fetched
+[ITEM]    [P7] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:40:26 | Fetching supplierBids Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P7] [/events/Doc3177542740/supplierBids] 2026-06-29 18:40:33 | 0 Records Fetched
+[ALERT]   [P7] 2026-06-29 18:40:33 | Empty Response: supplierBids data couldn't be fetched for event: Doc3177542740
+[ITEM]    [P7] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:40:33 | Fetching supplierBids Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P7] [/events/Doc5690780609/supplierBids] 2026-06-29 18:40:39 | 0 Records Fetched
+[ALERT]   [P7] 2026-06-29 18:40:39 | Empty Response: supplierBids data couldn't be fetched for event: Doc5690780609
+
+PHASE 7 COMPLETE
+DURATION : 00h 00m 18s
+
+
+================================================================================
+PHASE 8 : Extrating bidSummary of Events
+START : 2026-06-29 18:40:39
+================================================================================
+[ITEM]    [P8] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:40:39 | Fetching bidSummary Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P8] [/events/Doc2908901484/bidSummary] 2026-06-29 18:40:45 | 1 Records Fetched
+[ITEM]    [P8] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:40:45 | Fetching bidSummary Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P8] [/events/Doc3177542740/bidSummary] 2026-06-29 18:40:51 | 1 Records Fetched
+[ITEM]    [P8] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:40:51 | Fetching bidSummary Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P8] [/events/Doc5690780609/bidSummary] 2026-06-29 18:40:56 | 1 Records Fetched
+
+PHASE 8 COMPLETE
+DURATION : 00h 00m 17s
+
+
+================================================================================
+PHASE 9 : Extrating awards of Events
+START : 2026-06-29 18:40:57
+================================================================================
+[ITEM]    [P9] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:40:57 | Fetching awards Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P9] [/events/Doc2908901484/awards] 2026-06-29 18:41:03 | 1 Records Fetched
+[ITEM]    [P9] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:41:03 | Fetching awards Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P9] [/events/Doc3177542740/awards] 2026-06-29 18:41:08 | 0 Records Fetched
+[ALERT]   [P9] 2026-06-29 18:41:08 | Empty Response: awards data couldn't be fetched for event: Doc3177542740
+[ITEM]    [P9] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:41:08 | Fetching awards Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P9] [/events/Doc5690780609/awards] 2026-06-29 18:41:12 | 0 Records Fetched
+[ALERT]   [P9] 2026-06-29 18:41:12 | Empty Response: awards data couldn't be fetched for event: Doc5690780609
+
+PHASE 9 COMPLETE
+DURATION : 00h 00m 15s
+
+
+================================================================================
+PHASE 10 : Extrating scenarios of Events
+START : 2026-06-29 18:41:12
+================================================================================
+[ITEM]    [P10] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:41:12 | Fetching scenarios Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P10] [/events/Doc2908901484/scenarios] 2026-06-29 18:41:18 | Loop Ended: Totally 4 records fetched [Loop Count: 1.0]
+[ITEM]    [P10] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:41:18 | Fetching scenarios Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P10] [/events/Doc3177542740/scenarios] 2026-06-29 18:41:25 | Loop Ended: Totally 3 records fetched [Loop Count: 1.0]
+[ITEM]    [P10] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:41:25 | Fetching scenarios Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P10] [/events/Doc5690780609/scenarios] 2026-06-29 18:41:32 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P10] 2026-06-29 18:41:32 | Empty Response: scenarios data couldn't be fetched for event: Doc5690780609
+
+PHASE 10 COMPLETE
+DURATION : 00h 00m 20s
+
+
+================================================================================
+PHASE 11 : Extrating rules of Events
+START : 2026-06-29 18:41:32
+================================================================================
+[ITEM]    [P11] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:41:32 | Fetching rules Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P11] [/events/Doc2908901484/rules] 2026-06-29 18:41:38 | Loop Ended: Totally 126 records fetched [Loop Count: 1.0]
+[ITEM]    [P11] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:41:38 | Fetching rules Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P11] [/events/Doc3177542740/rules] 2026-06-29 18:41:45 | Loop Ended: Totally 126 records fetched [Loop Count: 1.0]
+[ITEM]    [P11] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:41:45 | Fetching rules Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P11] [/events/Doc5690780609/rules] 2026-06-29 18:41:51 | Loop Ended: Totally 127 records fetched [Loop Count: 1.0]
+
+PHASE 11 COMPLETE
+DURATION : 00h 00m 18s
+
+
+================================================================================
+PHASE 12 : Extrating messages of Events
+START : 2026-06-29 18:41:51
+================================================================================
+[ITEM]    [P12] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:41:51 | Fetching messages Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P12] [/events/Doc2908901484/messages] 2026-06-29 18:41:57 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[ITEM]    [P12] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:41:57 | Fetching messages Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P12] [/events/Doc3177542740/messages] 2026-06-29 18:42:04 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P12] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:42:04 | Fetching messages Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P12] [/events/Doc5690780609/messages] 2026-06-29 18:42:11 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+
+PHASE 12 COMPLETE
+DURATION : 00h 00m 19s
+
+
+================================================================================
+PHASE 13 : Extrating auditLogs of Events
+START : 2026-06-29 18:42:11
+================================================================================
+[ITEM]    [P13] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:42:11 | Fetching auditLogs Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P13] [/events/Doc2908901484/auditLogs] 2026-06-29 18:42:16 | Loop Ended: Totally 22 records fetched [Loop Count: 1.0]
+[ITEM]    [P13] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:42:16 | Fetching auditLogs Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P13] [/events/Doc3177542740/auditLogs] 2026-06-29 18:42:21 | Loop Ended: Totally 17 records fetched [Loop Count: 1.0]
+[ITEM]    [P13] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:42:21 | Fetching auditLogs Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P13] [/events/Doc5690780609/auditLogs] 2026-06-29 18:42:26 | Loop Ended: Totally 10 records fetched [Loop Count: 1.0]
+
+PHASE 13 COMPLETE
+DURATION : 00h 00m 15s
+
+
+================================================================================
+PHASE 14 : Extrating rounds of Events
+START : 2026-06-29 18:42:26
+================================================================================
+[ITEM]    [P14] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:42:26 | Fetching rounds Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ERROR]   [P14] 2026-06-29 18:42:32 | Error in API Endpoint /events/Doc2908901484/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc2908901484/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P14] 2026-06-29 18:42:32 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc2908901484 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-29 18:42:32 | Empty Response: rounds data couldn't be fetched for event: Doc2908901484
+[ITEM]    [P14] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:42:32 | Fetching rounds Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ERROR]   [P14] 2026-06-29 18:42:38 | Error in API Endpoint /events/Doc3177542740/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc3177542740/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P14] 2026-06-29 18:42:38 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc3177542740 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-29 18:42:38 | Empty Response: rounds data couldn't be fetched for event: Doc3177542740
+[ITEM]    [P14] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:42:38 | Fetching rounds Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ERROR]   [P14] 2026-06-29 18:42:44 | Error in API Endpoint /events/Doc5690780609/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P14] 2026-06-29 18:42:44 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc5690780609 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-29 18:42:44 | Empty Response: rounds data couldn't be fetched for event: Doc5690780609
+
+PHASE 14 COMPLETE
+DURATION : 00h 00m 18s
+
+
+================================================================================
+PHASE 15 : Extrating grades of Events
+START : 2026-06-29 18:42:44
+================================================================================
+[ITEM]    [P15] [Project: 1/2 :: Event: 1/1] 2026-06-29 18:42:44 | Fetching grades Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P15] [/events/Doc2908901484/grades] 2026-06-29 18:42:49 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P15] [Project: 2/2 :: Event: 1/1] 2026-06-29 18:42:49 | Fetching grades Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P15] [/events/Doc3177542740/grades] 2026-06-29 18:42:54 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P15] [Project: 3/2 :: Event: 1/1] 2026-06-29 18:42:54 | Fetching grades Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P15] [/events/Doc5690780609/grades] 2026-06-29 18:42:58 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+
+PHASE 15 COMPLETE
+DURATION : 00h 00m 14s
+
+
+================================================================================
+PHASE 16 : Extracting Key Metrics for sourcing_event_details
+START : 2026-06-29 18:42:58
+================================================================================
+[SUCCESS] [P16] 2026-06-29 18:42:58 | sourcing_event_details data extracted!
+
+PHASE 16 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 17 : Initiating KEY Layer Data Upload
+START : 2026-06-29 18:42:58
+================================================================================
+[INFO]    [P17] 2026-06-29 18:42:58 | AribaStaging DB Connection Successful
+[ERROR]   [P17] 2026-06-29 18:42:59 | Error in sourcing_event_details Table: Execution failed on sql 'INSERT INTO sourcing_event_details (event_id, event_title, event_type_name, regions, commodities, event_date, workspace_id, internalid, item_terms, begin_date, end_date, document_type, document_title, document_id, bid_message, bid_terms, commodity_name, commodity_unique_name) VALUES (:event_id, :event_title, :event_type_name, :regions, :commodities, :event_date, :workspace_id, :internalid, :item_terms, :begin_date, :end_date, :document_type, :document_title, :document_id, :bid_message, :bid_terms, :commodity_name, :commodity_unique_name)': (pyodbc.IntegrityError) ('23000', "[23000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Violation of PRIMARY KEY constraint 'PK_Sourcing_Event_details'. Cannot insert duplicate key in object 'dbo.sourcing_event_details'. The duplicate key value is (Doc2908901484). (2627) (SQLParamData); [23000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+[SQL: INSERT INTO sourcing_event_details (event_id, event_title, event_type_name, regions, commodities, event_date, workspace_id, internalid, item_terms, begin_date, end_date, document_type, document_title, document_id, bid_message, bid_terms, commodity_na ... 6428 characters truncated ... ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Doc2908901484', '6000000075 prueba imputacion IMC2', 'RFP', '', '', datetime.datetime(2021, 3, 22, 21, 30, 8, 589000), 'WS2908901475', 'Doc2908901484', '[{"title": "Fecha de validez de la oferta", "fieldId": "RQADATE", "valueTypeName": "Date", "isMultiValue": false, "acceptableValues": "AnyValue", "is ... (10 characters truncated) ... t": false, "rollup": false, "references": [], "value": {"dateValue": "2021-03-31T10:55:00.000+0000"}, "rankOrder": 0, "prerequisiteReviewStatus": 0}]', datetime.datetime(2021, 3, 22, 21, 31, 58, 505000), datetime.datetime(2021, 3, 22, 21, 31, 58, 674000), 'Approval', 'Aprobación de evento publicado', 'Doc2908901484', 'Evento Doc2908901484 6000000075 prueba imputacion IMC2: La respuesta (ID=ID1627095504) la ha enviado el participante SELIN SRL para su procesamiento. ... (38 characters truncated) ... vento, visite el sitio de Americas Mining Corporation - TEST en https://amc-T.sourcing.ariba.com/ad/webjumper?itemID=AJOKAHSD1rFIw3L&awcharset=UTF-8.', '[{"title": "Fecha de validez de la oferta", "fieldId": "RQADATE", "valueTypeName": "Date", "isMultiValue": false, "acceptableValues": "AnyValue", "pr ... (814 characters truncated) ... ecificValues": false, "allowParticipantOtherValue": false, "hideResponseFromEachOther": true, "teamAccessControl": [], "additionalEditorGroups": []}]', None, None, 'Doc2908901484', '6000000075 prueba imputacion IMC2', 'RFP', '', '', datetime.datetime(2021, 3, 22, 21, 30, 8, 589000), 'WS2908901475', 'Doc2908901484', '[{"title": "Fecha de validez de la oferta", "fieldId": "RQADATE", "valueTypeName": "Date", "isMultiValue": false, "acceptableValues": "AnyValue", "is ... (10 characters truncated) ... t": false, "rollup": false, "references": [], "value": {"dateValue": "2021-03-31T10:55:00.000+0000"}, "rankOrder": 0, "prerequisiteReviewStatus": 0}]', datetime.datetime(2021, 3, 22, 21, 31, 58, 505000), datetime.datetime(2021, 3, 22, 21, 31, 58, 674000), 'Approval', 'Aprobación de evento publicado', 'Doc2908901484', 'Evento Doc2908901484 6000000075 prueba imputacion IMC2: La respuesta (ID=ID1627095504) la ha enviado el participante SELIN SRL para su procesamiento. ... (38 characters truncated) ... vento, visite el sitio de Americas Mining Corporation - TEST en https://amc-T.sourcing.ariba.com/ad/webjumper?itemID=AJOKAHSD1rFIw3L&awcharset=UTF-8.', '[{"title": "Contacto", "fieldId": "RQASTRING", "valueTypeName": "MultilineFreeText", "isMultiValue": false, "acceptableValues": "AnyValue", "precisio ... (935 characters truncated) ... ecificValues": false, "allowParticipantOtherValue": false, "hideResponseFromEachOther": true, "teamAccessControl": [], "additionalEditorGroups": []}]', None, None, 'Doc2908901484', '6000000075 prueba imputacion IMC2', 'RFP', '', '', datetime.datetime(2021, 3, 22, 21, 30, 8, 589000), 'WS2908901475', 'Doc2908901484', '[{"title": "Fecha de validez de la oferta", "fieldId": "RQADATE", "valueTypeName": "Date", "isMultiValue": false, "acceptableValues": "AnyValue", "is ... (10 characters truncated) ... t": false, "rollup": false, "references": [], "value": {"dateValue": "2021-03-31T10:55:00.000+0000"}, "rankOrder": 0, "prerequisiteReviewStatus": 0}]', datetime.datetime(2021, 3, 22, 21, 31, 58, 505000), datetime.datetime(2021, 3, 22, 21, 31, 58, 674000), 'Approval', 'Aprobación de evento publicado', 'Doc2908901484' ... 1988 parameters truncated ... '', datetime.datetime(2021, 9, 28, 14, 3, 18, 161000), 'WS3177539925', 'Doc3177542740', None, None, None, 'Todo', 'Publicar RFP', 'Doc3177542740', 'Ha sido incorporado como miembro de equipo al evento Doc3177542740 6000000965-STK-058-VOLVO (E), cuyo inicio está establecido para martes, 28 septiem ... (353 characters truncated) ... regunta, póngase en contacto con LIZZETTE CARMEN SIMBORTH LOZADA llamando\nal  o a través del correo electrónico lsimborth.dummy@SouthernPeru.com.pe.', '[{"title": "Name", "fieldId": "RQASHORTSTRING2", "valueTypeName": "ShortText", "isMultiValue": false, "acceptableValues": "AnyValue", "precision": 2, ... (779 characters truncated) ... ecificValues": false, "allowParticipantOtherValue": false, "hideResponseFromEachOther": true, "teamAccessControl": [], "additionalEditorGroups": []}]', None, None, 'Doc3177542740', '6000000965-STK-058-VOLVO (E)', 'RFP', '', '', datetime.datetime(2021, 9, 28, 14, 3, 18, 161000), 'WS3177539925', 'Doc3177542740', None, None, None, 'Todo', 'Publicar RFP', 'Doc3177542740', 'Ha sido incorporado como miembro de equipo al evento Doc3177542740 6000000965-STK-058-VOLVO (E), cuyo inicio está establecido para martes, 28 septiem ... (353 characters truncated) ... regunta, póngase en contacto con LIZZETTE CARMEN SIMBORTH LOZADA llamando\nal  o a través del correo electrónico lsimborth.dummy@SouthernPeru.com.pe.', '[{"title": "Phone", "fieldId": "RQASHORTSTRING2", "valueTypeName": "ShortText", "isMultiValue": false, "acceptableValues": "AnyValue", "precision": 2 ... (781 characters truncated) ... ecificValues": false, "allowParticipantOtherValue": false, "hideResponseFromEachOther": true, "teamAccessControl": [], "additionalEditorGroups": []}]', None, None, 'Doc3177542740', '6000000965-STK-058-VOLVO (E)', 'RFP', '', '', datetime.datetime(2021, 9, 28, 14, 3, 18, 161000), 'WS3177539925', 'Doc3177542740', None, None, None, 'Todo', 'Publicar RFP', 'Doc3177542740', 'Ha sido incorporado como miembro de equipo al evento Doc3177542740 6000000965-STK-058-VOLVO (E), cuyo inicio está establecido para martes, 28 septiem ... (353 characters truncated) ... regunta, póngase en contacto con LIZZETTE CARMEN SIMBORTH LOZADA llamando\nal  o a través del correo electrónico lsimborth.dummy@SouthernPeru.com.pe.', '[{"title": "Email", "fieldId": "RQASHORTSTRING2", "valueTypeName": "ShortText", "isMultiValue": false, "acceptableValues": "AnyValue", "precision": 2 ... (781 characters truncated) ... ecificValues": false, "allowParticipantOtherValue": false, "hideResponseFromEachOther": true, "teamAccessControl": [], "additionalEditorGroups": []}]', None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj).
+[ERROR]   [P17] 2026-06-29 18:42:59 | Please check the error_log.txt for more details
+
+PHASE 17 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 18 : Convert Sourcing and Events Details into Excel
+START : 2026-06-29 18:42:59
+================================================================================
+[SUCCESS] [P18] 2026-06-29 18:43:00 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 18 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PROCESS FINISHED : 2026-06-29 18:43:00
+DURATION : 00h 04m 24s
+================================================================================

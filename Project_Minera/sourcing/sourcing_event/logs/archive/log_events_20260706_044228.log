@@ -1,0 +1,46 @@
+================================================================================
+PROCESS STARTED : 2026-07-06 04:42:28.180229
+================================================================================
+[INFO]    [P0] 2026-07-06 04:42:34 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Key Metrics for sourcing_document_file_registry
+START : 2026-07-06 04:42:34
+================================================================================
+[INFO]    [P1] 2026-07-06 04:42:34 | Number of Duplicate Records Removed: 0
+[INFO]    [P1] 2026-07-06 04:42:35 | Check sourcing_document_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P1] 2026-07-06 04:42:35 | sourcing_document_file_registry key metrics extracted
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 2 : Initiating KEY Layer Data Upload
+START : 2026-07-06 04:42:35
+================================================================================
+[INFO]    [P2] 2026-07-06 04:42:35 | AribaStaging DB Connection Successful
+[ERROR]   [P2] 2026-07-06 04:42:36 | Error in sourcing_document_details Table: Execution failed on sql 'INSERT INTO sourcing_document_details (projectid, document_id, filename, "path where the file is downloaded") VALUES (:projectid, :document_id, :filename, :path_where_the_file_is_downloaded)': (pyodbc.ProgrammingError) ('42S22', "[42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'path where the file is downloaded'. (207) (SQLExecDirectW); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'path where the file is downloaded'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Statement(s) could not be prepared. (8180)")
+[SQL: INSERT INTO sourcing_document_details (projectid, document_id, filename, [path where the file is downloaded]) VALUES (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?), (?, ?, ?, ?)]
+[parameters: ('WS1004261129', 'Doc1004261143', 'RFI_Interno.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B31EED408-6449-4B79-996B-597DCC976AC6%7D&file=RFI_Interno.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261144', 'Ahorros preliminares.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B4678E45B-5EFB-4C0E-A2CA-D9710ACE9932%7D&file=Ahorros%20preliminares.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261142', 'AnálisisSituacionActual.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BC6703AFF-CFFA-4A07-8F76-74EFC1735A4D%7D&file=An%C3%A1lisisSituacionActual.pptx&action=edit&mobileredirect=true', 'WS1004261129', 'Doc1004261139', 'Analisis cualitativo.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B48C9BBD8-B39F-485B-BE21-E30DC07317EB%7D&file=Analisis%20cualitativo.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261140', 'Gasto Historico.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B3C4874D0-14D3-4074-A89C-562883861110%7D&file=Gasto%20Historico.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261141', 'Baseline.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B1B9600A9-0838-4EEE-8CDB-A33F36C7C5A8%7D&file=Baseline.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261148', 'AnalisisCualitativo.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B1ACBA873-56C6-49FD-AFCB-9C4CD07C7D7A%7D&file=AnalisisCualitativo.pptx&action=edit&mobileredirect=true', 'WS1004261129', 'Doc1004261146', 'Minuta Reunion.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BCA6FFF63-32CD-4EEE-B07F-90C525E98D03%7D&file=Minuta%20Reunion.docx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261147', 'herramientasDeAnalisis.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B14CDE413-9B7E-4F7D-A05D-C758B867169A%7D&file=herramientasDeAnalisis.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261151', 'Conclusiones RFP.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B4FE09739-07A5-4A83-93E9-EDCDB3B87D2E%7D&file=Conclusiones%20RFP.docx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261153', 'formulas.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B9D2304AE-D181-48D3-A65B-E7A95FE53A5E%7D&file=formulas.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261156', 'Presentacion Final.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BE5340CF2-A9A3-4D07-8CE6-6770371F9AF7%7D&file=Presentacion%20Final.pptx&action=edit&mobileredirect=true', 'WS1004261129', 'Doc1004261155', 'Escenarios final.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BE60FBCD3-B1A6-475D-9732-59F42DA8D729%7D&file=Escenarios%20final.xlsx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261161', 'Leccionaes Aprendidas.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B81708F6F-A417-4A96-AF43-66A181CB8D52%7D&file=Leccionaes%20Aprendidas.docx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261160', 'Resumen Ejecutivo.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BBD6D03D1-15FB-4A46-A9DF-BA46B1468C95%7D&file=Resumen%20Ejecutivo.docx&action=default&mobileredirect=true', 'WS1004261129', 'Doc1004261159', 'Guía condiciones comerciales.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BBC7D9735-21C7-4DD4-8413-7EAF32AEEEF7%7D&file=Gu%C3%ADa%20condiciones%20comerciales.pptx&action=edit&mobileredirect=true', 'WS1004261129', 'Doc1004261158', 'Acuerdo de suministro.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BFB4B1A42-BAF0-4617-AEE2-D28D8BEB6601%7D&file=Acuerdo%20de%20suministro.docx&action=default&mobileredirect=true')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P2] 2026-07-06 04:42:36 | Please check the error_log.txt for more details
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 3 : Convert Sourcing and Events Details into Excel
+START : 2026-07-06 04:42:36
+================================================================================
+[SUCCESS] [P3] 2026-07-06 04:42:36 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-06 04:42:36
+DURATION : 00h 00m 08s
+================================================================================

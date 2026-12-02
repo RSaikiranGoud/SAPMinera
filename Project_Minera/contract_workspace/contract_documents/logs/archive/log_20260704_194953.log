@@ -1,0 +1,48 @@
+================================================================================
+PROCESS STARTED : 2026-07-04 19:49:53.461040
+================================================================================
+[INFO]    [P0] 2026-07-04 19:49:54 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-04 19:49:54 | Run Mode: TEST
+[META] 2026-07-04 19:49:54 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-04 19:49:54
+================================================================================
+[INFO]    [P1] 2026-07-04 19:49:56 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-04 19:49:56 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-04 19:49:56 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-04 19:50:15 | Run Mode: TEST
+[META] 2026-07-04 19:50:15 | Test Run: True
+[WARNING]    [P1] 2026-07-04 19:50:22 | Excel file './contract_workspace/data/contract_documents_metadata.xlsx' does not exist.
+[WARNING]    [P1] 2026-07-04 19:50:22 | Excel file './contract_workspace/data/contract_documents_error.xlsx' does not exist.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 27s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-04 19:50:22
+================================================================================
+[ITEM]    [P2] [Contract: 1/2] 2026-07-04 19:50:29 | Fetching Documnets for Contract [CW2243578]
+[INFO]    [P2] 2026-07-04 19:51:21 | Refreshing authentication context for Contract Line Items API...
+[ERROR]   [P2] 2026-07-04 19:52:10 | Error fetching Contract Document details of CW2243578 : 'list' object has no attribute 'items'
+[ERROR]   [P2] 2026-07-04 19:52:10 | Error in Contract Workspaces: Cannot convert AttributeError("'list' object has no attribute 'items'") to Excel
+
+PHASE 2 COMPLETE
+DURATION : 00h 01m 47s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-04 19:52:10
+DURATION : 00h 02m 16s
+================================================================================

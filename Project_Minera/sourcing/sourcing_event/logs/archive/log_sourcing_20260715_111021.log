@@ -1,0 +1,855 @@
+================================================================================
+PROCESS STARTED : 2026-07-15 11:10:21.977552
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-15 11:10:21 | Run Mode: TEST
+[META] 2026-07-15 11:10:21 | Test Run: False
+[INFO]    [P0] 2026-07-15 11:10:23 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-15 11:10:23
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-15 11:10:25 | Loop Ended: Totally 283 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-15 11:10:25 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 2 : Extrating messages of Events
+START : 2026-07-15 11:10:25
+================================================================================
+[ITEM]    [P2] [Project: 1/276 :: Event: 1/1] 2026-07-15 11:10:25 | Fetching messages Details of Event: Doc5764051229 [Project ID: WS5764051220]
+[ITEM]    [P2] [/events/Doc5764051229/messages] 2026-07-15 11:10:26 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:10:26 | Empty Response: messages data couldn't be fetched for event: Doc5764051229
+[ITEM]    [P2] [Project: 2/276 :: Event: 1/1] 2026-07-15 11:10:26 | Fetching messages Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events/Doc5690780609/messages] 2026-07-15 11:10:32 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 3/276 :: Event: 1/1] 2026-07-15 11:10:32 | Fetching messages Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P2] [/events/Doc4549224290/messages] 2026-07-15 11:10:37 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:10:37 | Empty Response: messages data couldn't be fetched for event: Doc4549224290
+[ITEM]    [P2] [Project: 4/276 :: Event: 1/1] 2026-07-15 11:10:37 | Fetching messages Details of Event: Doc4549224262 [Project ID: WS4549224253]
+[ITEM]    [P2] [/events/Doc4549224262/messages] 2026-07-15 11:10:42 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:10:42 | Empty Response: messages data couldn't be fetched for event: Doc4549224262
+[ITEM]    [P2] [Project: 5/276 :: Event: 1/1] 2026-07-15 11:10:42 | Fetching messages Details of Event: Doc4549224234 [Project ID: WS4549224225]
+[ITEM]    [P2] [/events/Doc4549224234/messages] 2026-07-15 11:10:47 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:10:47 | Empty Response: messages data couldn't be fetched for event: Doc4549224234
+[ITEM]    [P2] [Project: 6/276 :: Event: 1/1] 2026-07-15 11:10:47 | Fetching messages Details of Event: Doc4549224206 [Project ID: WS4549224197]
+[ITEM]    [P2] [/events/Doc4549224206/messages] 2026-07-15 11:10:52 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:10:52 | Empty Response: messages data couldn't be fetched for event: Doc4549224206
+[ITEM]    [P2] [Project: 7/276 :: Event: 1/1] 2026-07-15 11:10:52 | Fetching messages Details of Event: Doc4549224178 [Project ID: WS4549224069]
+[ITEM]    [P2] [/events/Doc4549224178/messages] 2026-07-15 11:10:57 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:10:57 | Empty Response: messages data couldn't be fetched for event: Doc4549224178
+[ITEM]    [P2] [Project: 8/276 :: Event: 1/1] 2026-07-15 11:10:57 | Fetching messages Details of Event: Doc4549224054 [Project ID: WS4549224046]
+[ITEM]    [P2] [/events/Doc4549224054/messages] 2026-07-15 11:11:02 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:02 | Empty Response: messages data couldn't be fetched for event: Doc4549224054
+[ITEM]    [P2] [Project: 9/276 :: Event: 1/1] 2026-07-15 11:11:02 | Fetching messages Details of Event: Doc4549224027 [Project ID: WS4549224018]
+[ITEM]    [P2] [/events/Doc4549224027/messages] 2026-07-15 11:11:08 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:08 | Empty Response: messages data couldn't be fetched for event: Doc4549224027
+[ITEM]    [P2] [Project: 10/276 :: Event: 1/1] 2026-07-15 11:11:08 | Fetching messages Details of Event: Doc4549223999 [Project ID: WS4549223990]
+[ITEM]    [P2] [/events/Doc4549223999/messages] 2026-07-15 11:11:13 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:13 | Empty Response: messages data couldn't be fetched for event: Doc4549223999
+[ITEM]    [P2] [Project: 11/276 :: Event: 1/1] 2026-07-15 11:11:13 | Fetching messages Details of Event: Doc4549223971 [Project ID: WS4549223962]
+[ITEM]    [P2] [/events/Doc4549223971/messages] 2026-07-15 11:11:18 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:18 | Empty Response: messages data couldn't be fetched for event: Doc4549223971
+[ITEM]    [P2] [Project: 12/276 :: Event: 1/1] 2026-07-15 11:11:18 | Fetching messages Details of Event: Doc4549223947 [Project ID: WS4549223939]
+[ITEM]    [P2] [/events/Doc4549223947/messages] 2026-07-15 11:11:23 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:23 | Empty Response: messages data couldn't be fetched for event: Doc4549223947
+[ITEM]    [P2] [Project: 13/276 :: Event: 1/1] 2026-07-15 11:11:23 | Fetching messages Details of Event: Doc4549223924 [Project ID: WS4549223916]
+[ITEM]    [P2] [/events/Doc4549223924/messages] 2026-07-15 11:11:28 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:28 | Empty Response: messages data couldn't be fetched for event: Doc4549223924
+[ITEM]    [P2] [Project: 14/276 :: Event: 1/1] 2026-07-15 11:11:28 | Fetching messages Details of Event: Doc4549223901 [Project ID: WS4549223893]
+[ITEM]    [P2] [/events/Doc4549223901/messages] 2026-07-15 11:11:35 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:35 | Empty Response: messages data couldn't be fetched for event: Doc4549223901
+[ITEM]    [P2] [Project: 15/276 :: Event: 1/1] 2026-07-15 11:11:35 | Fetching messages Details of Event: Doc4549223878 [Project ID: WS4549223770]
+[ITEM]    [P2] [/events/Doc4549223878/messages] 2026-07-15 11:11:41 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:41 | Empty Response: messages data couldn't be fetched for event: Doc4549223878
+[ITEM]    [P2] [Project: 16/276 :: Event: 1/1] 2026-07-15 11:11:41 | Fetching messages Details of Event: Doc4549223755 [Project ID: WS4549223747]
+[ITEM]    [P2] [/events/Doc4549223755/messages] 2026-07-15 11:11:46 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:46 | Empty Response: messages data couldn't be fetched for event: Doc4549223755
+[ITEM]    [P2] [Project: 17/276 :: Event: 1/1] 2026-07-15 11:11:46 | Fetching messages Details of Event: Doc4549223732 [Project ID: WS4549223724]
+[ITEM]    [P2] [/events/Doc4549223732/messages] 2026-07-15 11:11:51 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:51 | Empty Response: messages data couldn't be fetched for event: Doc4549223732
+[ITEM]    [P2] [Project: 18/276 :: Event: 1/1] 2026-07-15 11:11:51 | Fetching messages Details of Event: Doc4549223709 [Project ID: WS4549223701]
+[ITEM]    [P2] [/events/Doc4549223709/messages] 2026-07-15 11:11:55 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:11:55 | Empty Response: messages data couldn't be fetched for event: Doc4549223709
+[ITEM]    [P2] [Project: 19/276 :: Event: 1/1] 2026-07-15 11:11:55 | Fetching messages Details of Event: Doc4549223686 [Project ID: WS4549223678]
+[ITEM]    [P2] [/events/Doc4549223686/messages] 2026-07-15 11:12:00 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:00 | Empty Response: messages data couldn't be fetched for event: Doc4549223686
+[ITEM]    [P2] [Project: 20/276 :: Event: 1/1] 2026-07-15 11:12:00 | Fetching messages Details of Event: Doc4549223663 [Project ID: WS4549223655]
+[ITEM]    [P2] [/events/Doc4549223663/messages] 2026-07-15 11:12:05 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:05 | Empty Response: messages data couldn't be fetched for event: Doc4549223663
+[ITEM]    [P2] [Project: 21/276 :: Event: 1/1] 2026-07-15 11:12:05 | Fetching messages Details of Event: Doc4549223640 [Project ID: WS4549223632]
+[ITEM]    [P2] [/events/Doc4549223640/messages] 2026-07-15 11:12:11 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:11 | Empty Response: messages data couldn't be fetched for event: Doc4549223640
+[ITEM]    [P2] [Project: 22/276 :: Event: 1/1] 2026-07-15 11:12:11 | Fetching messages Details of Event: Doc4549223613 [Project ID: WS4549223604]
+[ITEM]    [P2] [/events/Doc4549223613/messages] 2026-07-15 11:12:18 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:18 | Empty Response: messages data couldn't be fetched for event: Doc4549223613
+[ITEM]    [P2] [Project: 23/276 :: Event: 1/1] 2026-07-15 11:12:18 | Fetching messages Details of Event: Doc4549223593 [Project ID: WS4549223588]
+[ITEM]    [P2] [/events/Doc4549223593/messages] 2026-07-15 11:12:25 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:25 | Empty Response: messages data couldn't be fetched for event: Doc4549223593
+[ITEM]    [P2] [Project: 24/276 :: Event: 1/1] 2026-07-15 11:12:25 | Fetching messages Details of Event: Doc4549223461 [Project ID: WS4549223452]
+[ITEM]    [P2] [/events/Doc4549223461/messages] 2026-07-15 11:12:31 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:31 | Empty Response: messages data couldn't be fetched for event: Doc4549223461
+[ITEM]    [P2] [Project: 25/276 :: Event: 1/1] 2026-07-15 11:12:31 | Fetching messages Details of Event: Doc4549223436 [Project ID: WS4549223427]
+[ITEM]    [P2] [/events/Doc4549223436/messages] 2026-07-15 11:12:36 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:36 | Empty Response: messages data couldn't be fetched for event: Doc4549223436
+[ITEM]    [P2] [Project: 26/276 :: Event: 1/1] 2026-07-15 11:12:36 | Fetching messages Details of Event: Doc4549223408 [Project ID: WS4549223399]
+[ITEM]    [P2] [/events/Doc4549223408/messages] 2026-07-15 11:12:42 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:42 | Empty Response: messages data couldn't be fetched for event: Doc4549223408
+[ITEM]    [P2] [Project: 27/276 :: Event: 1/1] 2026-07-15 11:12:42 | Fetching messages Details of Event: Doc4549223380 [Project ID: WS4549223371]
+[ITEM]    [P2] [/events/Doc4549223380/messages] 2026-07-15 11:12:47 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:47 | Empty Response: messages data couldn't be fetched for event: Doc4549223380
+[ITEM]    [P2] [Project: 28/276 :: Event: 1/1] 2026-07-15 11:12:47 | Fetching messages Details of Event: SYS0136 [Project ID: SYS0276]
+[ITEM]    [P2] [/events/SYS0136/messages] 2026-07-15 11:12:53 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:53 | Empty Response: messages data couldn't be fetched for event: SYS0136
+[ITEM]    [P2] [Project: 29/276 :: Event: 1/1] 2026-07-15 11:12:53 | Fetching messages Details of Event: Doc3870122711 [Project ID: WS3870122702]
+[ITEM]    [P2] [/events/Doc3870122711/messages] 2026-07-15 11:12:59 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:12:59 | Empty Response: messages data couldn't be fetched for event: Doc3870122711
+[ITEM]    [P2] [Project: 30/276 :: Event: 1/1] 2026-07-15 11:12:59 | Fetching messages Details of Event: SYS0139 [Project ID: SYS0279]
+[ITEM]    [P2] [/events/SYS0139/messages] 2026-07-15 11:13:04 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:04 | Empty Response: messages data couldn't be fetched for event: SYS0139
+[ITEM]    [P2] [Project: 31/276 :: Event: 1/1] 2026-07-15 11:13:04 | Fetching messages Details of Event: SYS0138 [Project ID: SYS0278]
+[ITEM]    [P2] [/events/SYS0138/messages] 2026-07-15 11:13:09 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:09 | Empty Response: messages data couldn't be fetched for event: SYS0138
+[ITEM]    [P2] [Project: 32/276 :: Event: 1/1] 2026-07-15 11:13:09 | Fetching messages Details of Event: SYS0137 [Project ID: SYS0277]
+[ITEM]    [P2] [/events/SYS0137/messages] 2026-07-15 11:13:15 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:15 | Empty Response: messages data couldn't be fetched for event: SYS0137
+[ITEM]    [P2] [Project: 33/276 :: Event: 1/1] 2026-07-15 11:13:15 | Fetching messages Details of Event: SYS0135 [Project ID: SYS0275]
+[ITEM]    [P2] [/events/SYS0135/messages] 2026-07-15 11:13:20 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:20 | Empty Response: messages data couldn't be fetched for event: SYS0135
+[ITEM]    [P2] [Project: 34/276 :: Event: 1/1] 2026-07-15 11:13:20 | Fetching messages Details of Event: Doc3315251777 [Project ID: WS3312460768]
+[ITEM]    [P2] [/events/Doc3315251777/messages] 2026-07-15 11:13:27 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:27 | Empty Response: messages data couldn't be fetched for event: Doc3315251777
+[ITEM]    [P2] [Project: 35/276 :: Event: 1/1] 2026-07-15 11:13:27 | Fetching messages Details of Event: Doc3256244806 [Project ID: WS3256244797]
+[ITEM]    [P2] [/events/Doc3256244806/messages] 2026-07-15 11:13:32 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:32 | Empty Response: messages data couldn't be fetched for event: Doc3256244806
+[ITEM]    [P2] [Project: 36/276 :: Event: 1/1] 2026-07-15 11:13:32 | Fetching messages Details of Event: SYS0133 [Project ID: SYS0273]
+[ITEM]    [P2] [/events/SYS0133/messages] 2026-07-15 11:13:36 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:36 | Empty Response: messages data couldn't be fetched for event: SYS0133
+[ITEM]    [P2] [Project: 37/276 :: Event: 1/1] 2026-07-15 11:13:36 | Fetching messages Details of Event: SYS0134 [Project ID: SYS0274]
+[ITEM]    [P2] [/events/SYS0134/messages] 2026-07-15 11:13:41 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:41 | Empty Response: messages data couldn't be fetched for event: SYS0134
+[ITEM]    [P2] [Project: 38/276 :: Event: 1/1] 2026-07-15 11:13:41 | Fetching messages Details of Event: Doc3187750887 [Project ID: WS3187750878]
+[ITEM]    [P2] [/events/Doc3187750887/messages] 2026-07-15 11:13:46 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:46 | Empty Response: messages data couldn't be fetched for event: Doc3187750887
+[ITEM]    [P2] [Project: 39/276 :: Event: 1/1] 2026-07-15 11:13:46 | Fetching messages Details of Event: Doc3187703653 [Project ID: WS3187703644]
+[ITEM]    [P2] [/events/Doc3187703653/messages] 2026-07-15 11:13:51 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:51 | Empty Response: messages data couldn't be fetched for event: Doc3187703653
+[ITEM]    [P2] [Project: 40/276 :: Event: 1/1] 2026-07-15 11:13:51 | Fetching messages Details of Event: Doc3187703617 [Project ID: WS3187703608]
+[ITEM]    [P2] [/events/Doc3187703617/messages] 2026-07-15 11:13:56 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:13:56 | Empty Response: messages data couldn't be fetched for event: Doc3187703617
+[ITEM]    [P2] [Project: 41/276 :: Event: 1/1] 2026-07-15 11:13:56 | Fetching messages Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P2] [/events/Doc3177542740/messages] 2026-07-15 11:14:07 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 42/276 :: Event: 1/1] 2026-07-15 11:14:07 | Fetching messages Details of Event: Doc3177542722 [Project ID: WS3177539596]
+[ITEM]    [P2] [/events/Doc3177542722/messages] 2026-07-15 11:14:19 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 43/276 :: Event: 1/1] 2026-07-15 11:14:19 | Fetching messages Details of Event: Doc3172833355 [Project ID: WS3172833346]
+[ITEM]    [P2] [/events/Doc3172833355/messages] 2026-07-15 11:14:25 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:25 | Empty Response: messages data couldn't be fetched for event: Doc3172833355
+[ITEM]    [P2] [Project: 44/276 :: Event: 1/1] 2026-07-15 11:14:25 | Fetching messages Details of Event: Doc3172280730 [Project ID: WS3172280721]
+[ITEM]    [P2] [/events/Doc3172280730/messages] 2026-07-15 11:14:30 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:30 | Empty Response: messages data couldn't be fetched for event: Doc3172280730
+[ITEM]    [P2] [Project: 45/276 :: Event: 1/1] 2026-07-15 11:14:30 | Fetching messages Details of Event: Doc3166819616 [Project ID: WS3166819607]
+[ITEM]    [P2] [/events/Doc3166819616/messages] 2026-07-15 11:14:35 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:35 | Empty Response: messages data couldn't be fetched for event: Doc3166819616
+[ITEM]    [P2] [Project: 46/276 :: Event: 1/1] 2026-07-15 11:14:35 | Fetching messages Details of Event: Doc3142884111 [Project ID: WS3142884102]
+[ITEM]    [P2] [/events/Doc3142884111/messages] 2026-07-15 11:14:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:39 | Empty Response: messages data couldn't be fetched for event: Doc3142884111
+[ITEM]    [P2] [Project: 47/276 :: Event: 1/1] 2026-07-15 11:14:39 | Fetching messages Details of Event: Doc3142884077 [Project ID: WS3142862068]
+[ITEM]    [P2] [/events/Doc3142884077/messages] 2026-07-15 11:14:44 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:44 | Empty Response: messages data couldn't be fetched for event: Doc3142884077
+[ITEM]    [P2] [Project: 48/276 :: Event: 1/1] 2026-07-15 11:14:44 | Fetching messages Details of Event: Doc3138937129 [Project ID: WS3138937120]
+[ITEM]    [P2] [/events/Doc3138937129/messages] 2026-07-15 11:14:49 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:49 | Empty Response: messages data couldn't be fetched for event: Doc3138937129
+[ITEM]    [P2] [Project: 49/276 :: Event: 1/1] 2026-07-15 11:14:49 | Fetching messages Details of Event: Doc3137399401 [Project ID: WS3137399392]
+[ITEM]    [P2] [/events/Doc3137399401/messages] 2026-07-15 11:14:53 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:53 | Empty Response: messages data couldn't be fetched for event: Doc3137399401
+[ITEM]    [P2] [Project: 50/276 :: Event: 1/1] 2026-07-15 11:14:53 | Fetching messages Details of Event: Doc3137322960 [Project ID: WS3137322951]
+[ITEM]    [P2] [/events/Doc3137322960/messages] 2026-07-15 11:14:58 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:14:58 | Empty Response: messages data couldn't be fetched for event: Doc3137322960
+[ITEM]    [P2] [Project: 51/276 :: Event: 1/1] 2026-07-15 11:14:58 | Fetching messages Details of Event: Doc3137222245 [Project ID: WS3137222236]
+[ITEM]    [P2] [/events/Doc3137222245/messages] 2026-07-15 11:15:03 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:03 | Empty Response: messages data couldn't be fetched for event: Doc3137222245
+[ITEM]    [P2] [Project: 52/276 :: Event: 1/1] 2026-07-15 11:15:03 | Fetching messages Details of Event: Doc3133350724 [Project ID: WS3133350715]
+[ITEM]    [P2] [/events/Doc3133350724/messages] 2026-07-15 11:15:07 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:07 | Empty Response: messages data couldn't be fetched for event: Doc3133350724
+[ITEM]    [P2] [Project: 53/276 :: Event: 1/1] 2026-07-15 11:15:07 | Fetching messages Details of Event: Doc3133350690 [Project ID: WS3133350681]
+[ITEM]    [P2] [/events/Doc3133350690/messages] 2026-07-15 11:15:12 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:12 | Empty Response: messages data couldn't be fetched for event: Doc3133350690
+[ITEM]    [P2] [Project: 54/276 :: Event: 1/1] 2026-07-15 11:15:12 | Fetching messages Details of Event: Doc3133329154 [Project ID: WS3133329145]
+[ITEM]    [P2] [/events/Doc3133329154/messages] 2026-07-15 11:15:18 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:18 | Empty Response: messages data couldn't be fetched for event: Doc3133329154
+[ITEM]    [P2] [Project: 55/276 :: Event: 1/1] 2026-07-15 11:15:18 | Fetching messages Details of Event: Doc3123276076 [Project ID: WS3123091167]
+[ITEM]    [P2] [/events/Doc3123276076/messages] 2026-07-15 11:15:23 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:23 | Empty Response: messages data couldn't be fetched for event: Doc3123276076
+[ITEM]    [P2] [Project: 56/276 :: Event: 1/1] 2026-07-15 11:15:23 | Fetching messages Details of Event: Doc3123091136 [Project ID: WS3123091127]
+[ITEM]    [P2] [/events/Doc3123091136/messages] 2026-07-15 11:15:27 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:27 | Empty Response: messages data couldn't be fetched for event: Doc3123091136
+[ITEM]    [P2] [Project: 57/276 :: Event: 1/1] 2026-07-15 11:15:27 | Fetching messages Details of Event: Doc3078537030 [Project ID: WS3078537021]
+[ITEM]    [P2] [/events/Doc3078537030/messages] 2026-07-15 11:15:32 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:32 | Empty Response: messages data couldn't be fetched for event: Doc3078537030
+[ITEM]    [P2] [Project: 58/276 :: Event: 1/1] 2026-07-15 11:15:32 | Fetching messages Details of Event: Doc3078536986 [Project ID: WS3078536977]
+[ITEM]    [P2] [/events/Doc3078536986/messages] 2026-07-15 11:15:38 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:38 | Empty Response: messages data couldn't be fetched for event: Doc3078536986
+[ITEM]    [P2] [Project: 59/276 :: Event: 1/1] 2026-07-15 11:15:38 | Fetching messages Details of Event: Doc3078516636 [Project ID: WS3078516627]
+[ITEM]    [P2] [/events/Doc3078516636/messages] 2026-07-15 11:15:45 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:15:45 | Empty Response: messages data couldn't be fetched for event: Doc3078516636
+[ITEM]    [P2] [Project: 60/276 :: Event: 1/1] 2026-07-15 11:15:45 | Fetching messages Details of Event: Doc3069077145 [Project ID: WS3069077136]
+[ITEM]    [P2] [/events/Doc3069077145/messages] 2026-07-15 11:15:55 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 61/276 :: Event: 1/1] 2026-07-15 11:15:55 | Fetching messages Details of Event: Doc3069174983 [Project ID: WS3069174974]
+[ITEM]    [P2] [/events/Doc3069174983/messages] 2026-07-15 11:16:01 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:01 | Empty Response: messages data couldn't be fetched for event: Doc3069174983
+[ITEM]    [P2] [Project: 62/276 :: Event: 1/1] 2026-07-15 11:16:01 | Fetching messages Details of Event: Doc3069164774 [Project ID: WS3069072465]
+[ITEM]    [P2] [/events/Doc3069164774/messages] 2026-07-15 11:16:13 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 63/276 :: Event: 1/1] 2026-07-15 11:16:13 | Fetching messages Details of Event: Doc3044615319 [Project ID: WS3044615310]
+[ITEM]    [P2] [/events/Doc3044615319/messages] 2026-07-15 11:16:17 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:17 | Empty Response: messages data couldn't be fetched for event: Doc3044615319
+[ITEM]    [P2] [Project: 64/276 :: Event: 1/1] 2026-07-15 11:16:17 | Fetching messages Details of Event: Doc3044615299 [Project ID: WS3044615290]
+[ITEM]    [P2] [/events/Doc3044615299/messages] 2026-07-15 11:16:22 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:22 | Empty Response: messages data couldn't be fetched for event: Doc3044615299
+[ITEM]    [P2] [Project: 65/276 :: Event: 1/1] 2026-07-15 11:16:22 | Fetching messages Details of Event: Doc3039530554 [Project ID: WS3039530545]
+[ITEM]    [P2] [/events/Doc3039530554/messages] 2026-07-15 11:16:27 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:27 | Empty Response: messages data couldn't be fetched for event: Doc3039530554
+[ITEM]    [P2] [Project: 66/276 :: Event: 1/1] 2026-07-15 11:16:27 | Fetching messages Details of Event: Doc3020951386 [Project ID: WS3020951377]
+[ITEM]    [P2] [/events/Doc3020951386/messages] 2026-07-15 11:16:32 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:32 | Empty Response: messages data couldn't be fetched for event: Doc3020951386
+[ITEM]    [P2] [Project: 67/276 :: Event: 1/1] 2026-07-15 11:16:32 | Fetching messages Details of Event: Doc2995903313 [Project ID: CW2232017]
+[ITEM]    [P2] [/events/Doc2995903313/messages] 2026-07-15 11:16:36 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:36 | Empty Response: messages data couldn't be fetched for event: Doc2995903313
+[ITEM]    [P2] [Project: 68/276 :: Event: 1/1] 2026-07-15 11:16:36 | Fetching messages Details of Event: Doc2990179631 [Project ID: CW2231938]
+[ITEM]    [P2] [/events/Doc2990179631/messages] 2026-07-15 11:16:41 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:41 | Empty Response: messages data couldn't be fetched for event: Doc2990179631
+[ITEM]    [P2] [Project: 69/276 :: Event: 1/1] 2026-07-15 11:16:41 | Fetching messages Details of Event: Doc2990138356 [Project ID: CW2231928]
+[ITEM]    [P2] [/events/Doc2990138356/messages] 2026-07-15 11:16:45 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:45 | Empty Response: messages data couldn't be fetched for event: Doc2990138356
+[ITEM]    [P2] [Project: 70/276 :: Event: 1/1] 2026-07-15 11:16:45 | Fetching messages Details of Event: Doc2990113997 [Project ID: CW2231921]
+[ITEM]    [P2] [/events/Doc2990113997/messages] 2026-07-15 11:16:49 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:49 | Empty Response: messages data couldn't be fetched for event: Doc2990113997
+[ITEM]    [P2] [Project: 71/276 :: Event: 1/1] 2026-07-15 11:16:49 | Fetching messages Details of Event: Doc2989800904 [Project ID: CW2231908]
+[ITEM]    [P2] [/events/Doc2989800904/messages] 2026-07-15 11:16:53 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:53 | Empty Response: messages data couldn't be fetched for event: Doc2989800904
+[ITEM]    [P2] [Project: 72/276 :: Event: 1/1] 2026-07-15 11:16:53 | Fetching messages Details of Event: Doc2985557956 [Project ID: WS2985557947]
+[ITEM]    [P2] [/events/Doc2985557956/messages] 2026-07-15 11:16:57 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:16:57 | Empty Response: messages data couldn't be fetched for event: Doc2985557956
+[ITEM]    [P2] [Project: 73/276 :: Event: 1/1] 2026-07-15 11:16:57 | Fetching messages Details of Event: Doc2985432577 [Project ID: CW2231846]
+[ITEM]    [P2] [/events/Doc2985432577/messages] 2026-07-15 11:17:01 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:01 | Empty Response: messages data couldn't be fetched for event: Doc2985432577
+[ITEM]    [P2] [Project: 74/276 :: Event: 1/1] 2026-07-15 11:17:01 | Fetching messages Details of Event: Doc2985401157 [Project ID: WS2985209870]
+[ITEM]    [P2] [/events/Doc2985401157/messages] 2026-07-15 11:17:06 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:06 | Empty Response: messages data couldn't be fetched for event: Doc2985401157
+[ITEM]    [P2] [Project: 75/276 :: Event: 1/1] 2026-07-15 11:17:06 | Fetching messages Details of Event: Doc2974433686 [Project ID: WS2974399591]
+[ITEM]    [P2] [/events/Doc2974433686/messages] 2026-07-15 11:17:10 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:10 | Empty Response: messages data couldn't be fetched for event: Doc2974433686
+[ITEM]    [P2] [Project: 76/276 :: Event: 1/1] 2026-07-15 11:17:10 | Fetching messages Details of Event: Doc2965758270 [Project ID: WS2965758261]
+[ITEM]    [P2] [/events/Doc2965758270/messages] 2026-07-15 11:17:15 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:15 | Empty Response: messages data couldn't be fetched for event: Doc2965758270
+[ITEM]    [P2] [Project: 77/276 :: Event: 1/1] 2026-07-15 11:17:15 | Fetching messages Details of Event: Doc2951492233 [Project ID: CW2231410]
+[ITEM]    [P2] [/events/Doc2951492233/messages] 2026-07-15 11:17:19 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:19 | Empty Response: messages data couldn't be fetched for event: Doc2951492233
+[ITEM]    [P2] [Project: 78/276 :: Event: 1/1] 2026-07-15 11:17:19 | Fetching messages Details of Event: Doc2950358754 [Project ID: CW2231397]
+[ITEM]    [P2] [/events/Doc2950358754/messages] 2026-07-15 11:17:23 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:23 | Empty Response: messages data couldn't be fetched for event: Doc2950358754
+[ITEM]    [P2] [Project: 79/276 :: Event: 1/1] 2026-07-15 11:17:23 | Fetching messages Details of Event: SYS0132 [Project ID: SYS0272]
+[ITEM]    [P2] [/events/SYS0132/messages] 2026-07-15 11:17:27 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:27 | Empty Response: messages data couldn't be fetched for event: SYS0132
+[ITEM]    [P2] [Project: 80/276 :: Event: 1/1] 2026-07-15 11:17:27 | Fetching messages Details of Event: Doc2908901510 [Project ID: WS2908901501]
+[ITEM]    [P2] [/events/Doc2908901510/messages] 2026-07-15 11:17:31 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:31 | Empty Response: messages data couldn't be fetched for event: Doc2908901510
+[ITEM]    [P2] [Project: 81/276 :: Event: 1/1] 2026-07-15 11:17:31 | Fetching messages Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P2] [/events/Doc2908901484/messages] 2026-07-15 11:17:40 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 82/276 :: Event: 1/1] 2026-07-15 11:17:40 | Fetching messages Details of Event: Doc2908860557 [Project ID: WS2908860548]
+[ITEM]    [P2] [/events/Doc2908860557/messages] 2026-07-15 11:17:46 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:46 | Empty Response: messages data couldn't be fetched for event: Doc2908860557
+[ITEM]    [P2] [Project: 83/276 :: Event: 1/1] 2026-07-15 11:17:46 | Fetching messages Details of Event: SYS0131 [Project ID: SYS0271]
+[ITEM]    [P2] [/events/SYS0131/messages] 2026-07-15 11:17:50 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:50 | Empty Response: messages data couldn't be fetched for event: SYS0131
+[ITEM]    [P2] [Project: 84/276 :: Event: 1/1] 2026-07-15 11:17:50 | Fetching messages Details of Event: Doc2801079781 [Project ID: WS2800807972]
+[ITEM]    [P2] [/events/Doc2801079781/messages] 2026-07-15 11:17:54 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:54 | Empty Response: messages data couldn't be fetched for event: Doc2801079781
+[ITEM]    [P2] [Project: 85/276 :: Event: 1/1] 2026-07-15 11:17:54 | Fetching messages Details of Event: Doc2773163609 [Project ID: WS2773163600]
+[ITEM]    [P2] [/events/Doc2773163609/messages] 2026-07-15 11:17:59 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:17:59 | Empty Response: messages data couldn't be fetched for event: Doc2773163609
+[ITEM]    [P2] [Project: 86/276 :: Event: 1/1] 2026-07-15 11:17:59 | Fetching messages Details of Event: Doc2715273798 [Project ID: WS2715273789]
+[ITEM]    [P2] [/events/Doc2715273798/messages] 2026-07-15 11:18:03 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:03 | Empty Response: messages data couldn't be fetched for event: Doc2715273798
+[ITEM]    [P2] [Project: 87/276 :: Event: 1/1] 2026-07-15 11:18:03 | Fetching messages Details of Event: Doc2715017967 [Project ID: WS2715017958]
+[ITEM]    [P2] [/events/Doc2715017967/messages] 2026-07-15 11:18:08 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:08 | Empty Response: messages data couldn't be fetched for event: Doc2715017967
+[ITEM]    [P2] [Project: 88/276 :: Event: 1/1] 2026-07-15 11:18:08 | Fetching messages Details of Event: Doc2708038905 [Project ID: WS2708038896]
+[ITEM]    [P2] [/events/Doc2708038905/messages] 2026-07-15 11:18:13 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:13 | Empty Response: messages data couldn't be fetched for event: Doc2708038905
+[ITEM]    [P2] [Project: 89/276 :: Event: 1/1] 2026-07-15 11:18:13 | Fetching messages Details of Event: Doc2708023703 [Project ID: WS2708023694]
+[ITEM]    [P2] [/events/Doc2708023703/messages] 2026-07-15 11:18:17 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:17 | Empty Response: messages data couldn't be fetched for event: Doc2708023703
+[ITEM]    [P2] [Project: 90/276 :: Event: 1/1] 2026-07-15 11:18:17 | Fetching messages Details of Event: Doc2707972306 [Project ID: WS2707972297]
+[ITEM]    [P2] [/events/Doc2707972306/messages] 2026-07-15 11:18:26 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 91/276 :: Event: 1/1] 2026-07-15 11:18:26 | Fetching messages Details of Event: Doc2707972284 [Project ID: WS2707972275]
+[ITEM]    [P2] [/events/Doc2707972284/messages] 2026-07-15 11:18:35 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 92/276 :: Event: 1/1] 2026-07-15 11:18:35 | Fetching messages Details of Event: Doc2707921982 [Project ID: WS2707921973]
+[ITEM]    [P2] [/events/Doc2707921982/messages] 2026-07-15 11:18:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:39 | Empty Response: messages data couldn't be fetched for event: Doc2707921982
+[ITEM]    [P2] [Project: 93/276 :: Event: 1/1] 2026-07-15 11:18:39 | Fetching messages Details of Event: Doc2706924340 [Project ID: WS2706924331]
+[ITEM]    [P2] [/events/Doc2706924340/messages] 2026-07-15 11:18:43 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:43 | Empty Response: messages data couldn't be fetched for event: Doc2706924340
+[ITEM]    [P2] [Project: 94/276 :: Event: 1/1] 2026-07-15 11:18:43 | Fetching messages Details of Event: Doc2706344940 [Project ID: WS2706344931]
+[ITEM]    [P2] [/events/Doc2706344940/messages] 2026-07-15 11:18:47 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:47 | Empty Response: messages data couldn't be fetched for event: Doc2706344940
+[ITEM]    [P2] [Project: 95/276 :: Event: 1/1] 2026-07-15 11:18:47 | Fetching messages Details of Event: Doc2706228997 [Project ID: WS2706228988]
+[ITEM]    [P2] [/events/Doc2706228997/messages] 2026-07-15 11:18:52 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:52 | Empty Response: messages data couldn't be fetched for event: Doc2706228997
+[ITEM]    [P2] [Project: 96/276 :: Event: 1/1] 2026-07-15 11:18:52 | Fetching messages Details of Event: Doc2706228979 [Project ID: WS2706173570]
+[ITEM]    [P2] [/events/Doc2706228979/messages] 2026-07-15 11:18:56 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:18:56 | Empty Response: messages data couldn't be fetched for event: Doc2706228979
+[ITEM]    [P2] [Project: 97/276 :: Event: 1/1] 2026-07-15 11:18:56 | Fetching messages Details of Event: Doc2704783228 [Project ID: WS2704783219]
+[ITEM]    [P2] [/events/Doc2704783228/messages] 2026-07-15 11:19:00 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:00 | Empty Response: messages data couldn't be fetched for event: Doc2704783228
+[ITEM]    [P2] [Project: 98/276 :: Event: 1/1] 2026-07-15 11:19:00 | Fetching messages Details of Event: Doc2704686378 [Project ID: WS2704632469]
+[ITEM]    [P2] [/events/Doc2704686378/messages] 2026-07-15 11:19:04 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:04 | Empty Response: messages data couldn't be fetched for event: Doc2704686378
+[ITEM]    [P2] [Project: 99/276 :: Event: 1/1] 2026-07-15 11:19:04 | Fetching messages Details of Event: Doc2704632433 [Project ID: WS2704632424]
+[ITEM]    [P2] [/events/Doc2704632433/messages] 2026-07-15 11:19:08 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:08 | Empty Response: messages data couldn't be fetched for event: Doc2704632433
+[ITEM]    [P2] [Project: 100/276 :: Event: 1/1] 2026-07-15 11:19:08 | Fetching messages Details of Event: Doc2704632382 [Project ID: WS2704632373]
+[ITEM]    [P2] [/events/Doc2704632382/messages] 2026-07-15 11:19:13 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:13 | Empty Response: messages data couldn't be fetched for event: Doc2704632382
+[ITEM]    [P2] [Project: 101/276 :: Event: 1/1] 2026-07-15 11:19:13 | Fetching messages Details of Event: Doc2704596348 [Project ID: WS2704596339]
+[ITEM]    [P2] [/events/Doc2704596348/messages] 2026-07-15 11:19:17 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:17 | Empty Response: messages data couldn't be fetched for event: Doc2704596348
+[ITEM]    [P2] [Project: 102/276 :: Event: 1/1] 2026-07-15 11:19:17 | Fetching messages Details of Event: Doc2704596330 [Project ID: WS2704596321]
+[ITEM]    [P2] [/events/Doc2704596330/messages] 2026-07-15 11:19:22 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:22 | Empty Response: messages data couldn't be fetched for event: Doc2704596330
+[ITEM]    [P2] [Project: 103/276 :: Event: 1/1] 2026-07-15 11:19:22 | Fetching messages Details of Event: Doc2704596294 [Project ID: WS2704596285]
+[ITEM]    [P2] [/events/Doc2704596294/messages] 2026-07-15 11:19:26 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:26 | Empty Response: messages data couldn't be fetched for event: Doc2704596294
+[ITEM]    [P2] [Project: 104/276 :: Event: 1/1] 2026-07-15 11:19:26 | Fetching messages Details of Event: Doc2704547735 [Project ID: WS2704547726]
+[ITEM]    [P2] [/events/Doc2704547735/messages] 2026-07-15 11:19:30 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:30 | Empty Response: messages data couldn't be fetched for event: Doc2704547735
+[ITEM]    [P2] [Project: 105/276 :: Event: 1/1] 2026-07-15 11:19:30 | Fetching messages Details of Event: Doc2704521937 [Project ID: WS2704521928]
+[ITEM]    [P2] [/events/Doc2704521937/messages] 2026-07-15 11:19:35 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:35 | Empty Response: messages data couldn't be fetched for event: Doc2704521937
+[ITEM]    [P2] [Project: 106/276 :: Event: 1/1] 2026-07-15 11:19:35 | Fetching messages Details of Event: Doc2702153470 [Project ID: WS2702153461]
+[ITEM]    [P2] [/events/Doc2702153470/messages] 2026-07-15 11:19:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:39 | Empty Response: messages data couldn't be fetched for event: Doc2702153470
+[ITEM]    [P2] [Project: 107/276 :: Event: 1/1] 2026-07-15 11:19:39 | Fetching messages Details of Event: Doc2702153418 [Project ID: WS2702153409]
+[ITEM]    [P2] [/events/Doc2702153418/messages] 2026-07-15 11:19:43 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:43 | Empty Response: messages data couldn't be fetched for event: Doc2702153418
+[ITEM]    [P2] [Project: 108/276 :: Event: 1/1] 2026-07-15 11:19:43 | Fetching messages Details of Event: Doc2702446755 [Project ID: WS2702446746]
+[ITEM]    [P2] [/events/Doc2702446755/messages] 2026-07-15 11:19:48 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:48 | Empty Response: messages data couldn't be fetched for event: Doc2702446755
+[ITEM]    [P2] [Project: 109/276 :: Event: 1/1] 2026-07-15 11:19:48 | Fetching messages Details of Event: Doc2701495362 [Project ID: WS2701495353]
+[ITEM]    [P2] [/events/Doc2701495362/messages] 2026-07-15 11:19:52 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:52 | Empty Response: messages data couldn't be fetched for event: Doc2701495362
+[ITEM]    [P2] [Project: 110/276 :: Event: 1/1] 2026-07-15 11:19:52 | Fetching messages Details of Event: Doc2701840767 [Project ID: WS2701840758]
+[ITEM]    [P2] [/events/Doc2701840767/messages] 2026-07-15 11:19:56 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:19:56 | Empty Response: messages data couldn't be fetched for event: Doc2701840767
+[ITEM]    [P2] [Project: 111/276 :: Event: 1/4] 2026-07-15 11:19:56 | Fetching messages Details of Event: Doc2700564009 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events/Doc2700564009/messages] 2026-07-15 11:20:00 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:00 | Empty Response: messages data couldn't be fetched for event: Doc2700564009
+[ITEM]    [P2] [Project: 111/276 :: Event: 2/4] 2026-07-15 11:20:00 | Fetching messages Details of Event: Doc2700360139 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events/Doc2700360139/messages] 2026-07-15 11:20:05 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:05 | Empty Response: messages data couldn't be fetched for event: Doc2700360139
+[ITEM]    [P2] [Project: 111/276 :: Event: 3/4] 2026-07-15 11:20:05 | Fetching messages Details of Event: Doc2700360129 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events/Doc2700360129/messages] 2026-07-15 11:20:16 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 111/276 :: Event: 4/4] 2026-07-15 11:20:16 | Fetching messages Details of Event: Doc2700360108 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events/Doc2700360108/messages] 2026-07-15 11:20:25 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 112/276 :: Event: 1/1] 2026-07-15 11:20:25 | Fetching messages Details of Event: Doc2700563985 [Project ID: WS2700563976]
+[ITEM]    [P2] [/events/Doc2700563985/messages] 2026-07-15 11:20:29 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:29 | Empty Response: messages data couldn't be fetched for event: Doc2700563985
+[ITEM]    [P2] [Project: 113/276 :: Event: 1/1] 2026-07-15 11:20:29 | Fetching messages Details of Event: Doc2639737293 [Project ID: WS2639737284]
+[ITEM]    [P2] [/events/Doc2639737293/messages] 2026-07-15 11:20:33 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:33 | Empty Response: messages data couldn't be fetched for event: Doc2639737293
+[ITEM]    [P2] [Project: 114/276 :: Event: 1/1] 2026-07-15 11:20:33 | Fetching messages Details of Event: Doc2639684255 [Project ID: WS2639684246]
+[ITEM]    [P2] [/events/Doc2639684255/messages] 2026-07-15 11:20:37 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:37 | Empty Response: messages data couldn't be fetched for event: Doc2639684255
+[ITEM]    [P2] [Project: 115/276 :: Event: 1/1] 2026-07-15 11:20:37 | Fetching messages Details of Event: Doc2639684183 [Project ID: WS2639684174]
+[ITEM]    [P2] [/events/Doc2639684183/messages] 2026-07-15 11:20:42 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:42 | Empty Response: messages data couldn't be fetched for event: Doc2639684183
+[ITEM]    [P2] [Project: 116/276 :: Event: 1/1] 2026-07-15 11:20:42 | Fetching messages Details of Event: Doc2639306460 [Project ID: WS2639306451]
+[ITEM]    [P2] [/events/Doc2639306460/messages] 2026-07-15 11:20:46 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:46 | Empty Response: messages data couldn't be fetched for event: Doc2639306460
+[ITEM]    [P2] [Project: 117/276 :: Event: 1/1] 2026-07-15 11:20:46 | Fetching messages Details of Event: Doc2639306424 [Project ID: WS2639306415]
+[ITEM]    [P2] [/events/Doc2639306424/messages] 2026-07-15 11:20:50 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:50 | Empty Response: messages data couldn't be fetched for event: Doc2639306424
+[ITEM]    [P2] [Project: 118/276 :: Event: 1/1] 2026-07-15 11:20:50 | Fetching messages Details of Event: Doc2638172295 [Project ID: WS2638172286]
+[ITEM]    [P2] [/events/Doc2638172295/messages] 2026-07-15 11:20:54 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:54 | Empty Response: messages data couldn't be fetched for event: Doc2638172295
+[ITEM]    [P2] [Project: 119/276 :: Event: 1/1] 2026-07-15 11:20:54 | Fetching messages Details of Event: Doc2638162423 [Project ID: WS2638162414]
+[ITEM]    [P2] [/events/Doc2638162423/messages] 2026-07-15 11:20:59 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:20:59 | Empty Response: messages data couldn't be fetched for event: Doc2638162423
+[ITEM]    [P2] [Project: 120/276 :: Event: 1/1] 2026-07-15 11:20:59 | Fetching messages Details of Event: Doc2637946298 [Project ID: WS2637946289]
+[ITEM]    [P2] [/events/Doc2637946298/messages] 2026-07-15 11:21:04 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:04 | Empty Response: messages data couldn't be fetched for event: Doc2637946298
+[ITEM]    [P2] [Project: 121/276 :: Event: 1/1] 2026-07-15 11:21:04 | Fetching messages Details of Event: Doc2637325853 [Project ID: WS2637325844]
+[ITEM]    [P2] [/events/Doc2637325853/messages] 2026-07-15 11:21:09 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:09 | Empty Response: messages data couldn't be fetched for event: Doc2637325853
+[ITEM]    [P2] [Project: 122/276 :: Event: 1/1] 2026-07-15 11:21:09 | Fetching messages Details of Event: Doc2633676931 [Project ID: WS2633676922]
+[ITEM]    [P2] [/events/Doc2633676931/messages] 2026-07-15 11:21:14 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:14 | Empty Response: messages data couldn't be fetched for event: Doc2633676931
+[ITEM]    [P2] [Project: 123/276 :: Event: 1/1] 2026-07-15 11:21:14 | Fetching messages Details of Event: Doc2631035956 [Project ID: WS2631035947]
+[ITEM]    [P2] [/events/Doc2631035956/messages] 2026-07-15 11:21:18 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:18 | Empty Response: messages data couldn't be fetched for event: Doc2631035956
+[ITEM]    [P2] [Project: 124/276 :: Event: 1/1] 2026-07-15 11:21:18 | Fetching messages Details of Event: Doc2631654707 [Project ID: WS2631654698]
+[ITEM]    [P2] [/events/Doc2631654707/messages] 2026-07-15 11:21:23 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:23 | Empty Response: messages data couldn't be fetched for event: Doc2631654707
+[ITEM]    [P2] [Project: 125/276 :: Event: 1/1] 2026-07-15 11:21:23 | Fetching messages Details of Event: Doc2628357366 [Project ID: WS2628357357]
+[ITEM]    [P2] [/events/Doc2628357366/messages] 2026-07-15 11:21:27 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:27 | Empty Response: messages data couldn't be fetched for event: Doc2628357366
+[ITEM]    [P2] [Project: 126/276 :: Event: 1/1] 2026-07-15 11:21:27 | Fetching messages Details of Event: Doc2623290667 [Project ID: WS2623290661]
+[ITEM]    [P2] [/events/Doc2623290667/messages] 2026-07-15 11:21:32 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:32 | Empty Response: messages data couldn't be fetched for event: Doc2623290667
+[ITEM]    [P2] [Project: 127/276 :: Event: 1/1] 2026-07-15 11:21:32 | Fetching messages Details of Event: Doc2618047815 [Project ID: WS2617542840]
+[ITEM]    [P2] [/events/Doc2618047815/messages] 2026-07-15 11:21:41 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 128/276 :: Event: 1/1] 2026-07-15 11:21:41 | Fetching messages Details of Event: Doc2617542809 [Project ID: WS2617542800]
+[ITEM]    [P2] [/events/Doc2617542809/messages] 2026-07-15 11:21:46 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:46 | Empty Response: messages data couldn't be fetched for event: Doc2617542809
+[ITEM]    [P2] [Project: 129/276 :: Event: 1/1] 2026-07-15 11:21:46 | Fetching messages Details of Event: Doc2616112492 [Project ID: WS2616112486]
+[ITEM]    [P2] [/events/Doc2616112492/messages] 2026-07-15 11:21:50 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:21:50 | Empty Response: messages data couldn't be fetched for event: Doc2616112492
+[ITEM]    [P2] [Project: 130/276 :: Event: 1/2] 2026-07-15 11:21:50 | Fetching messages Details of Event: Doc2616112484 [Project ID: WS2615665493]
+[ITEM]    [P2] [/events/Doc2616112484/messages] 2026-07-15 11:21:58 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 130/276 :: Event: 2/2] 2026-07-15 11:21:58 | Fetching messages Details of Event: Doc2615806581 [Project ID: WS2615665493]
+[ITEM]    [P2] [/events/Doc2615806581/messages] 2026-07-15 11:22:07 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 131/276 :: Event: 1/1] 2026-07-15 11:22:07 | Fetching messages Details of Event: Doc2615241588 [Project ID: WS2615241579]
+[ITEM]    [P2] [/events/Doc2615241588/messages] 2026-07-15 11:22:11 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:11 | Empty Response: messages data couldn't be fetched for event: Doc2615241588
+[ITEM]    [P2] [Project: 132/276 :: Event: 1/1] 2026-07-15 11:22:11 | Fetching messages Details of Event: Doc2606220034 [Project ID: WS2606124347]
+[ITEM]    [P2] [/events/Doc2606220034/messages] 2026-07-15 11:22:16 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:16 | Empty Response: messages data couldn't be fetched for event: Doc2606220034
+[ITEM]    [P2] [Project: 133/276 :: Event: 1/1] 2026-07-15 11:22:16 | Fetching messages Details of Event: Doc2585168870 [Project ID: WS2585168861]
+[ITEM]    [P2] [/events/Doc2585168870/messages] 2026-07-15 11:22:27 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 134/276 :: Event: 1/1] 2026-07-15 11:22:27 | Fetching messages Details of Event: Doc2582532517 [Project ID: WS2582532508]
+[ITEM]    [P2] [/events/Doc2582532517/messages] 2026-07-15 11:22:32 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:32 | Empty Response: messages data couldn't be fetched for event: Doc2582532517
+[ITEM]    [P2] [Project: 135/276 :: Event: 1/1] 2026-07-15 11:22:32 | Fetching messages Details of Event: Doc2582532490 [Project ID: WS2582532481]
+[ITEM]    [P2] [/events/Doc2582532490/messages] 2026-07-15 11:22:36 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:36 | Empty Response: messages data couldn't be fetched for event: Doc2582532490
+[ITEM]    [P2] [Project: 136/276 :: Event: 1/1] 2026-07-15 11:22:36 | Fetching messages Details of Event: Doc2575721563 [Project ID: WS2575721557]
+[ITEM]    [P2] [/events/Doc2575721563/messages] 2026-07-15 11:22:41 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:41 | Empty Response: messages data couldn't be fetched for event: Doc2575721563
+[ITEM]    [P2] [Project: 137/276 :: Event: 1/1] 2026-07-15 11:22:41 | Fetching messages Details of Event: Doc2574594640 [Project ID: WS2574594634]
+[ITEM]    [P2] [/events/Doc2574594640/messages] 2026-07-15 11:22:46 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:46 | Empty Response: messages data couldn't be fetched for event: Doc2574594640
+[ITEM]    [P2] [Project: 138/276 :: Event: 1/1] 2026-07-15 11:22:46 | Fetching messages Details of Event: Doc2574594580 [Project ID: WS2573905371]
+[ITEM]    [P2] [/events/Doc2574594580/messages] 2026-07-15 11:22:51 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:51 | Empty Response: messages data couldn't be fetched for event: Doc2574594580
+[ITEM]    [P2] [Project: 139/276 :: Event: 1/1] 2026-07-15 11:22:51 | Fetching messages Details of Event: Doc2561764371 [Project ID: WS2561764362]
+[ITEM]    [P2] [/events/Doc2561764371/messages] 2026-07-15 11:22:55 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:22:55 | Empty Response: messages data couldn't be fetched for event: Doc2561764371
+[ITEM]    [P2] [Project: 140/276 :: Event: 1/1] 2026-07-15 11:22:55 | Fetching messages Details of Event: Doc2537414178 [Project ID: WS2537019572]
+[ITEM]    [P2] [/events/Doc2537414178/messages] 2026-07-15 11:23:00 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:00 | Empty Response: messages data couldn't be fetched for event: Doc2537414178
+[ITEM]    [P2] [Project: 141/276 :: Event: 1/1] 2026-07-15 11:23:00 | Fetching messages Details of Event: SYS0121 [Project ID: SYS0244]
+[ITEM]    [P2] [/events/SYS0121/messages] 2026-07-15 11:23:06 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:06 | Empty Response: messages data couldn't be fetched for event: SYS0121
+[ITEM]    [P2] [Project: 142/276 :: Event: 1/1] 2026-07-15 11:23:06 | Fetching messages Details of Event: Doc2508111814 [Project ID: WS2508111808]
+[ITEM]    [P2] [/events/Doc2508111814/messages] 2026-07-15 11:23:11 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:11 | Empty Response: messages data couldn't be fetched for event: Doc2508111814
+[ITEM]    [P2] [Project: 143/276 :: Event: 1/1] 2026-07-15 11:23:11 | Fetching messages Details of Event: Doc2495594683 [Project ID: WS2495594677]
+[ITEM]    [P2] [/events/Doc2495594683/messages] 2026-07-15 11:23:23 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 144/276 :: Event: 1/1] 2026-07-15 11:23:23 | Fetching messages Details of Event: Doc2485569944 [Project ID: WS2485569938]
+[ITEM]    [P2] [/events/Doc2485569944/messages] 2026-07-15 11:23:29 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:29 | Empty Response: messages data couldn't be fetched for event: Doc2485569944
+[ITEM]    [P2] [Project: 145/276 :: Event: 1/1] 2026-07-15 11:23:29 | Fetching messages Details of Event: Doc2483696916 [Project ID: WS2483696910]
+[ITEM]    [P2] [/events/Doc2483696916/messages] 2026-07-15 11:23:35 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:35 | Empty Response: messages data couldn't be fetched for event: Doc2483696916
+[ITEM]    [P2] [Project: 146/276 :: Event: 1/1] 2026-07-15 11:23:35 | Fetching messages Details of Event: Doc2483696887 [Project ID: WS2483696881]
+[ITEM]    [P2] [/events/Doc2483696887/messages] 2026-07-15 11:23:40 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:40 | Empty Response: messages data couldn't be fetched for event: Doc2483696887
+[ITEM]    [P2] [Project: 147/276 :: Event: 1/1] 2026-07-15 11:23:40 | Fetching messages Details of Event: Doc2479084537 [Project ID: WS2479084531]
+[ITEM]    [P2] [/events/Doc2479084537/messages] 2026-07-15 11:23:47 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:47 | Empty Response: messages data couldn't be fetched for event: Doc2479084537
+[ITEM]    [P2] [Project: 148/276 :: Event: 1/1] 2026-07-15 11:23:47 | Fetching messages Details of Event: Doc2479072311 [Project ID: WS2479072305]
+[ITEM]    [P2] [/events/Doc2479072311/messages] 2026-07-15 11:23:52 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:52 | Empty Response: messages data couldn't be fetched for event: Doc2479072311
+[ITEM]    [P2] [Project: 149/276 :: Event: 1/1] 2026-07-15 11:23:52 | Fetching messages Details of Event: Doc2476367498 [Project ID: WS2476367492]
+[ITEM]    [P2] [/events/Doc2476367498/messages] 2026-07-15 11:23:57 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:23:57 | Empty Response: messages data couldn't be fetched for event: Doc2476367498
+[ITEM]    [P2] [Project: 150/276 :: Event: 1/1] 2026-07-15 11:23:57 | Fetching messages Details of Event: Doc2470260212 [Project ID: WS2470260206]
+[ITEM]    [P2] [/events/Doc2470260212/messages] 2026-07-15 11:24:08 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 151/276 :: Event: 1/1] 2026-07-15 11:24:08 | Fetching messages Details of Event: Doc2465512818 [Project ID: WS2465512812]
+[ITEM]    [P2] [/events/Doc2465512818/messages] 2026-07-15 11:24:14 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:14 | Empty Response: messages data couldn't be fetched for event: Doc2465512818
+[ITEM]    [P2] [Project: 152/276 :: Event: 1/1] 2026-07-15 11:24:14 | Fetching messages Details of Event: Doc2465421268 [Project ID: WS2465421259]
+[ITEM]    [P2] [/events/Doc2465421268/messages] 2026-07-15 11:24:19 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:19 | Empty Response: messages data couldn't be fetched for event: Doc2465421268
+[ITEM]    [P2] [Project: 153/276 :: Event: 1/1] 2026-07-15 11:24:19 | Fetching messages Details of Event: Doc2443134516 [Project ID: WS2443134507]
+[ITEM]    [P2] [/events/Doc2443134516/messages] 2026-07-15 11:24:23 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:23 | Empty Response: messages data couldn't be fetched for event: Doc2443134516
+[ITEM]    [P2] [Project: 154/276 :: Event: 1/1] 2026-07-15 11:24:23 | Fetching messages Details of Event: Doc2438524790 [Project ID: WS2438524781]
+[ITEM]    [P2] [/events/Doc2438524790/messages] 2026-07-15 11:24:28 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:28 | Empty Response: messages data couldn't be fetched for event: Doc2438524790
+[ITEM]    [P2] [Project: 155/276 :: Event: 1/1] 2026-07-15 11:24:28 | Fetching messages Details of Event: Doc2438221393 [Project ID: WS2438221384]
+[ITEM]    [P2] [/events/Doc2438221393/messages] 2026-07-15 11:24:34 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:34 | Empty Response: messages data couldn't be fetched for event: Doc2438221393
+[ITEM]    [P2] [Project: 156/276 :: Event: 1/1] 2026-07-15 11:24:34 | Fetching messages Details of Event: Doc2435842577 [Project ID: WS2435766168]
+[ITEM]    [P2] [/events/Doc2435842577/messages] 2026-07-15 11:24:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:39 | Empty Response: messages data couldn't be fetched for event: Doc2435842577
+[ITEM]    [P2] [Project: 157/276 :: Event: 1/1] 2026-07-15 11:24:39 | Fetching messages Details of Event: Doc2434926336 [Project ID: WS2434926327]
+[ITEM]    [P2] [/events/Doc2434926336/messages] 2026-07-15 11:24:45 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:45 | Empty Response: messages data couldn't be fetched for event: Doc2434926336
+[ITEM]    [P2] [Project: 158/276 :: Event: 1/1] 2026-07-15 11:24:45 | Fetching messages Details of Event: Doc2434003024 [Project ID: WS2434003015]
+[ITEM]    [P2] [/events/Doc2434003024/messages] 2026-07-15 11:24:51 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:51 | Empty Response: messages data couldn't be fetched for event: Doc2434003024
+[ITEM]    [P2] [Project: 159/276 :: Event: 1/1] 2026-07-15 11:24:51 | Fetching messages Details of Event: Doc2431177344 [Project ID: WS2431177335]
+[ITEM]    [P2] [/events/Doc2431177344/messages] 2026-07-15 11:24:57 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:24:57 | Empty Response: messages data couldn't be fetched for event: Doc2431177344
+[ITEM]    [P2] [Project: 160/276 :: Event: 1/1] 2026-07-15 11:24:57 | Fetching messages Details of Event: Doc2431177294 [Project ID: WS2431177285]
+[ITEM]    [P2] [/events/Doc2431177294/messages] 2026-07-15 11:25:03 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:25:03 | Empty Response: messages data couldn't be fetched for event: Doc2431177294
+[ITEM]    [P2] [Project: 161/276 :: Event: 1/1] 2026-07-15 11:25:03 | Fetching messages Details of Event: Doc2431090269 [Project ID: WS2431090260]
+[ITEM]    [P2] [/events/Doc2431090269/messages] 2026-07-15 11:25:13 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 162/276 :: Event: 1/1] 2026-07-15 11:25:13 | Fetching messages Details of Event: Doc2429433565 [Project ID: WS2429433556]
+[ITEM]    [P2] [/events/Doc2429433565/messages] 2026-07-15 11:25:19 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:25:19 | Empty Response: messages data couldn't be fetched for event: Doc2429433565
+[ITEM]    [P2] [Project: 163/276 :: Event: 1/1] 2026-07-15 11:25:19 | Fetching messages Details of Event: Doc2429433530 [Project ID: WS2429433521]
+[ITEM]    [P2] [/events/Doc2429433530/messages] 2026-07-15 11:25:25 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:25:25 | Empty Response: messages data couldn't be fetched for event: Doc2429433530
+[ITEM]    [P2] [Project: 164/276 :: Event: 1/1] 2026-07-15 11:25:25 | Fetching messages Details of Event: Doc2429433507 [Project ID: WS2429433498]
+[ITEM]    [P2] [/events/Doc2429433507/messages] 2026-07-15 11:25:35 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 165/276 :: Event: 1/1] 2026-07-15 11:25:35 | Fetching messages Details of Event: Doc2428961121 [Project ID: WS2428961112]
+[ITEM]    [P2] [/events/Doc2428961121/messages] 2026-07-15 11:25:40 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:25:40 | Empty Response: messages data couldn't be fetched for event: Doc2428961121
+[ITEM]    [P2] [Project: 166/276 :: Event: 1/1] 2026-07-15 11:25:40 | Fetching messages Details of Event: Doc2427077076 [Project ID: WS2426989367]
+[ITEM]    [P2] [/events/Doc2427077076/messages] 2026-07-15 11:25:50 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 167/276 :: Event: 1/1] 2026-07-15 11:25:50 | Fetching messages Details of Event: Doc2426989340 [Project ID: WS2426989331]
+[ITEM]    [P2] [/events/Doc2426989340/messages] 2026-07-15 11:25:55 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:25:55 | Empty Response: messages data couldn't be fetched for event: Doc2426989340
+[ITEM]    [P2] [Project: 168/276 :: Event: 1/1] 2026-07-15 11:25:55 | Fetching messages Details of Event: Doc2426989315 [Project ID: WS2426989306]
+[ITEM]    [P2] [/events/Doc2426989315/messages] 2026-07-15 11:26:06 | Loop Ended: Totally 5 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 169/276 :: Event: 1/1] 2026-07-15 11:26:06 | Fetching messages Details of Event: Doc2425300086 [Project ID: WS2425300077]
+[ITEM]    [P2] [/events/Doc2425300086/messages] 2026-07-15 11:26:12 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:26:12 | Empty Response: messages data couldn't be fetched for event: Doc2425300086
+[ITEM]    [P2] [Project: 170/276 :: Event: 1/1] 2026-07-15 11:26:12 | Fetching messages Details of Event: Doc2425290265 [Project ID: WS2425290256]
+[ITEM]    [P2] [/events/Doc2425290265/messages] 2026-07-15 11:26:24 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 171/276 :: Event: 1/1] 2026-07-15 11:26:24 | Fetching messages Details of Event: Doc2425290229 [Project ID: WS2425290220]
+[ITEM]    [P2] [/events/Doc2425290229/messages] 2026-07-15 11:26:30 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:26:30 | Empty Response: messages data couldn't be fetched for event: Doc2425290229
+[ITEM]    [P2] [Project: 172/276 :: Event: 1/1] 2026-07-15 11:26:30 | Fetching messages Details of Event: Doc2425290208 [Project ID: WS2425290199]
+[ERROR]   [P2] 2026-07-15 11:26:52 | Error in API Endpoint /events/Doc2425290208/messages: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+[ERROR]   [P2] 2026-07-15 11:26:52 | Error Response: None
+[ALERT]   [P2] 2026-07-15 11:26:52 | Empty Response: messages data couldn't be fetched for event: Doc2425290208
+[ITEM]    [P2] [Project: 173/276 :: Event: 1/1] 2026-07-15 11:26:52 | Fetching messages Details of Event: Doc2424966371 [Project ID: WS2424966362]
+[ITEM]    [P2] [/events/Doc2424966371/messages] 2026-07-15 11:27:01 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:27:01 | Empty Response: messages data couldn't be fetched for event: Doc2424966371
+[ITEM]    [P2] [Project: 174/276 :: Event: 1/1] 2026-07-15 11:27:01 | Fetching messages Details of Event: Doc2425246621 [Project ID: WS2425246612]
+[ITEM]    [P2] [/events/Doc2425246621/messages] 2026-07-15 11:27:06 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:27:06 | Empty Response: messages data couldn't be fetched for event: Doc2425246621
+[ITEM]    [P2] [Project: 175/276 :: Event: 1/1] 2026-07-15 11:27:06 | Fetching messages Details of Event: Doc2425019852 [Project ID: WS2425019843]
+[ITEM]    [P2] [/events/Doc2425019852/messages] 2026-07-15 11:27:11 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:27:11 | Empty Response: messages data couldn't be fetched for event: Doc2425019852
+[ITEM]    [P2] [Project: 176/276 :: Event: 1/1] 2026-07-15 11:27:11 | Fetching messages Details of Event: Doc2424941043 [Project ID: WS2424941034]
+[ITEM]    [P2] [/events/Doc2424941043/messages] 2026-07-15 11:27:22 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 177/276 :: Event: 1/1] 2026-07-15 11:27:22 | Fetching messages Details of Event: Doc2424941006 [Project ID: WS2424940997]
+[ITEM]    [P2] [/events/Doc2424941006/messages] 2026-07-15 11:27:28 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:27:28 | Empty Response: messages data couldn't be fetched for event: Doc2424941006
+[ITEM]    [P2] [Project: 178/276 :: Event: 1/1] 2026-07-15 11:27:28 | Fetching messages Details of Event: Doc2424940980 [Project ID: WS2424842871]
+[ITEM]    [P2] [/events/Doc2424940980/messages] 2026-07-15 11:27:41 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 179/276 :: Event: 1/1] 2026-07-15 11:27:41 | Fetching messages Details of Event: Doc2424504171 [Project ID: WS2424504162]
+[ITEM]    [P2] [/events/Doc2424504171/messages] 2026-07-15 11:27:46 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:27:46 | Empty Response: messages data couldn't be fetched for event: Doc2424504171
+[ITEM]    [P2] [Project: 180/276 :: Event: 1/1] 2026-07-15 11:27:46 | Fetching messages Details of Event: Doc2424504099 [Project ID: WS2424504090]
+[ITEM]    [P2] [/events/Doc2424504099/messages] 2026-07-15 11:27:50 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:27:51 | Empty Response: messages data couldn't be fetched for event: Doc2424504099
+[ITEM]    [P2] [Project: 181/276 :: Event: 1/1] 2026-07-15 11:27:51 | Fetching messages Details of Event: Doc2424177462 [Project ID: WS2424177453]
+[ITEM]    [P2] [/events/Doc2424177462/messages] 2026-07-15 11:27:55 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:27:55 | Empty Response: messages data couldn't be fetched for event: Doc2424177462
+[ITEM]    [P2] [Project: 182/276 :: Event: 1/1] 2026-07-15 11:27:55 | Fetching messages Details of Event: Doc2420425474 [Project ID: WS2419719465]
+[ITEM]    [P2] [/events/Doc2420425474/messages] 2026-07-15 11:28:05 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 183/276 :: Event: 1/1] 2026-07-15 11:28:05 | Fetching messages Details of Event: Doc2419719439 [Project ID: WS2419719430]
+[ITEM]    [P2] [/events/Doc2419719439/messages] 2026-07-15 11:28:09 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:28:09 | Empty Response: messages data couldn't be fetched for event: Doc2419719439
+[ITEM]    [P2] [Project: 184/276 :: Event: 1/1] 2026-07-15 11:28:09 | Fetching messages Details of Event: SYS0119 [Project ID: SYS0238]
+[ITEM]    [P2] [/events/SYS0119/messages] 2026-07-15 11:28:15 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:28:15 | Empty Response: messages data couldn't be fetched for event: SYS0119
+[ITEM]    [P2] [Project: 185/276 :: Event: 1/1] 2026-07-15 11:28:15 | Fetching messages Details of Event: SYS0120 [Project ID: SYS0239]
+[ITEM]    [P2] [/events/SYS0120/messages] 2026-07-15 11:28:20 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:28:20 | Empty Response: messages data couldn't be fetched for event: SYS0120
+[ITEM]    [P2] [Project: 186/276 :: Event: 1/1] 2026-07-15 11:28:20 | Fetching messages Details of Event: Doc2360005721 [Project ID: WS2360005712]
+[ITEM]    [P2] [/events/Doc2360005721/messages] 2026-07-15 11:28:24 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:28:24 | Empty Response: messages data couldn't be fetched for event: Doc2360005721
+[ITEM]    [P2] [Project: 187/276 :: Event: 1/1] 2026-07-15 11:28:24 | Fetching messages Details of Event: Doc2335581292 [Project ID: WS2335581283]
+[ITEM]    [P2] [/events/Doc2335581292/messages] 2026-07-15 11:28:34 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 188/276 :: Event: 1/1] 2026-07-15 11:28:34 | Fetching messages Details of Event: Doc2335444371 [Project ID: WS2335444362]
+[ITEM]    [P2] [/events/Doc2335444371/messages] 2026-07-15 11:28:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:28:39 | Empty Response: messages data couldn't be fetched for event: Doc2335444371
+[ITEM]    [P2] [Project: 189/276 :: Event: 1/1] 2026-07-15 11:28:39 | Fetching messages Details of Event: Doc2335444325 [Project ID: WS2335444316]
+[ITEM]    [P2] [/events/Doc2335444325/messages] 2026-07-15 11:28:44 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:28:44 | Empty Response: messages data couldn't be fetched for event: Doc2335444325
+[ITEM]    [P2] [Project: 190/276 :: Event: 1/1] 2026-07-15 11:28:44 | Fetching messages Details of Event: Doc2335050902 [Project ID: WS2335050893]
+[ITEM]    [P2] [/events/Doc2335050902/messages] 2026-07-15 11:28:54 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 191/276 :: Event: 1/1] 2026-07-15 11:28:54 | Fetching messages Details of Event: Doc2334961275 [Project ID: WS2334895466]
+[ITEM]    [P2] [/events/Doc2334961275/messages] 2026-07-15 11:28:59 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:28:59 | Empty Response: messages data couldn't be fetched for event: Doc2334961275
+[ITEM]    [P2] [Project: 192/276 :: Event: 1/1] 2026-07-15 11:28:59 | Fetching messages Details of Event: Doc2334850953 [Project ID: WS2334850944]
+[ITEM]    [P2] [/events/Doc2334850953/messages] 2026-07-15 11:29:08 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 193/276 :: Event: 1/1] 2026-07-15 11:29:08 | Fetching messages Details of Event: Doc2334822003 [Project ID: WS2334821994]
+[ITEM]    [P2] [/events/Doc2334822003/messages] 2026-07-15 11:29:13 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:29:13 | Empty Response: messages data couldn't be fetched for event: Doc2334822003
+[ITEM]    [P2] [Project: 194/276 :: Event: 1/1] 2026-07-15 11:29:13 | Fetching messages Details of Event: Doc2334806280 [Project ID: WS2334784171]
+[ITEM]    [P2] [/events/Doc2334806280/messages] 2026-07-15 11:29:23 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 195/276 :: Event: 1/1] 2026-07-15 11:29:23 | Fetching messages Details of Event: Doc2334772061 [Project ID: WS2334772052]
+[ITEM]    [P2] [/events/Doc2334772061/messages] 2026-07-15 11:29:28 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:29:28 | Empty Response: messages data couldn't be fetched for event: Doc2334772061
+[ITEM]    [P2] [Project: 196/276 :: Event: 1/1] 2026-07-15 11:29:28 | Fetching messages Details of Event: Doc2333706013 [Project ID: WS2333706004]
+[ITEM]    [P2] [/events/Doc2333706013/messages] 2026-07-15 11:29:37 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 197/276 :: Event: 1/1] 2026-07-15 11:29:37 | Fetching messages Details of Event: Doc2333705977 [Project ID: WS2333675368]
+[ITEM]    [P2] [/events/Doc2333705977/messages] 2026-07-15 11:29:42 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:29:42 | Empty Response: messages data couldn't be fetched for event: Doc2333705977
+[ITEM]    [P2] [Project: 198/276 :: Event: 1/1] 2026-07-15 11:29:42 | Fetching messages Details of Event: Doc2333675357 [Project ID: WS2333675348]
+[ITEM]    [P2] [/events/Doc2333675357/messages] 2026-07-15 11:29:52 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 199/276 :: Event: 1/1] 2026-07-15 11:29:52 | Fetching messages Details of Event: Doc2333642831 [Project ID: WS2333642822]
+[ITEM]    [P2] [/events/Doc2333642831/messages] 2026-07-15 11:29:57 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:29:57 | Empty Response: messages data couldn't be fetched for event: Doc2333642831
+[ITEM]    [P2] [Project: 200/276 :: Event: 1/1] 2026-07-15 11:29:57 | Fetching messages Details of Event: Doc2333642810 [Project ID: WS2333642801]
+[ITEM]    [P2] [/events/Doc2333642810/messages] 2026-07-15 11:30:08 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 201/276 :: Event: 1/1] 2026-07-15 11:30:08 | Fetching messages Details of Event: Doc2333634448 [Project ID: WS2333634439]
+[ITEM]    [P2] [/events/Doc2333634448/messages] 2026-07-15 11:30:13 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:30:13 | Empty Response: messages data couldn't be fetched for event: Doc2333634448
+[ITEM]    [P2] [Project: 202/276 :: Event: 1/1] 2026-07-15 11:30:13 | Fetching messages Details of Event: Doc2333634409 [Project ID: WS2333634400]
+[ITEM]    [P2] [/events/Doc2333634409/messages] 2026-07-15 11:30:25 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 203/276 :: Event: 1/1] 2026-07-15 11:30:25 | Fetching messages Details of Event: Doc2333581147 [Project ID: WS2333581138]
+[ITEM]    [P2] [/events/Doc2333581147/messages] 2026-07-15 11:30:31 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:30:31 | Empty Response: messages data couldn't be fetched for event: Doc2333581147
+[ITEM]    [P2] [Project: 204/276 :: Event: 1/1] 2026-07-15 11:30:31 | Fetching messages Details of Event: Doc2333581122 [Project ID: WS2333581113]
+[ITEM]    [P2] [/events/Doc2333581122/messages] 2026-07-15 11:30:40 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 205/276 :: Event: 1/1] 2026-07-15 11:30:40 | Fetching messages Details of Event: Doc2333149084 [Project ID: WS2333149075]
+[ITEM]    [P2] [/events/Doc2333149084/messages] 2026-07-15 11:30:50 | Loop Ended: Totally 4 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 206/276 :: Event: 1/1] 2026-07-15 11:30:50 | Fetching messages Details of Event: Doc2322916020 [Project ID: WS2322916011]
+[ITEM]    [P2] [/events/Doc2322916020/messages] 2026-07-15 11:30:54 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:30:54 | Empty Response: messages data couldn't be fetched for event: Doc2322916020
+[ITEM]    [P2] [Project: 207/276 :: Event: 1/1] 2026-07-15 11:30:54 | Fetching messages Details of Event: Doc2322915987 [Project ID: WS2322915978]
+[ITEM]    [P2] [/events/Doc2322915987/messages] 2026-07-15 11:30:59 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:30:59 | Empty Response: messages data couldn't be fetched for event: Doc2322915987
+[ITEM]    [P2] [Project: 208/276 :: Event: 1/1] 2026-07-15 11:30:59 | Fetching messages Details of Event: Doc2313600334 [Project ID: WS2313600325]
+[ITEM]    [P2] [/events/Doc2313600334/messages] 2026-07-15 11:31:04 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:31:04 | Empty Response: messages data couldn't be fetched for event: Doc2313600334
+[ITEM]    [P2] [Project: 209/276 :: Event: 1/1] 2026-07-15 11:31:04 | Fetching messages Details of Event: Doc2313382684 [Project ID: WS2313382675]
+[ITEM]    [P2] [/events/Doc2313382684/messages] 2026-07-15 11:31:13 | Loop Ended: Totally 8 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 210/276 :: Event: 1/1] 2026-07-15 11:31:13 | Fetching messages Details of Event: Doc2313207285 [Project ID: WS2313207276]
+[ITEM]    [P2] [/events/Doc2313207285/messages] 2026-07-15 11:31:19 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:31:19 | Empty Response: messages data couldn't be fetched for event: Doc2313207285
+[ITEM]    [P2] [Project: 211/276 :: Event: 1/1] 2026-07-15 11:31:19 | Fetching messages Details of Event: Doc2312493337 [Project ID: WS2312493328]
+[ITEM]    [P2] [/events/Doc2312493337/messages] 2026-07-15 11:31:29 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 212/276 :: Event: 1/1] 2026-07-15 11:31:29 | Fetching messages Details of Event: Doc2312493299 [Project ID: WS2312493290]
+[ITEM]    [P2] [/events/Doc2312493299/messages] 2026-07-15 11:31:34 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:31:34 | Empty Response: messages data couldn't be fetched for event: Doc2312493299
+[ITEM]    [P2] [Project: 213/276 :: Event: 1/1] 2026-07-15 11:31:34 | Fetching messages Details of Event: Doc2313096864 [Project ID: WS2313096855]
+[ITEM]    [P2] [/events/Doc2313096864/messages] 2026-07-15 11:31:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:31:39 | Empty Response: messages data couldn't be fetched for event: Doc2313096864
+[ITEM]    [P2] [Project: 214/276 :: Event: 1/1] 2026-07-15 11:31:39 | Fetching messages Details of Event: Doc2313096844 [Project ID: WS2313096835]
+[ITEM]    [P2] [/events/Doc2313096844/messages] 2026-07-15 11:31:44 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:31:44 | Empty Response: messages data couldn't be fetched for event: Doc2313096844
+[ITEM]    [P2] [Project: 215/276 :: Event: 1/1] 2026-07-15 11:31:44 | Fetching messages Details of Event: Doc2312972951 [Project ID: WS2312972942]
+[ITEM]    [P2] [/events/Doc2312972951/messages] 2026-07-15 11:31:48 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:31:48 | Empty Response: messages data couldn't be fetched for event: Doc2312972951
+[ITEM]    [P2] [Project: 216/276 :: Event: 1/1] 2026-07-15 11:31:48 | Fetching messages Details of Event: Doc2312972918 [Project ID: WS2312972909]
+[ITEM]    [P2] [/events/Doc2312972918/messages] 2026-07-15 11:31:58 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 217/276 :: Event: 1/1] 2026-07-15 11:31:58 | Fetching messages Details of Event: Doc2310784506 [Project ID: WS2310784497]
+[ITEM]    [P2] [/events/Doc2310784506/messages] 2026-07-15 11:32:03 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:32:03 | Empty Response: messages data couldn't be fetched for event: Doc2310784506
+[ITEM]    [P2] [Project: 218/276 :: Event: 1/1] 2026-07-15 11:32:03 | Fetching messages Details of Event: Doc2310745437 [Project ID: WS2310745428]
+[ITEM]    [P2] [/events/Doc2310745437/messages] 2026-07-15 11:32:10 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:32:10 | Empty Response: messages data couldn't be fetched for event: Doc2310745437
+[ITEM]    [P2] [Project: 219/276 :: Event: 1/1] 2026-07-15 11:32:10 | Fetching messages Details of Event: Doc2300475027 [Project ID: WS2300475018]
+[ITEM]    [P2] [/events/Doc2300475027/messages] 2026-07-15 11:32:24 | Loop Ended: Totally 4 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 220/276 :: Event: 1/1] 2026-07-15 11:32:24 | Fetching messages Details of Event: Doc2012074766 [Project ID: WS2012074758]
+[ITEM]    [P2] [/events/Doc2012074766/messages] 2026-07-15 11:32:34 | Loop Ended: Totally 4 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 221/276 :: Event: 1/1] 2026-07-15 11:32:34 | Fetching messages Details of Event: Doc2011903571 [Project ID: WS2011903563]
+[ITEM]    [P2] [/events/Doc2011903571/messages] 2026-07-15 11:32:45 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 222/276 :: Event: 1/1] 2026-07-15 11:32:45 | Fetching messages Details of Event: Doc2002201134 [Project ID: WS2002201126]
+[ITEM]    [P2] [/events/Doc2002201134/messages] 2026-07-15 11:32:55 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 223/276 :: Event: 1/1] 2026-07-15 11:32:55 | Fetching messages Details of Event: Doc2002146375 [Project ID: WS2002021467]
+[ITEM]    [P2] [/events/Doc2002146375/messages] 2026-07-15 11:33:08 | Loop Ended: Totally 4 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 224/276 :: Event: 1/1] 2026-07-15 11:33:08 | Fetching messages Details of Event: Doc1916118842 [Project ID: WS1916118833]
+[ITEM]    [P2] [/events/Doc1916118842/messages] 2026-07-15 11:33:15 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:33:15 | Empty Response: messages data couldn't be fetched for event: Doc1916118842
+[ITEM]    [P2] [Project: 225/276 :: Event: 1/1] 2026-07-15 11:33:15 | Fetching messages Details of Event: Doc1403251978 [Project ID: WS1403245569]
+[ITEM]    [P2] [/events/Doc1403251978/messages] 2026-07-15 11:33:21 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:33:21 | Empty Response: messages data couldn't be fetched for event: Doc1403251978
+[ITEM]    [P2] [Project: 226/276 :: Event: 1/1] 2026-07-15 11:33:21 | Fetching messages Details of Event: Doc1403245538 [Project ID: WS1403245529]
+[ITEM]    [P2] [/events/Doc1403245538/messages] 2026-07-15 11:33:26 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:33:26 | Empty Response: messages data couldn't be fetched for event: Doc1403245538
+[ITEM]    [P2] [Project: 227/276 :: Event: 1/2] 2026-07-15 11:33:26 | Fetching messages Details of Event: Doc1316824223 [Project ID: CW2220824]
+[ITEM]    [P2] [/events/Doc1316824223/messages] 2026-07-15 11:33:31 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:33:31 | Empty Response: messages data couldn't be fetched for event: Doc1316824223
+[ITEM]    [P2] [Project: 227/276 :: Event: 2/2] 2026-07-15 11:33:31 | Fetching messages Details of Event: Doc1316824219 [Project ID: CW2220824]
+[ITEM]    [P2] [/events/Doc1316824219/messages] 2026-07-15 11:33:38 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:33:38 | Empty Response: messages data couldn't be fetched for event: Doc1316824219
+[ITEM]    [P2] [Project: 228/276 :: Event: 1/1] 2026-07-15 11:33:38 | Fetching messages Details of Event: Doc1074408280 [Project ID: WS1074407871]
+[ITEM]    [P2] [/events/Doc1074408280/messages] 2026-07-15 11:33:50 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 229/276 :: Event: 1/1] 2026-07-15 11:33:50 | Fetching messages Details of Event: Doc1055353742 [Project ID: WS1055286339]
+[ITEM]    [P2] [/events/Doc1055353742/messages] 2026-07-15 11:33:59 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 230/276 :: Event: 1/2] 2026-07-15 11:33:59 | Fetching messages Details of Event: Doc1042391078 [Project ID: WS1042383082]
+[ITEM]    [P2] [/events/Doc1042391078/messages] 2026-07-15 11:34:10 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 230/276 :: Event: 2/2] 2026-07-15 11:34:10 | Fetching messages Details of Event: Doc1054734581 [Project ID: WS1042383082]
+[ITEM]    [P2] [/events/Doc1054734581/messages] 2026-07-15 11:34:20 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 231/276 :: Event: 1/1] 2026-07-15 11:34:20 | Fetching messages Details of Event: Doc1035408658 [Project ID: WS1035408649]
+[ITEM]    [P2] [/events/Doc1035408658/messages] 2026-07-15 11:34:24 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:34:24 | Empty Response: messages data couldn't be fetched for event: Doc1035408658
+[ITEM]    [P2] [Project: 232/276 :: Event: 1/1] 2026-07-15 11:34:24 | Fetching messages Details of Event: Doc1035207222 [Project ID: WS1035207213]
+[INFO]    [P2] 2026-07-15 11:34:29 | Sourcing Event Access Token Fetched
+[ITEM]    [P2] [/events/Doc1035207222/messages] 2026-07-15 11:34:36 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:34:36 | Empty Response: messages data couldn't be fetched for event: Doc1035207222
+[ITEM]    [P2] [Project: 233/276 :: Event: 1/1] 2026-07-15 11:34:36 | Fetching messages Details of Event: Doc1035190967 [Project ID: WS1035190884]
+[ITEM]    [P2] [/events/Doc1035190967/messages] 2026-07-15 11:34:48 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 234/276 :: Event: 1/1] 2026-07-15 11:34:48 | Fetching messages Details of Event: Doc1034587356 [Project ID: WS1034587347]
+[ITEM]    [P2] [/events/Doc1034587356/messages] 2026-07-15 11:34:54 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:34:54 | Empty Response: messages data couldn't be fetched for event: Doc1034587356
+[ITEM]    [P2] [Project: 235/276 :: Event: 1/1] 2026-07-15 11:34:54 | Fetching messages Details of Event: Doc1029208839 [Project ID: WS1029208830]
+[ITEM]    [P2] [/events/Doc1029208839/messages] 2026-07-15 11:34:59 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:34:59 | Empty Response: messages data couldn't be fetched for event: Doc1029208839
+[ITEM]    [P2] [Project: 236/276 :: Event: 1/1] 2026-07-15 11:34:59 | Fetching messages Details of Event: Doc1024595418 [Project ID: WS1024595409]
+[ITEM]    [P2] [/events/Doc1024595418/messages] 2026-07-15 11:35:04 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:35:04 | Empty Response: messages data couldn't be fetched for event: Doc1024595418
+[ITEM]    [P2] [Project: 237/276 :: Event: 1/1] 2026-07-15 11:35:04 | Fetching messages Details of Event: Doc1016513169 [Project ID: WS1016513160]
+[ITEM]    [P2] [/events/Doc1016513169/messages] 2026-07-15 11:35:09 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:35:09 | Empty Response: messages data couldn't be fetched for event: Doc1016513169
+[ITEM]    [P2] [Project: 238/276 :: Event: 1/1] 2026-07-15 11:35:09 | Fetching messages Details of Event: Doc1017421363 [Project ID: WS1015213751]
+[ITEM]    [P2] [/events/Doc1017421363/messages] 2026-07-15 11:35:21 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 239/276 :: Event: 1/1] 2026-07-15 11:35:21 | Fetching messages Details of Event: Doc1015065098 [Project ID: WS1015065089]
+[ITEM]    [P2] [/events/Doc1015065098/messages] 2026-07-15 11:35:26 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:35:26 | Empty Response: messages data couldn't be fetched for event: Doc1015065098
+[ITEM]    [P2] [Project: 240/276 :: Event: 1/1] 2026-07-15 11:35:26 | Fetching messages Details of Event: Doc1013728699 [Project ID: WS1013728690]
+[ITEM]    [P2] [/events/Doc1013728699/messages] 2026-07-15 11:35:31 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:35:31 | Empty Response: messages data couldn't be fetched for event: Doc1013728699
+[ITEM]    [P2] [Project: 241/276 :: Event: 1/1] 2026-07-15 11:35:31 | Fetching messages Details of Event: Doc1013565697 [Project ID: WS1013565688]
+[ITEM]    [P2] [/events/Doc1013565697/messages] 2026-07-15 11:35:37 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:35:37 | Empty Response: messages data couldn't be fetched for event: Doc1013565697
+[ITEM]    [P2] [Project: 242/276 :: Event: 1/1] 2026-07-15 11:35:37 | Fetching messages Details of Event: Doc1011242921 [Project ID: WS1011242912]
+[ITEM]    [P2] [/events/Doc1011242921/messages] 2026-07-15 11:35:42 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:35:42 | Empty Response: messages data couldn't be fetched for event: Doc1011242921
+[ITEM]    [P2] [Project: 243/276 :: Event: 1/1] 2026-07-15 11:35:42 | Fetching messages Details of Event: Doc1006548180 [Project ID: WS1006521750]
+[ITEM]    [P2] [/events/Doc1006548180/messages] 2026-07-15 11:35:53 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 244/276 :: Event: 1/1] 2026-07-15 11:35:53 | Fetching messages Details of Event: Doc1009072570 [Project ID: WS1004261129]
+[ITEM]    [P2] [/events/Doc1009072570/messages] 2026-07-15 11:35:57 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:35:57 | Empty Response: messages data couldn't be fetched for event: Doc1009072570
+[ITEM]    [P2] [Project: 245/276 :: Event: 1/1] 2026-07-15 11:35:57 | Fetching messages Details of Event: Doc1000036546 [Project ID: WS1000036537]
+[ITEM]    [P2] [/events/Doc1000036546/messages] 2026-07-15 11:36:02 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:36:02 | Empty Response: messages data couldn't be fetched for event: Doc1000036546
+[ITEM]    [P2] [Project: 246/276 :: Event: 1/1] 2026-07-15 11:36:02 | Fetching messages Details of Event: Doc998903173 [Project ID: WS998775564]
+[ITEM]    [P2] [/events/Doc998903173/messages] 2026-07-15 11:36:13 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 247/276 :: Event: 1/1] 2026-07-15 11:36:13 | Fetching messages Details of Event: Doc998073728 [Project ID: WS998073719]
+[ITEM]    [P2] [/events/Doc998073728/messages] 2026-07-15 11:36:23 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 248/276 :: Event: 1/1] 2026-07-15 11:36:23 | Fetching messages Details of Event: Doc997880058 [Project ID: WS997880049]
+[ITEM]    [P2] [/events/Doc997880058/messages] 2026-07-15 11:36:33 | Loop Ended: Totally 4 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 249/276 :: Event: 1/1] 2026-07-15 11:36:33 | Fetching messages Details of Event: Doc997790634 [Project ID: WS997790625]
+[ITEM]    [P2] [/events/Doc997790634/messages] 2026-07-15 11:36:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:36:39 | Empty Response: messages data couldn't be fetched for event: Doc997790634
+[ITEM]    [P2] [Project: 250/276 :: Event: 1/1] 2026-07-15 11:36:39 | Fetching messages Details of Event: Doc997099727 [Project ID: WS997099718]
+[ITEM]    [P2] [/events/Doc997099727/messages] 2026-07-15 11:36:44 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:36:44 | Empty Response: messages data couldn't be fetched for event: Doc997099727
+[ITEM]    [P2] [Project: 251/276 :: Event: 1/1] 2026-07-15 11:36:44 | Fetching messages Details of Event: Doc997099701 [Project ID: WS997099692]
+[ITEM]    [P2] [/events/Doc997099701/messages] 2026-07-15 11:36:55 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 252/276 :: Event: 1/1] 2026-07-15 11:36:55 | Fetching messages Details of Event: Doc996949607 [Project ID: WS996949598]
+[ITEM]    [P2] [/events/Doc996949607/messages] 2026-07-15 11:37:00 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:37:00 | Empty Response: messages data couldn't be fetched for event: Doc996949607
+[ITEM]    [P2] [Project: 253/276 :: Event: 1/1] 2026-07-15 11:37:00 | Fetching messages Details of Event: Doc996949581 [Project ID: WS996916572]
+[ITEM]    [P2] [/events/Doc996949581/messages] 2026-07-15 11:37:04 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:37:04 | Empty Response: messages data couldn't be fetched for event: Doc996949581
+[ITEM]    [P2] [Project: 254/276 :: Event: 1/2] 2026-07-15 11:37:04 | Fetching messages Details of Event: Doc993347056 [Project ID: WS989201052]
+[ITEM]    [P2] [/events/Doc993347056/messages] 2026-07-15 11:37:09 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:37:09 | Empty Response: messages data couldn't be fetched for event: Doc993347056
+[ITEM]    [P2] [Project: 254/276 :: Event: 2/2] 2026-07-15 11:37:09 | Fetching messages Details of Event: Doc1023588350 [Project ID: WS989201052]
+[ITEM]    [P2] [/events/Doc1023588350/messages] 2026-07-15 11:37:13 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:37:13 | Empty Response: messages data couldn't be fetched for event: Doc1023588350
+[ITEM]    [P2] [Project: 255/276 :: Event: 1/1] 2026-07-15 11:37:13 | Fetching messages Details of Event: Doc992223673 [Project ID: WS992149064]
+[ITEM]    [P2] [/events/Doc992223673/messages] 2026-07-15 11:37:24 | Loop Ended: Totally 3 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 256/276 :: Event: 1/1] 2026-07-15 11:37:24 | Fetching messages Details of Event: Doc989329211 [Project ID: WS989329202]
+[ITEM]    [P2] [/events/Doc989329211/messages] 2026-07-15 11:37:28 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:37:28 | Empty Response: messages data couldn't be fetched for event: Doc989329211
+[ITEM]    [P2] [Project: 257/276 :: Event: 1/1] 2026-07-15 11:37:28 | Fetching messages Details of Event: Doc989329193 [Project ID: WS989329184]
+[ITEM]    [P2] [/events/Doc989329193/messages] 2026-07-15 11:37:33 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:37:33 | Empty Response: messages data couldn't be fetched for event: Doc989329193
+[ITEM]    [P2] [Project: 258/276 :: Event: 1/1] 2026-07-15 11:37:33 | Fetching messages Details of Event: Doc989266539 [Project ID: WS989266530]
+[ITEM]    [P2] [/events/Doc989266539/messages] 2026-07-15 11:37:44 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 259/276 :: Event: 1/1] 2026-07-15 11:37:44 | Fetching messages Details of Event: Doc975823900 [Project ID: WS975822365]
+[ITEM]    [P2] [/events/Doc975823900/messages] 2026-07-15 11:37:54 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 260/276 :: Event: 1/1] 2026-07-15 11:37:54 | Fetching messages Details of Event: SYS0112 [Project ID: SYS0212]
+[ITEM]    [P2] [/events/SYS0112/messages] 2026-07-15 11:37:59 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:37:59 | Empty Response: messages data couldn't be fetched for event: SYS0112
+[ITEM]    [P2] [Project: 261/276 :: Event: 1/1] 2026-07-15 11:37:59 | Fetching messages Details of Event: SYS0141 [Project ID: SYS0241]
+[ITEM]    [P2] [/events/SYS0141/messages] 2026-07-15 11:38:05 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:05 | Empty Response: messages data couldn't be fetched for event: SYS0141
+[ITEM]    [P2] [Project: 262/276 :: Event: 1/1] 2026-07-15 11:38:05 | Fetching messages Details of Event: SYS0118 [Project ID: SYS0218]
+[ITEM]    [P2] [/events/SYS0118/messages] 2026-07-15 11:38:10 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:10 | Empty Response: messages data couldn't be fetched for event: SYS0118
+[ITEM]    [P2] [Project: 263/276 :: Event: 1/1] 2026-07-15 11:38:10 | Fetching messages Details of Event: SYS0116 [Project ID: SYS0216]
+[ITEM]    [P2] [/events/SYS0116/messages] 2026-07-15 11:38:14 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:14 | Empty Response: messages data couldn't be fetched for event: SYS0116
+[ITEM]    [P2] [Project: 264/276 :: Event: 1/1] 2026-07-15 11:38:14 | Fetching messages Details of Event: SYS0117 [Project ID: SYS0217]
+[ITEM]    [P2] [/events/SYS0117/messages] 2026-07-15 11:38:19 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:19 | Empty Response: messages data couldn't be fetched for event: SYS0117
+[ITEM]    [P2] [Project: 265/276 :: Event: 1/1] 2026-07-15 11:38:19 | Fetching messages Details of Event: SYS0113 [Project ID: SYS0213]
+[ITEM]    [P2] [/events/SYS0113/messages] 2026-07-15 11:38:25 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:25 | Empty Response: messages data couldn't be fetched for event: SYS0113
+[ITEM]    [P2] [Project: 266/276 :: Event: 1/1] 2026-07-15 11:38:25 | Fetching messages Details of Event: SYS0114 [Project ID: SYS0214]
+[ITEM]    [P2] [/events/SYS0114/messages] 2026-07-15 11:38:30 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:30 | Empty Response: messages data couldn't be fetched for event: SYS0114
+[ITEM]    [P2] [Project: 267/276 :: Event: 1/1] 2026-07-15 11:38:30 | Fetching messages Details of Event: SYS0109 [Project ID: SYS0210]
+[ITEM]    [P2] [/events/SYS0109/messages] 2026-07-15 11:38:34 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:34 | Empty Response: messages data couldn't be fetched for event: SYS0109
+[ITEM]    [P2] [Project: 268/276 :: Event: 1/1] 2026-07-15 11:38:34 | Fetching messages Details of Event: SYS0108 [Project ID: SYS0211]
+[ITEM]    [P2] [/events/SYS0108/messages] 2026-07-15 11:38:39 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:39 | Empty Response: messages data couldn't be fetched for event: SYS0108
+[ITEM]    [P2] [Project: 269/276 :: Event: 1/1] 2026-07-15 11:38:39 | Fetching messages Details of Event: SYS0107 [Project ID: SYS0207]
+[ITEM]    [P2] [/events/SYS0107/messages] 2026-07-15 11:38:44 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:44 | Empty Response: messages data couldn't be fetched for event: SYS0107
+[ITEM]    [P2] [Project: 270/276 :: Event: 1/1] 2026-07-15 11:38:44 | Fetching messages Details of Event: SYS0102 [Project ID: SYS0202]
+[ITEM]    [P2] [/events/SYS0102/messages] 2026-07-15 11:38:49 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:49 | Empty Response: messages data couldn't be fetched for event: SYS0102
+[ITEM]    [P2] [Project: 271/276 :: Event: 1/1] 2026-07-15 11:38:49 | Fetching messages Details of Event: SYS0101 [Project ID: SYS0201]
+[ITEM]    [P2] [/events/SYS0101/messages] 2026-07-15 11:38:54 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:54 | Empty Response: messages data couldn't be fetched for event: SYS0101
+[ITEM]    [P2] [Project: 272/276 :: Event: 1/1] 2026-07-15 11:38:54 | Fetching messages Details of Event: SYS0103 [Project ID: SYS0203]
+[ITEM]    [P2] [/events/SYS0103/messages] 2026-07-15 11:38:58 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:38:58 | Empty Response: messages data couldn't be fetched for event: SYS0103
+[ITEM]    [P2] [Project: 273/276 :: Event: 1/1] 2026-07-15 11:38:58 | Fetching messages Details of Event: SYS0100 [Project ID: SYS0200]
+[ITEM]    [P2] [/events/SYS0100/messages] 2026-07-15 11:39:05 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:39:05 | Empty Response: messages data couldn't be fetched for event: SYS0100
+[ITEM]    [P2] [Project: 274/276 :: Event: 1/1] 2026-07-15 11:39:05 | Fetching messages Details of Event: SYS0105 [Project ID: SYS0205]
+[ITEM]    [P2] [/events/SYS0105/messages] 2026-07-15 11:39:10 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:39:10 | Empty Response: messages data couldn't be fetched for event: SYS0105
+[ITEM]    [P2] [Project: 275/276 :: Event: 1/1] 2026-07-15 11:39:10 | Fetching messages Details of Event: SYS0106 [Project ID: SYS0206]
+[ITEM]    [P2] [/events/SYS0106/messages] 2026-07-15 11:39:15 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:39:15 | Empty Response: messages data couldn't be fetched for event: SYS0106
+[ITEM]    [P2] [Project: 276/276 :: Event: 1/1] 2026-07-15 11:39:15 | Fetching messages Details of Event: SYS0104 [Project ID: SYS0204]
+[ITEM]    [P2] [/events/SYS0104/messages] 2026-07-15 11:39:22 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 11:39:22 | Empty Response: messages data couldn't be fetched for event: SYS0104
+
+PHASE 2 COMPLETE
+DURATION : 00h 28m 57s
+
+
+================================================================================
+PHASE 3 : Initiating STAGE Layer Data Upload
+START : 2026-07-15 11:39:22
+================================================================================
+[INFO]    [P3] 2026-07-15 11:39:22 | AribaStaging DB Connection Successful
+[ERROR]   [P3] 2026-07-15 11:39:23 | Error in stg_sourcing_events_messages Table: Execution failed on sql 'INSERT INTO stg_sourcing_events_messages ("messageId", message, subject, attachments, "createDate", labels, participants, "teamGroups", "teamUsers", viewers, "actionName", "recipientGroup", event_id, project_id, "from_uniqueName", "from_passwordAdapter", from_name, "from_emailAddress", from_organization, "from_orgName", "from_timeZoneID", "from_localeID", "from_isRecommended", "from_orgANId", "hasRead", from_phone, "from_networkUserId", "from_networkPersonId", "canReply") VALUES (:messageId, :message, :subject, :attachments, :createDate, :labels, :participants, :teamGroups, :teamUsers, :viewers, :actionName, :recipientGroup, :event_id, :project_id, :from_uniqueName, :from_passwordAdapter, :from_name, :from_emailAddress, :from_organization, :from_orgName, :from_timeZoneID, :from_localeID, :from_isRecommended, :from_orgANId, :hasRead, :from_phone, :from_networkUserId, :from_networkPersonId, :canReply)': (pyodbc.ProgrammingError) ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table \'AribaStaging.dbo.stg_sourcing_events_messages\', column \'viewers\'. Truncated value: \'[{"uniqueName": "914222", "passwordAdapter": "PasswordAdapter1", "name": "VENKAT KARTHI", "emailAddr\'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)')
+[SQL: INSERT INTO stg_sourcing_events_messages ([messageId], message, subject, attachments, [createDate], labels, participants, [teamGroups], [teamUsers], viewers, [actionName], [recipientGroup], event_id, project_id, [from_uniqueName], [from_passwordAdapt ... 6540 characters truncated ... ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('MSG679335512', 'Ha sido incorporado como miembro de equipo al evento Doc5690780609 Proyecto de Sourcing sin título, cuyo inicio está establecido para martes, 12 mayo ... (321 characters truncated) ... ntraseña.\n\nSi tiene alguna pregunta, póngase en contacto con REDDY KIRAN llamando\nal  o a través del correo electrónico kreddy01@riministreet.com.', 'El evento Proyecto de Sourcing sin título publicado por REDDY KIRAN.', '[]', '2026-05-12T16:55:10.326+0000', '[]', '[]', '[]', '[]', '[]', 'rfx.state.published', 'Buyers', 'Doc5690780609', 'WS5690780600', '914218', 'PasswordAdapter1', 'REDDY KIRAN', 'kreddy01@riministreet.com', 'Americas Mining Corporation - TEST', 'Americas Mining Corporation - TEST', 'America/Hermosillo', 'es_MX', 0, 'AN01052527210-T', None, None, None, None, None, 'MSG198449398', 'Ha sido incorporado como miembro de equipo al evento Doc3177542740 6000000965-STK-058-VOLVO (E), cuyo inicio está establecido para martes, 28 septiem ... (353 characters truncated) ... regunta, póngase en contacto con LIZZETTE CARMEN SIMBORTH LOZADA llamando\nal  o a través del correo electrónico lsimborth.dummy@SouthernPeru.com.pe.', 'El evento 6000000965-STK-058-VOLVO (E) publicado por LIZZETTE CARMEN SIMBORTH LOZADA.', '[]', '2021-09-28T14:35:52.272+0000', '[]', '[]', '[]', '[]', '[{"uniqueName": "914222", "passwordAdapter": "PasswordAdapter1", "name": "VENKAT KARTHI", "emailAddress": "kvenkat@riministreet.com", "organization": ... (50 characters truncated) ... "Americas Mining Corporation - TEST", "timeZoneID": "America/Hermosillo", "localeID": "es_MX", "isRecommended": false, "orgANId": "AN01052527210-T"}]', 'rfx.state.published', 'Buyers', 'Doc3177542740', 'WS3177539925', '52213', 'PasswordAdapter1', 'LIZZETTE CARMEN SIMBORTH LOZADA', 'lsimborth.dummy@SouthernPeru.com.pe', 'Americas Mining Corporation - TEST', 'Americas Mining Corporation - TEST', 'Mexico/General' ... 1988 parameters truncated ... '[{"uniqueName": "customersupportadmin", "passwordAdapter": "PasswordAdapter1", "name": "Customer Support Admin", "emailAddress": "aribacustomersuppor ... (74 characters truncated) ... gName": "Americas Mining Corporation - TEST", "timeZoneID": "US/Pacific", "localeID": "en_US", "isRecommended": false, "orgANId": "AN01052527210-T"}]', '[]', 'rfx.bid.entered', 'Buyers', 'Doc2313382684', 'WS2313382675', 'proveedor_test1@ismamiranda.33mail.com', 'SourcingSupplierUser', 'PROV TEST 1', 'proveedor_test1@ismamiranda.33mail.com', 'prov test 1', 'prov test 1', 'America/Mexico_City', 'es_MX', 0, None, None, '5555555555', None, None, None, 'MSG87381322', 'Evento Doc2313382684 PRUEBA PROY-VENTA TENDER V4-01: La respuesta (ID=ID1293537813) la ha enviado el participante PROV TEST 1 para su procesamiento.\ ... (37 characters truncated) ... vento, visite el sitio de Americas Mining Corporation - TEST en https://amc-T.sourcing.ariba.com/ad/webjumper?itemID=AJOKAHSC5ilm08p&awcharset=UTF-8.', 'La respuesta (ID=ID1293537813) en el evento PRUEBA PROY-VENTA TENDER V4-01 se ha enviado para...', '[]', '2020-03-11T20:02:41.031+0000', '[]', '[]', '[]', '[{"uniqueName": "customersupportadmin", "passwordAdapter": "PasswordAdapter1", "name": "Customer Support Admin", "emailAddress": "aribacustomersuppor ... (74 characters truncated) ... gName": "Americas Mining Corporation - TEST", "timeZoneID": "US/Pacific", "localeID": "en_US", "isRecommended": false, "orgANId": "AN01052527210-T"}]', '[]', 'rfx.bid.entered', 'Buyers', 'Doc2313382684', 'WS2313382675', 'proveedor_test1@ismamiranda.33mail.com', 'SourcingSupplierUser', 'PROV TEST 1', 'proveedor_test1@ismamiranda.33mail.com', 'prov test 1', 'prov test 1', 'America/Mexico_City', 'es_MX', 0, None, None, '5555555555', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P3] 2026-07-15 11:39:23 | Please check the error_log.txt for more details
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Convert Sourcing and Events Details into Excel
+START : 2026-07-15 11:39:23
+================================================================================
+[SUCCESS] [P4] 2026-07-15 11:39:24 | sourcing_events_messages_stg data exported to Excel
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-15 11:39:24
+DURATION : 00h 29m 02s
+================================================================================

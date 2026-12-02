@@ -1,0 +1,10 @@
+
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+.venv/
+__pycache__/
+node_modules/

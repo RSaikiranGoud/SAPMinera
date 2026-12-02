@@ -1,0 +1,14 @@
+﻿{
+  "Name": "3.DECLARACION DE PARTE …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "9Nnjb0L_fk2zzuciVmMbww",
+  "Reference": "dG1J3-IAcUa6xBjAaFO9Bg/9Nnjb0L_fk2zzuciVmMbww",
+  "ParentRef": "dG1J3-IAcUa6xBjAaFO9Bg/_3wODUl_Ik25FXOOa_vosQ",
+  "Created": "2026-09-08T01:12:34.3166718Z",
+  "Updated": "2026-09-08T01:12:34.3166718Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.33.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

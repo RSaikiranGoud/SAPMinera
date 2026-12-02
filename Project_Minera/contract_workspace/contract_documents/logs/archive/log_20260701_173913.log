@@ -1,0 +1,66 @@
+================================================================================
+PROCESS STARTED : 2026-07-01 17:39:13.034529
+================================================================================
+[INFO]    [P0] 2026-07-01 17:39:17 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-01 17:39:17 | Run Mode: TEST
+[META] 2026-07-01 17:39:17 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-01 17:39:17
+================================================================================
+[INFO]    [P1] 2026-07-01 17:39:22 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-01 17:39:22 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 05s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-01 17:39:22
+================================================================================
+[INFO]    [P2] 2026-07-01 17:39:22 | Fetching access token...
+[INFO]    [P2] 2026-07-01 17:39:47 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578
+[INFO]    [P2] 2026-07-01 17:39:53 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Documentos de contrato
+[INFO]    [P2] 2026-07-01 17:39:57 | Streaming data directly from API to SharePoint: Doc5711491626_SUSTITUIRBorradorClausulado.docx (14038 bytes)
+[ERROR]   [P2] 2026-07-01 17:40:06 | 
+Error downloading Doc5711491626 of contract Test/Contracts/CW2243578/Documentos de contrato: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P2] 2026-07-01 17:40:10 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Contrato firmado
+[INFO]    [P2] 2026-07-01 17:40:16 | Streaming data directly from API to SharePoint: Doc5711491628_SUSTITUIR Contrato firmado.pdf (93660 bytes)
+[ERROR]   [P2] 2026-07-01 17:40:29 | 
+Error downloading Doc5711491628 of contract Test/Contracts/CW2243578/Contrato firmado: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P2] 2026-07-01 17:40:29 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P2] 2026-07-01 17:40:29 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-01 17:40:40 | Streaming data directly from API to SharePoint: Documento de art_culos en l_nea.xlsx (5513 bytes)
+[ERROR]   [P2] 2026-07-01 17:40:49 | 
+Error downloading Doc5711491629 of contract Test/Contracts/CW2243578/Contrato firmado: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P2] 2026-07-01 17:40:53 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Requerimientos
+[ERROR]   [P2] 2026-07-01 17:40:57 | 
+Error downloading Doc5711491631 of contract Test/Contracts/CW2243578/Requerimientos: The source API response must provide a 'Content-Length' header so SharePoint knows how much data to expect for the chunked session.
+[INFO]    [P2] 2026-07-01 17:41:05 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588
+[INFO]    [P2] 2026-07-01 17:41:09 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Documentos de contrato
+[INFO]    [P2] 2026-07-01 17:41:13 | Streaming data directly from API to SharePoint: Doc5713521824_SUSTITUIRBorradorClausulado.docx (14038 bytes)
+[ERROR]   [P2] 2026-07-01 17:41:21 | 
+Error downloading Doc5713521824 of contract Test/Contracts/CW2243588/Documentos de contrato: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P2] 2026-07-01 17:41:26 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Contrato firmado
+[INFO]    [P2] 2026-07-01 17:41:30 | Streaming data directly from API to SharePoint: Doc5713521826_SUSTITUIR Contrato firmado.pdf (93660 bytes)
+[ERROR]   [P2] 2026-07-01 17:41:42 | 
+Error downloading Doc5713521826 of contract Test/Contracts/CW2243588/Contrato firmado: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P2] 2026-07-01 17:41:42 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[INFO]    [P2] 2026-07-01 17:41:47 | Streaming data directly from API to SharePoint: Documento de art_culos en l_nea.xlsx (5486 bytes)
+[ERROR]   [P2] 2026-07-01 17:42:03 | 
+Error downloading Doc5713521827 of contract Test/Contracts/CW2243588/Contrato firmado: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P2] 2026-07-01 17:42:07 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Requerimientos
+[ERROR]   [P2] 2026-07-01 17:42:11 | 
+Error downloading Doc5713521829 of contract Test/Contracts/CW2243588/Requerimientos: The source API response must provide a 'Content-Length' header so SharePoint knows how much data to expect for the chunked session.

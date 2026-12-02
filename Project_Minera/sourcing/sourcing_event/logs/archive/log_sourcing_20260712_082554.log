@@ -1,0 +1,76 @@
+================================================================================
+PROCESS STARTED : 2026-07-12 08:25:54.614288
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-12 08:25:54 | Run Mode: PROD
+[META] 2026-07-12 08:25:54 | Test Run: False
+[LIST_FETCH]    [P0] 2026-07-12 08:25:54 | Fetching Sourcing Projects Page 1 (Skip=0)...
+[AUTH]    [P0] 2026-07-12 08:25:54 | Requesting Sourcing OAuth token for Environment: PROD...
+[CRITICAL]    [P0] 2026-07-12 08:25:55 |    -> Unhandled failure mapping ProjectPage_1: 401 Client Error:  for url: https://api.ariba.com/v2/oauth/token
+[LIST_FETCH]    [P0] 2026-07-12 08:25:55 | No payload returned or terminal endpoint iteration achieved.
+[INFO]    [P0] 2026-07-12 08:25:56 | Sourcing Event Access Token Fetched
+[INFO]    [P0] 2026-07-12 08:25:56 | Fetching SharePoint access token...
+
+================================================================================
+PHASE 1 : Initiating STAGE Layer Data Upload
+START : 2026-07-12 08:26:00
+================================================================================
+[INFO]    [P1] 2026-07-12 08:26:00 | AribaProduction DB Connection Successful
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_metadata_details Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_tasks Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_teams Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_history Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_documents_headers Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_document_file_registry Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_metadata_failed_ids Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+[ERROR]   [P1] 2026-07-12 08:26:00 | Error in stg_sourcing_list Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P1] 2026-07-12 08:26:00 | Please check the error_log.txt for more details
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_metadata_details
+START : 2026-07-12 08:26:00
+================================================================================
+[ERROR]   [P2] 2026-07-12 08:26:00 | Error: "None of [Index(['internalId', 'title', 'departments', 'commodities', 'regions',\n       'flattenedOwnerUsers', 'permissions', 'state', 'executionStrategy',\n       'sourcingMechanism', 'processStatus', 'projectReason',\n       'businessSystem.purchasingOrganization',\n       'businessSystem.purchasingGroup', 'businessSystem.companyCode',\n       'businessSystem.paymentTerms', 'businessSystem.documentType',\n       'businessSystem.documentCategory'],\n      dtype='str')] are in the [columns]"
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 3 : Initiating KEY Layer Data Upload
+START : 2026-07-12 08:26:00
+================================================================================
+[INFO]    [P3] 2026-07-12 08:26:00 | AribaProduction DB Connection Successful
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Convert Sourcing and Events Details into Excel
+START : 2026-07-12 08:26:00
+================================================================================
+[SUCCESS] [P4] 2026-07-12 08:26:01 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-12 08:26:01
+DURATION : 00h 00m 06s
+================================================================================

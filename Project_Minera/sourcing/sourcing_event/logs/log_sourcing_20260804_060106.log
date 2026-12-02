@@ -1,0 +1,29 @@
+================================================================================
+PROCESS STARTED : 2026-08-04 06:01:06.014630
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-08-04 06:01:06 | Run Mode: PROD
+[META] 2026-08-04 06:01:06 | Test Run: False
+[INFO]    [P0] 2026-08-04 06:01:09 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-08-04 06:01:09
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-08-04 06:01:20 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-08-04 06:01:20 | Events Ids Extracted!
+[INFO]    [P1] 2026-08-04 06:01:20 | Fetching SharePoint access token...
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 25s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_events_contents
+START : 2026-08-04 06:01:34
+================================================================================
+[SUCCESS] [P2] 2026-08-04 06:02:11 | contents_merged_filtered data exported to Excel
+[SUCCESS] [P2] 2026-08-04 06:02:45 | contents_flattened_no_attachments data exported to Excel

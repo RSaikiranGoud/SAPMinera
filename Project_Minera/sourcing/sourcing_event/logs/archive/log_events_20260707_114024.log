@@ -1,0 +1,1491 @@
+================================================================================
+PROCESS STARTED : 2026-07-07 11:40:24.803530
+================================================================================
+[INFO]    [P0] 2026-07-07 11:40:31 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-07 11:40:31
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-07 11:40:44 | Loop Ended: Totally 283 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-07 11:40:44 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 12s
+
+
+================================================================================
+PHASE 2 : Extrating metadata of Events
+START : 2026-07-07 11:40:44
+================================================================================
+[ITEM]    [P2] [Project: 1/276 :: Event: 1/1] 2026-07-07 11:40:44 | Fetching metadata Details of Event: Doc5764051229 [Project ID: WS5764051220]
+[ITEM]    [P2] [/events] 2026-07-07 11:40:51 | 1 Records Fetched
+[ITEM]    [P2] [Project: 2/276 :: Event: 1/1] 2026-07-07 11:40:51 | Fetching metadata Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events] 2026-07-07 11:40:57 | 1 Records Fetched
+[ITEM]    [P2] [Project: 3/276 :: Event: 1/1] 2026-07-07 11:40:57 | Fetching metadata Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 4/276 :: Event: 1/1] 2026-07-07 11:41:03 | Fetching metadata Details of Event: Doc4549224262 [Project ID: WS4549224253]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 5/276 :: Event: 1/1] 2026-07-07 11:41:10 | Fetching metadata Details of Event: Doc4549224234 [Project ID: WS4549224225]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:16 | 1 Records Fetched
+[ITEM]    [P2] [Project: 6/276 :: Event: 1/1] 2026-07-07 11:41:16 | Fetching metadata Details of Event: Doc4549224206 [Project ID: WS4549224197]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:21 | 1 Records Fetched
+[ITEM]    [P2] [Project: 7/276 :: Event: 1/1] 2026-07-07 11:41:21 | Fetching metadata Details of Event: Doc4549224178 [Project ID: WS4549224069]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:27 | 1 Records Fetched
+[ITEM]    [P2] [Project: 8/276 :: Event: 1/1] 2026-07-07 11:41:27 | Fetching metadata Details of Event: Doc4549224054 [Project ID: WS4549224046]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:32 | 1 Records Fetched
+[ITEM]    [P2] [Project: 9/276 :: Event: 1/1] 2026-07-07 11:41:32 | Fetching metadata Details of Event: Doc4549224027 [Project ID: WS4549224018]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:36 | 1 Records Fetched
+[ITEM]    [P2] [Project: 10/276 :: Event: 1/1] 2026-07-07 11:41:36 | Fetching metadata Details of Event: Doc4549223999 [Project ID: WS4549223990]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:41 | 1 Records Fetched
+[ITEM]    [P2] [Project: 11/276 :: Event: 1/1] 2026-07-07 11:41:41 | Fetching metadata Details of Event: Doc4549223971 [Project ID: WS4549223962]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:46 | 1 Records Fetched
+[ITEM]    [P2] [Project: 12/276 :: Event: 1/1] 2026-07-07 11:41:46 | Fetching metadata Details of Event: Doc4549223947 [Project ID: WS4549223939]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:52 | 1 Records Fetched
+[ITEM]    [P2] [Project: 13/276 :: Event: 1/1] 2026-07-07 11:41:52 | Fetching metadata Details of Event: Doc4549223924 [Project ID: WS4549223916]
+[ITEM]    [P2] [/events] 2026-07-07 11:41:58 | 1 Records Fetched
+[ITEM]    [P2] [Project: 14/276 :: Event: 1/1] 2026-07-07 11:41:58 | Fetching metadata Details of Event: Doc4549223901 [Project ID: WS4549223893]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 15/276 :: Event: 1/1] 2026-07-07 11:42:03 | Fetching metadata Details of Event: Doc4549223878 [Project ID: WS4549223770]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 16/276 :: Event: 1/1] 2026-07-07 11:42:10 | Fetching metadata Details of Event: Doc4549223755 [Project ID: WS4549223747]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:17 | 1 Records Fetched
+[ITEM]    [P2] [Project: 17/276 :: Event: 1/1] 2026-07-07 11:42:17 | Fetching metadata Details of Event: Doc4549223732 [Project ID: WS4549223724]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:22 | 1 Records Fetched
+[ITEM]    [P2] [Project: 18/276 :: Event: 1/1] 2026-07-07 11:42:22 | Fetching metadata Details of Event: Doc4549223709 [Project ID: WS4549223701]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:26 | 1 Records Fetched
+[ITEM]    [P2] [Project: 19/276 :: Event: 1/1] 2026-07-07 11:42:26 | Fetching metadata Details of Event: Doc4549223686 [Project ID: WS4549223678]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:31 | 1 Records Fetched
+[ITEM]    [P2] [Project: 20/276 :: Event: 1/1] 2026-07-07 11:42:31 | Fetching metadata Details of Event: Doc4549223663 [Project ID: WS4549223655]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:37 | 1 Records Fetched
+[ITEM]    [P2] [Project: 21/276 :: Event: 1/1] 2026-07-07 11:42:37 | Fetching metadata Details of Event: Doc4549223640 [Project ID: WS4549223632]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:43 | 1 Records Fetched
+[ITEM]    [P2] [Project: 22/276 :: Event: 1/1] 2026-07-07 11:42:43 | Fetching metadata Details of Event: Doc4549223613 [Project ID: WS4549223604]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:49 | 1 Records Fetched
+[ITEM]    [P2] [Project: 23/276 :: Event: 1/1] 2026-07-07 11:42:50 | Fetching metadata Details of Event: Doc4549223593 [Project ID: WS4549223588]
+[ITEM]    [P2] [/events] 2026-07-07 11:42:55 | 1 Records Fetched
+[ITEM]    [P2] [Project: 24/276 :: Event: 1/1] 2026-07-07 11:42:55 | Fetching metadata Details of Event: Doc4549223461 [Project ID: WS4549223452]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:02 | 1 Records Fetched
+[ITEM]    [P2] [Project: 25/276 :: Event: 1/1] 2026-07-07 11:43:02 | Fetching metadata Details of Event: Doc4549223436 [Project ID: WS4549223427]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:08 | 1 Records Fetched
+[ITEM]    [P2] [Project: 26/276 :: Event: 1/1] 2026-07-07 11:43:08 | Fetching metadata Details of Event: Doc4549223408 [Project ID: WS4549223399]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:14 | 1 Records Fetched
+[ITEM]    [P2] [Project: 27/276 :: Event: 1/1] 2026-07-07 11:43:14 | Fetching metadata Details of Event: Doc4549223380 [Project ID: WS4549223371]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:21 | 1 Records Fetched
+[ITEM]    [P2] [Project: 28/276 :: Event: 1/1] 2026-07-07 11:43:21 | Fetching metadata Details of Event: SYS0136 [Project ID: SYS0276]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:25 | 1 Records Fetched
+[ITEM]    [P2] [Project: 29/276 :: Event: 1/1] 2026-07-07 11:43:25 | Fetching metadata Details of Event: Doc3870122711 [Project ID: WS3870122702]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:31 | 1 Records Fetched
+[ITEM]    [P2] [Project: 30/276 :: Event: 1/1] 2026-07-07 11:43:31 | Fetching metadata Details of Event: SYS0139 [Project ID: SYS0279]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:35 | 1 Records Fetched
+[ITEM]    [P2] [Project: 31/276 :: Event: 1/1] 2026-07-07 11:43:35 | Fetching metadata Details of Event: SYS0138 [Project ID: SYS0278]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:40 | 1 Records Fetched
+[ITEM]    [P2] [Project: 32/276 :: Event: 1/1] 2026-07-07 11:43:40 | Fetching metadata Details of Event: SYS0137 [Project ID: SYS0277]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:45 | 1 Records Fetched
+[ITEM]    [P2] [Project: 33/276 :: Event: 1/1] 2026-07-07 11:43:45 | Fetching metadata Details of Event: SYS0135 [Project ID: SYS0275]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:51 | 1 Records Fetched
+[ITEM]    [P2] [Project: 34/276 :: Event: 1/1] 2026-07-07 11:43:51 | Fetching metadata Details of Event: Doc3315251777 [Project ID: WS3312460768]
+[ITEM]    [P2] [/events] 2026-07-07 11:43:56 | 1 Records Fetched
+[ITEM]    [P2] [Project: 35/276 :: Event: 1/1] 2026-07-07 11:43:56 | Fetching metadata Details of Event: Doc3256244806 [Project ID: WS3256244797]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:02 | 1 Records Fetched
+[ITEM]    [P2] [Project: 36/276 :: Event: 1/1] 2026-07-07 11:44:02 | Fetching metadata Details of Event: SYS0133 [Project ID: SYS0273]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:07 | 1 Records Fetched
+[ITEM]    [P2] [Project: 37/276 :: Event: 1/1] 2026-07-07 11:44:07 | Fetching metadata Details of Event: SYS0134 [Project ID: SYS0274]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:13 | 1 Records Fetched
+[ITEM]    [P2] [Project: 38/276 :: Event: 1/1] 2026-07-07 11:44:13 | Fetching metadata Details of Event: Doc3187750887 [Project ID: WS3187750878]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:19 | 1 Records Fetched
+[ITEM]    [P2] [Project: 39/276 :: Event: 1/1] 2026-07-07 11:44:19 | Fetching metadata Details of Event: Doc3187703653 [Project ID: WS3187703644]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:24 | 1 Records Fetched
+[ITEM]    [P2] [Project: 40/276 :: Event: 1/1] 2026-07-07 11:44:24 | Fetching metadata Details of Event: Doc3187703617 [Project ID: WS3187703608]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:29 | 1 Records Fetched
+[ITEM]    [P2] [Project: 41/276 :: Event: 1/1] 2026-07-07 11:44:29 | Fetching metadata Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:34 | 1 Records Fetched
+[ITEM]    [P2] [Project: 42/276 :: Event: 1/1] 2026-07-07 11:44:34 | Fetching metadata Details of Event: Doc3177542722 [Project ID: WS3177539596]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:40 | 1 Records Fetched
+[ITEM]    [P2] [Project: 43/276 :: Event: 1/1] 2026-07-07 11:44:40 | Fetching metadata Details of Event: Doc3172833355 [Project ID: WS3172833346]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:46 | 1 Records Fetched
+[ITEM]    [P2] [Project: 44/276 :: Event: 1/1] 2026-07-07 11:44:46 | Fetching metadata Details of Event: Doc3172280730 [Project ID: WS3172280721]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:53 | 1 Records Fetched
+[ITEM]    [P2] [Project: 45/276 :: Event: 1/1] 2026-07-07 11:44:53 | Fetching metadata Details of Event: Doc3166819616 [Project ID: WS3166819607]
+[ITEM]    [P2] [/events] 2026-07-07 11:44:59 | 1 Records Fetched
+[ITEM]    [P2] [Project: 46/276 :: Event: 1/1] 2026-07-07 11:44:59 | Fetching metadata Details of Event: Doc3142884111 [Project ID: WS3142884102]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:05 | 1 Records Fetched
+[ITEM]    [P2] [Project: 47/276 :: Event: 1/1] 2026-07-07 11:45:05 | Fetching metadata Details of Event: Doc3142884077 [Project ID: WS3142862068]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:11 | 1 Records Fetched
+[ITEM]    [P2] [Project: 48/276 :: Event: 1/1] 2026-07-07 11:45:11 | Fetching metadata Details of Event: Doc3138937129 [Project ID: WS3138937120]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:19 | 1 Records Fetched
+[ITEM]    [P2] [Project: 49/276 :: Event: 1/1] 2026-07-07 11:45:19 | Fetching metadata Details of Event: Doc3137399401 [Project ID: WS3137399392]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:25 | 1 Records Fetched
+[ITEM]    [P2] [Project: 50/276 :: Event: 1/1] 2026-07-07 11:45:25 | Fetching metadata Details of Event: Doc3137322960 [Project ID: WS3137322951]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:31 | 1 Records Fetched
+[ITEM]    [P2] [Project: 51/276 :: Event: 1/1] 2026-07-07 11:45:31 | Fetching metadata Details of Event: Doc3137222245 [Project ID: WS3137222236]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:37 | 1 Records Fetched
+[ITEM]    [P2] [Project: 52/276 :: Event: 1/1] 2026-07-07 11:45:37 | Fetching metadata Details of Event: Doc3133350724 [Project ID: WS3133350715]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:44 | 1 Records Fetched
+[ITEM]    [P2] [Project: 53/276 :: Event: 1/1] 2026-07-07 11:45:44 | Fetching metadata Details of Event: Doc3133350690 [Project ID: WS3133350681]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:50 | 1 Records Fetched
+[ITEM]    [P2] [Project: 54/276 :: Event: 1/1] 2026-07-07 11:45:50 | Fetching metadata Details of Event: Doc3133329154 [Project ID: WS3133329145]
+[ITEM]    [P2] [/events] 2026-07-07 11:45:56 | 1 Records Fetched
+[ITEM]    [P2] [Project: 55/276 :: Event: 1/1] 2026-07-07 11:45:56 | Fetching metadata Details of Event: Doc3123276076 [Project ID: WS3123091167]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:04 | 1 Records Fetched
+[ITEM]    [P2] [Project: 56/276 :: Event: 1/1] 2026-07-07 11:46:04 | Fetching metadata Details of Event: Doc3123091136 [Project ID: WS3123091127]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 57/276 :: Event: 1/1] 2026-07-07 11:46:10 | Fetching metadata Details of Event: Doc3078537030 [Project ID: WS3078537021]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:17 | 1 Records Fetched
+[ITEM]    [P2] [Project: 58/276 :: Event: 1/1] 2026-07-07 11:46:17 | Fetching metadata Details of Event: Doc3078536986 [Project ID: WS3078536977]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:23 | 1 Records Fetched
+[ITEM]    [P2] [Project: 59/276 :: Event: 1/1] 2026-07-07 11:46:23 | Fetching metadata Details of Event: Doc3078516636 [Project ID: WS3078516627]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:29 | 1 Records Fetched
+[ITEM]    [P2] [Project: 60/276 :: Event: 1/1] 2026-07-07 11:46:29 | Fetching metadata Details of Event: Doc3069077145 [Project ID: WS3069077136]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:34 | 1 Records Fetched
+[ITEM]    [P2] [Project: 61/276 :: Event: 1/1] 2026-07-07 11:46:34 | Fetching metadata Details of Event: Doc3069174983 [Project ID: WS3069174974]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:39 | 1 Records Fetched
+[ITEM]    [P2] [Project: 62/276 :: Event: 1/1] 2026-07-07 11:46:39 | Fetching metadata Details of Event: Doc3069164774 [Project ID: WS3069072465]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:45 | 1 Records Fetched
+[ITEM]    [P2] [Project: 63/276 :: Event: 1/1] 2026-07-07 11:46:45 | Fetching metadata Details of Event: Doc3044615319 [Project ID: WS3044615310]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:51 | 1 Records Fetched
+[ITEM]    [P2] [Project: 64/276 :: Event: 1/1] 2026-07-07 11:46:51 | Fetching metadata Details of Event: Doc3044615299 [Project ID: WS3044615290]
+[ITEM]    [P2] [/events] 2026-07-07 11:46:57 | 1 Records Fetched
+[ITEM]    [P2] [Project: 65/276 :: Event: 1/1] 2026-07-07 11:46:57 | Fetching metadata Details of Event: Doc3039530554 [Project ID: WS3039530545]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 66/276 :: Event: 1/1] 2026-07-07 11:47:03 | Fetching metadata Details of Event: Doc3020951386 [Project ID: WS3020951377]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 67/276 :: Event: 1/1] 2026-07-07 11:47:10 | Fetching metadata Details of Event: Doc2995903313 [Project ID: CW2232017]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:17 | 1 Records Fetched
+[ITEM]    [P2] [Project: 68/276 :: Event: 1/1] 2026-07-07 11:47:17 | Fetching metadata Details of Event: Doc2990179631 [Project ID: CW2231938]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:24 | 1 Records Fetched
+[ITEM]    [P2] [Project: 69/276 :: Event: 1/1] 2026-07-07 11:47:24 | Fetching metadata Details of Event: Doc2990138356 [Project ID: CW2231928]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:29 | 1 Records Fetched
+[ITEM]    [P2] [Project: 70/276 :: Event: 1/1] 2026-07-07 11:47:29 | Fetching metadata Details of Event: Doc2990113997 [Project ID: CW2231921]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:39 | 1 Records Fetched
+[ITEM]    [P2] [Project: 71/276 :: Event: 1/1] 2026-07-07 11:47:39 | Fetching metadata Details of Event: Doc2989800904 [Project ID: CW2231908]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:48 | 1 Records Fetched
+[ITEM]    [P2] [Project: 72/276 :: Event: 1/1] 2026-07-07 11:47:48 | Fetching metadata Details of Event: Doc2985557956 [Project ID: WS2985557947]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:54 | 1 Records Fetched
+[ITEM]    [P2] [Project: 73/276 :: Event: 1/1] 2026-07-07 11:47:54 | Fetching metadata Details of Event: Doc2985432577 [Project ID: CW2231846]
+[ITEM]    [P2] [/events] 2026-07-07 11:47:59 | 1 Records Fetched
+[ITEM]    [P2] [Project: 74/276 :: Event: 1/1] 2026-07-07 11:47:59 | Fetching metadata Details of Event: Doc2985401157 [Project ID: WS2985209870]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:06 | 1 Records Fetched
+[ITEM]    [P2] [Project: 75/276 :: Event: 1/1] 2026-07-07 11:48:06 | Fetching metadata Details of Event: Doc2974433686 [Project ID: WS2974399591]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:13 | 1 Records Fetched
+[ITEM]    [P2] [Project: 76/276 :: Event: 1/1] 2026-07-07 11:48:13 | Fetching metadata Details of Event: Doc2965758270 [Project ID: WS2965758261]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:20 | 1 Records Fetched
+[ITEM]    [P2] [Project: 77/276 :: Event: 1/1] 2026-07-07 11:48:20 | Fetching metadata Details of Event: Doc2951492233 [Project ID: CW2231410]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:27 | 1 Records Fetched
+[ITEM]    [P2] [Project: 78/276 :: Event: 1/1] 2026-07-07 11:48:27 | Fetching metadata Details of Event: Doc2950358754 [Project ID: CW2231397]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:33 | 1 Records Fetched
+[ITEM]    [P2] [Project: 79/276 :: Event: 1/1] 2026-07-07 11:48:33 | Fetching metadata Details of Event: SYS0132 [Project ID: SYS0272]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:37 | 1 Records Fetched
+[ITEM]    [P2] [Project: 80/276 :: Event: 1/1] 2026-07-07 11:48:37 | Fetching metadata Details of Event: Doc2908901510 [Project ID: WS2908901501]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:43 | 1 Records Fetched
+[ITEM]    [P2] [Project: 81/276 :: Event: 1/1] 2026-07-07 11:48:43 | Fetching metadata Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:49 | 1 Records Fetched
+[ITEM]    [P2] [Project: 82/276 :: Event: 1/1] 2026-07-07 11:48:49 | Fetching metadata Details of Event: Doc2908860557 [Project ID: WS2908860548]
+[ITEM]    [P2] [/events] 2026-07-07 11:48:54 | 1 Records Fetched
+[ITEM]    [P2] [Project: 83/276 :: Event: 1/1] 2026-07-07 11:48:54 | Fetching metadata Details of Event: SYS0131 [Project ID: SYS0271]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:01 | 1 Records Fetched
+[ITEM]    [P2] [Project: 84/276 :: Event: 1/1] 2026-07-07 11:49:01 | Fetching metadata Details of Event: Doc2801079781 [Project ID: WS2800807972]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:08 | 1 Records Fetched
+[ITEM]    [P2] [Project: 85/276 :: Event: 1/1] 2026-07-07 11:49:08 | Fetching metadata Details of Event: Doc2773163609 [Project ID: WS2773163600]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:13 | 1 Records Fetched
+[ITEM]    [P2] [Project: 86/276 :: Event: 1/1] 2026-07-07 11:49:13 | Fetching metadata Details of Event: Doc2715273798 [Project ID: WS2715273789]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:18 | 1 Records Fetched
+[ITEM]    [P2] [Project: 87/276 :: Event: 1/1] 2026-07-07 11:49:18 | Fetching metadata Details of Event: Doc2715017967 [Project ID: WS2715017958]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:22 | 1 Records Fetched
+[ITEM]    [P2] [Project: 88/276 :: Event: 1/1] 2026-07-07 11:49:22 | Fetching metadata Details of Event: Doc2708038905 [Project ID: WS2708038896]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:27 | 1 Records Fetched
+[ITEM]    [P2] [Project: 89/276 :: Event: 1/1] 2026-07-07 11:49:27 | Fetching metadata Details of Event: Doc2708023703 [Project ID: WS2708023694]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:34 | 1 Records Fetched
+[ITEM]    [P2] [Project: 90/276 :: Event: 1/1] 2026-07-07 11:49:34 | Fetching metadata Details of Event: Doc2707972306 [Project ID: WS2707972297]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:40 | 1 Records Fetched
+[ITEM]    [P2] [Project: 91/276 :: Event: 1/1] 2026-07-07 11:49:40 | Fetching metadata Details of Event: Doc2707972284 [Project ID: WS2707972275]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:46 | 1 Records Fetched
+[ITEM]    [P2] [Project: 92/276 :: Event: 1/1] 2026-07-07 11:49:46 | Fetching metadata Details of Event: Doc2707921982 [Project ID: WS2707921973]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:52 | 1 Records Fetched
+[ITEM]    [P2] [Project: 93/276 :: Event: 1/1] 2026-07-07 11:49:52 | Fetching metadata Details of Event: Doc2706924340 [Project ID: WS2706924331]
+[ITEM]    [P2] [/events] 2026-07-07 11:49:59 | 1 Records Fetched
+[ITEM]    [P2] [Project: 94/276 :: Event: 1/1] 2026-07-07 11:49:59 | Fetching metadata Details of Event: Doc2706344940 [Project ID: WS2706344931]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:05 | 1 Records Fetched
+[ITEM]    [P2] [Project: 95/276 :: Event: 1/1] 2026-07-07 11:50:05 | Fetching metadata Details of Event: Doc2706228997 [Project ID: WS2706228988]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:12 | 1 Records Fetched
+[ITEM]    [P2] [Project: 96/276 :: Event: 1/1] 2026-07-07 11:50:12 | Fetching metadata Details of Event: Doc2706228979 [Project ID: WS2706173570]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:18 | 1 Records Fetched
+[ITEM]    [P2] [Project: 97/276 :: Event: 1/1] 2026-07-07 11:50:18 | Fetching metadata Details of Event: Doc2704783228 [Project ID: WS2704783219]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:23 | 1 Records Fetched
+[ITEM]    [P2] [Project: 98/276 :: Event: 1/1] 2026-07-07 11:50:23 | Fetching metadata Details of Event: Doc2704686378 [Project ID: WS2704632469]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:28 | 1 Records Fetched
+[ITEM]    [P2] [Project: 99/276 :: Event: 1/1] 2026-07-07 11:50:28 | Fetching metadata Details of Event: Doc2704632433 [Project ID: WS2704632424]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:34 | 1 Records Fetched
+[ITEM]    [P2] [Project: 100/276 :: Event: 1/1] 2026-07-07 11:50:34 | Fetching metadata Details of Event: Doc2704632382 [Project ID: WS2704632373]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:39 | 1 Records Fetched
+[ITEM]    [P2] [Project: 101/276 :: Event: 1/1] 2026-07-07 11:50:39 | Fetching metadata Details of Event: Doc2704596348 [Project ID: WS2704596339]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:44 | 1 Records Fetched
+[ITEM]    [P2] [Project: 102/276 :: Event: 1/1] 2026-07-07 11:50:44 | Fetching metadata Details of Event: Doc2704596330 [Project ID: WS2704596321]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:50 | 1 Records Fetched
+[ITEM]    [P2] [Project: 103/276 :: Event: 1/1] 2026-07-07 11:50:50 | Fetching metadata Details of Event: Doc2704596294 [Project ID: WS2704596285]
+[ITEM]    [P2] [/events] 2026-07-07 11:50:56 | 1 Records Fetched
+[ITEM]    [P2] [Project: 104/276 :: Event: 1/1] 2026-07-07 11:50:56 | Fetching metadata Details of Event: Doc2704547735 [Project ID: WS2704547726]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:01 | 1 Records Fetched
+[ITEM]    [P2] [Project: 105/276 :: Event: 1/1] 2026-07-07 11:51:01 | Fetching metadata Details of Event: Doc2704521937 [Project ID: WS2704521928]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:06 | 1 Records Fetched
+[ITEM]    [P2] [Project: 106/276 :: Event: 1/1] 2026-07-07 11:51:06 | Fetching metadata Details of Event: Doc2702153470 [Project ID: WS2702153461]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:12 | 1 Records Fetched
+[ITEM]    [P2] [Project: 107/276 :: Event: 1/1] 2026-07-07 11:51:12 | Fetching metadata Details of Event: Doc2702153418 [Project ID: WS2702153409]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:17 | 1 Records Fetched
+[ITEM]    [P2] [Project: 108/276 :: Event: 1/1] 2026-07-07 11:51:17 | Fetching metadata Details of Event: Doc2702446755 [Project ID: WS2702446746]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:23 | 1 Records Fetched
+[ITEM]    [P2] [Project: 109/276 :: Event: 1/1] 2026-07-07 11:51:23 | Fetching metadata Details of Event: Doc2701495362 [Project ID: WS2701495353]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:30 | 1 Records Fetched
+[ITEM]    [P2] [Project: 110/276 :: Event: 1/1] 2026-07-07 11:51:30 | Fetching metadata Details of Event: Doc2701840767 [Project ID: WS2701840758]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:35 | 1 Records Fetched
+[ITEM]    [P2] [Project: 111/276 :: Event: 1/4] 2026-07-07 11:51:35 | Fetching metadata Details of Event: Doc2700564009 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:40 | 1 Records Fetched
+[ITEM]    [P2] [Project: 111/276 :: Event: 2/4] 2026-07-07 11:51:40 | Fetching metadata Details of Event: Doc2700360139 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:46 | 1 Records Fetched
+[ITEM]    [P2] [Project: 111/276 :: Event: 3/4] 2026-07-07 11:51:46 | Fetching metadata Details of Event: Doc2700360129 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:53 | 1 Records Fetched
+[ITEM]    [P2] [Project: 111/276 :: Event: 4/4] 2026-07-07 11:51:53 | Fetching metadata Details of Event: Doc2700360108 [Project ID: WS2689897574]
+[ITEM]    [P2] [/events] 2026-07-07 11:51:59 | 1 Records Fetched
+[ITEM]    [P2] [Project: 112/276 :: Event: 1/1] 2026-07-07 11:51:59 | Fetching metadata Details of Event: Doc2700563985 [Project ID: WS2700563976]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:05 | 1 Records Fetched
+[ITEM]    [P2] [Project: 113/276 :: Event: 1/1] 2026-07-07 11:52:05 | Fetching metadata Details of Event: Doc2639737293 [Project ID: WS2639737284]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 114/276 :: Event: 1/1] 2026-07-07 11:52:10 | Fetching metadata Details of Event: Doc2639684255 [Project ID: WS2639684246]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:15 | 1 Records Fetched
+[ITEM]    [P2] [Project: 115/276 :: Event: 1/1] 2026-07-07 11:52:15 | Fetching metadata Details of Event: Doc2639684183 [Project ID: WS2639684174]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:20 | 1 Records Fetched
+[ITEM]    [P2] [Project: 116/276 :: Event: 1/1] 2026-07-07 11:52:20 | Fetching metadata Details of Event: Doc2639306460 [Project ID: WS2639306451]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:24 | 1 Records Fetched
+[ITEM]    [P2] [Project: 117/276 :: Event: 1/1] 2026-07-07 11:52:24 | Fetching metadata Details of Event: Doc2639306424 [Project ID: WS2639306415]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:30 | 1 Records Fetched
+[ITEM]    [P2] [Project: 118/276 :: Event: 1/1] 2026-07-07 11:52:30 | Fetching metadata Details of Event: Doc2638172295 [Project ID: WS2638172286]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:35 | 1 Records Fetched
+[ITEM]    [P2] [Project: 119/276 :: Event: 1/1] 2026-07-07 11:52:35 | Fetching metadata Details of Event: Doc2638162423 [Project ID: WS2638162414]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:40 | 1 Records Fetched
+[ITEM]    [P2] [Project: 120/276 :: Event: 1/1] 2026-07-07 11:52:40 | Fetching metadata Details of Event: Doc2637946298 [Project ID: WS2637946289]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:46 | 1 Records Fetched
+[ITEM]    [P2] [Project: 121/276 :: Event: 1/1] 2026-07-07 11:52:46 | Fetching metadata Details of Event: Doc2637325853 [Project ID: WS2637325844]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:52 | 1 Records Fetched
+[ITEM]    [P2] [Project: 122/276 :: Event: 1/1] 2026-07-07 11:52:52 | Fetching metadata Details of Event: Doc2633676931 [Project ID: WS2633676922]
+[ITEM]    [P2] [/events] 2026-07-07 11:52:58 | 1 Records Fetched
+[ITEM]    [P2] [Project: 123/276 :: Event: 1/1] 2026-07-07 11:52:58 | Fetching metadata Details of Event: Doc2631035956 [Project ID: WS2631035947]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 124/276 :: Event: 1/1] 2026-07-07 11:53:03 | Fetching metadata Details of Event: Doc2631654707 [Project ID: WS2631654698]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:07 | 1 Records Fetched
+[ITEM]    [P2] [Project: 125/276 :: Event: 1/1] 2026-07-07 11:53:07 | Fetching metadata Details of Event: Doc2628357366 [Project ID: WS2628357357]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:14 | 1 Records Fetched
+[ITEM]    [P2] [Project: 126/276 :: Event: 1/1] 2026-07-07 11:53:14 | Fetching metadata Details of Event: Doc2623290667 [Project ID: WS2623290661]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:20 | 1 Records Fetched
+[ITEM]    [P2] [Project: 127/276 :: Event: 1/1] 2026-07-07 11:53:20 | Fetching metadata Details of Event: Doc2618047815 [Project ID: WS2617542840]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:27 | 1 Records Fetched
+[ITEM]    [P2] [Project: 128/276 :: Event: 1/1] 2026-07-07 11:53:27 | Fetching metadata Details of Event: Doc2617542809 [Project ID: WS2617542800]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:33 | 1 Records Fetched
+[ITEM]    [P2] [Project: 129/276 :: Event: 1/1] 2026-07-07 11:53:33 | Fetching metadata Details of Event: Doc2616112492 [Project ID: WS2616112486]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:40 | 1 Records Fetched
+[ITEM]    [P2] [Project: 130/276 :: Event: 1/2] 2026-07-07 11:53:40 | Fetching metadata Details of Event: Doc2616112484 [Project ID: WS2615665493]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:46 | 1 Records Fetched
+[ITEM]    [P2] [Project: 130/276 :: Event: 2/2] 2026-07-07 11:53:46 | Fetching metadata Details of Event: Doc2615806581 [Project ID: WS2615665493]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:53 | 1 Records Fetched
+[ITEM]    [P2] [Project: 131/276 :: Event: 1/1] 2026-07-07 11:53:53 | Fetching metadata Details of Event: Doc2615241588 [Project ID: WS2615241579]
+[ITEM]    [P2] [/events] 2026-07-07 11:53:59 | 1 Records Fetched
+[ITEM]    [P2] [Project: 132/276 :: Event: 1/1] 2026-07-07 11:53:59 | Fetching metadata Details of Event: Doc2606220034 [Project ID: WS2606124347]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:06 | 1 Records Fetched
+[ITEM]    [P2] [Project: 133/276 :: Event: 1/1] 2026-07-07 11:54:06 | Fetching metadata Details of Event: Doc2585168870 [Project ID: WS2585168861]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:13 | 1 Records Fetched
+[ITEM]    [P2] [Project: 134/276 :: Event: 1/1] 2026-07-07 11:54:13 | Fetching metadata Details of Event: Doc2582532517 [Project ID: WS2582532508]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:19 | 1 Records Fetched
+[ITEM]    [P2] [Project: 135/276 :: Event: 1/1] 2026-07-07 11:54:19 | Fetching metadata Details of Event: Doc2582532490 [Project ID: WS2582532481]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:27 | 1 Records Fetched
+[ITEM]    [P2] [Project: 136/276 :: Event: 1/1] 2026-07-07 11:54:27 | Fetching metadata Details of Event: Doc2575721563 [Project ID: WS2575721557]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:34 | 1 Records Fetched
+[ITEM]    [P2] [Project: 137/276 :: Event: 1/1] 2026-07-07 11:54:34 | Fetching metadata Details of Event: Doc2574594640 [Project ID: WS2574594634]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:39 | 1 Records Fetched
+[ITEM]    [P2] [Project: 138/276 :: Event: 1/1] 2026-07-07 11:54:39 | Fetching metadata Details of Event: Doc2574594580 [Project ID: WS2573905371]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:44 | 1 Records Fetched
+[ITEM]    [P2] [Project: 139/276 :: Event: 1/1] 2026-07-07 11:54:44 | Fetching metadata Details of Event: Doc2561764371 [Project ID: WS2561764362]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:50 | 1 Records Fetched
+[ITEM]    [P2] [Project: 140/276 :: Event: 1/1] 2026-07-07 11:54:50 | Fetching metadata Details of Event: Doc2537414178 [Project ID: WS2537019572]
+[ITEM]    [P2] [/events] 2026-07-07 11:54:56 | 1 Records Fetched
+[ITEM]    [P2] [Project: 141/276 :: Event: 1/1] 2026-07-07 11:54:56 | Fetching metadata Details of Event: SYS0121 [Project ID: SYS0244]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 142/276 :: Event: 1/1] 2026-07-07 11:55:03 | Fetching metadata Details of Event: Doc2508111814 [Project ID: WS2508111808]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:09 | 1 Records Fetched
+[ITEM]    [P2] [Project: 143/276 :: Event: 1/1] 2026-07-07 11:55:09 | Fetching metadata Details of Event: Doc2495594683 [Project ID: WS2495594677]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:16 | 1 Records Fetched
+[ITEM]    [P2] [Project: 144/276 :: Event: 1/1] 2026-07-07 11:55:16 | Fetching metadata Details of Event: Doc2485569944 [Project ID: WS2485569938]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:23 | 1 Records Fetched
+[ITEM]    [P2] [Project: 145/276 :: Event: 1/1] 2026-07-07 11:55:23 | Fetching metadata Details of Event: Doc2483696916 [Project ID: WS2483696910]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:30 | 1 Records Fetched
+[ITEM]    [P2] [Project: 146/276 :: Event: 1/1] 2026-07-07 11:55:30 | Fetching metadata Details of Event: Doc2483696887 [Project ID: WS2483696881]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:36 | 1 Records Fetched
+[ITEM]    [P2] [Project: 147/276 :: Event: 1/1] 2026-07-07 11:55:36 | Fetching metadata Details of Event: Doc2479084537 [Project ID: WS2479084531]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:41 | 1 Records Fetched
+[ITEM]    [P2] [Project: 148/276 :: Event: 1/1] 2026-07-07 11:55:41 | Fetching metadata Details of Event: Doc2479072311 [Project ID: WS2479072305]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:47 | 1 Records Fetched
+[ITEM]    [P2] [Project: 149/276 :: Event: 1/1] 2026-07-07 11:55:47 | Fetching metadata Details of Event: Doc2476367498 [Project ID: WS2476367492]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:52 | 1 Records Fetched
+[ITEM]    [P2] [Project: 150/276 :: Event: 1/1] 2026-07-07 11:55:52 | Fetching metadata Details of Event: Doc2470260212 [Project ID: WS2470260206]
+[ITEM]    [P2] [/events] 2026-07-07 11:55:58 | 1 Records Fetched
+[ITEM]    [P2] [Project: 151/276 :: Event: 1/1] 2026-07-07 11:55:58 | Fetching metadata Details of Event: Doc2465512818 [Project ID: WS2465512812]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 152/276 :: Event: 1/1] 2026-07-07 11:56:03 | Fetching metadata Details of Event: Doc2465421268 [Project ID: WS2465421259]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:08 | 1 Records Fetched
+[ITEM]    [P2] [Project: 153/276 :: Event: 1/1] 2026-07-07 11:56:08 | Fetching metadata Details of Event: Doc2443134516 [Project ID: WS2443134507]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:12 | 1 Records Fetched
+[ITEM]    [P2] [Project: 154/276 :: Event: 1/1] 2026-07-07 11:56:12 | Fetching metadata Details of Event: Doc2438524790 [Project ID: WS2438524781]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:17 | 1 Records Fetched
+[ITEM]    [P2] [Project: 155/276 :: Event: 1/1] 2026-07-07 11:56:17 | Fetching metadata Details of Event: Doc2438221393 [Project ID: WS2438221384]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:22 | 1 Records Fetched
+[ITEM]    [P2] [Project: 156/276 :: Event: 1/1] 2026-07-07 11:56:22 | Fetching metadata Details of Event: Doc2435842577 [Project ID: WS2435766168]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:27 | 1 Records Fetched
+[ITEM]    [P2] [Project: 157/276 :: Event: 1/1] 2026-07-07 11:56:27 | Fetching metadata Details of Event: Doc2434926336 [Project ID: WS2434926327]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:31 | 1 Records Fetched
+[ITEM]    [P2] [Project: 158/276 :: Event: 1/1] 2026-07-07 11:56:31 | Fetching metadata Details of Event: Doc2434003024 [Project ID: WS2434003015]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:38 | 1 Records Fetched
+[ITEM]    [P2] [Project: 159/276 :: Event: 1/1] 2026-07-07 11:56:38 | Fetching metadata Details of Event: Doc2431177344 [Project ID: WS2431177335]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:45 | 1 Records Fetched
+[ITEM]    [P2] [Project: 160/276 :: Event: 1/1] 2026-07-07 11:56:45 | Fetching metadata Details of Event: Doc2431177294 [Project ID: WS2431177285]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:53 | 1 Records Fetched
+[ITEM]    [P2] [Project: 161/276 :: Event: 1/1] 2026-07-07 11:56:53 | Fetching metadata Details of Event: Doc2431090269 [Project ID: WS2431090260]
+[ITEM]    [P2] [/events] 2026-07-07 11:56:59 | 1 Records Fetched
+[ITEM]    [P2] [Project: 162/276 :: Event: 1/1] 2026-07-07 11:56:59 | Fetching metadata Details of Event: Doc2429433565 [Project ID: WS2429433556]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:06 | 1 Records Fetched
+[ITEM]    [P2] [Project: 163/276 :: Event: 1/1] 2026-07-07 11:57:06 | Fetching metadata Details of Event: Doc2429433530 [Project ID: WS2429433521]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:13 | 1 Records Fetched
+[ITEM]    [P2] [Project: 164/276 :: Event: 1/1] 2026-07-07 11:57:13 | Fetching metadata Details of Event: Doc2429433507 [Project ID: WS2429433498]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:19 | 1 Records Fetched
+[ITEM]    [P2] [Project: 165/276 :: Event: 1/1] 2026-07-07 11:57:19 | Fetching metadata Details of Event: Doc2428961121 [Project ID: WS2428961112]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:26 | 1 Records Fetched
+[ITEM]    [P2] [Project: 166/276 :: Event: 1/1] 2026-07-07 11:57:26 | Fetching metadata Details of Event: Doc2427077076 [Project ID: WS2426989367]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:32 | 1 Records Fetched
+[ITEM]    [P2] [Project: 167/276 :: Event: 1/1] 2026-07-07 11:57:32 | Fetching metadata Details of Event: Doc2426989340 [Project ID: WS2426989331]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:38 | 1 Records Fetched
+[ITEM]    [P2] [Project: 168/276 :: Event: 1/1] 2026-07-07 11:57:38 | Fetching metadata Details of Event: Doc2426989315 [Project ID: WS2426989306]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:45 | 1 Records Fetched
+[ITEM]    [P2] [Project: 169/276 :: Event: 1/1] 2026-07-07 11:57:45 | Fetching metadata Details of Event: Doc2425300086 [Project ID: WS2425300077]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:51 | 1 Records Fetched
+[ITEM]    [P2] [Project: 170/276 :: Event: 1/1] 2026-07-07 11:57:51 | Fetching metadata Details of Event: Doc2425290265 [Project ID: WS2425290256]
+[ITEM]    [P2] [/events] 2026-07-07 11:57:56 | 1 Records Fetched
+[ITEM]    [P2] [Project: 171/276 :: Event: 1/1] 2026-07-07 11:57:56 | Fetching metadata Details of Event: Doc2425290229 [Project ID: WS2425290220]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 172/276 :: Event: 1/1] 2026-07-07 11:58:03 | Fetching metadata Details of Event: Doc2425290208 [Project ID: WS2425290199]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:09 | 1 Records Fetched
+[ITEM]    [P2] [Project: 173/276 :: Event: 1/1] 2026-07-07 11:58:09 | Fetching metadata Details of Event: Doc2424966371 [Project ID: WS2424966362]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:14 | 1 Records Fetched
+[ITEM]    [P2] [Project: 174/276 :: Event: 1/1] 2026-07-07 11:58:14 | Fetching metadata Details of Event: Doc2425246621 [Project ID: WS2425246612]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:20 | 1 Records Fetched
+[ITEM]    [P2] [Project: 175/276 :: Event: 1/1] 2026-07-07 11:58:20 | Fetching metadata Details of Event: Doc2425019852 [Project ID: WS2425019843]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:25 | 1 Records Fetched
+[ITEM]    [P2] [Project: 176/276 :: Event: 1/1] 2026-07-07 11:58:25 | Fetching metadata Details of Event: Doc2424941043 [Project ID: WS2424941034]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:30 | 1 Records Fetched
+[ITEM]    [P2] [Project: 177/276 :: Event: 1/1] 2026-07-07 11:58:30 | Fetching metadata Details of Event: Doc2424941006 [Project ID: WS2424940997]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:35 | 1 Records Fetched
+[ITEM]    [P2] [Project: 178/276 :: Event: 1/1] 2026-07-07 11:58:35 | Fetching metadata Details of Event: Doc2424940980 [Project ID: WS2424842871]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:42 | 1 Records Fetched
+[ITEM]    [P2] [Project: 179/276 :: Event: 1/1] 2026-07-07 11:58:42 | Fetching metadata Details of Event: Doc2424504171 [Project ID: WS2424504162]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:48 | 1 Records Fetched
+[ITEM]    [P2] [Project: 180/276 :: Event: 1/1] 2026-07-07 11:58:48 | Fetching metadata Details of Event: Doc2424504099 [Project ID: WS2424504090]
+[ITEM]    [P2] [/events] 2026-07-07 11:58:54 | 1 Records Fetched
+[ITEM]    [P2] [Project: 181/276 :: Event: 1/1] 2026-07-07 11:58:54 | Fetching metadata Details of Event: Doc2424177462 [Project ID: WS2424177453]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:01 | 1 Records Fetched
+[ITEM]    [P2] [Project: 182/276 :: Event: 1/1] 2026-07-07 11:59:01 | Fetching metadata Details of Event: Doc2420425474 [Project ID: WS2419719465]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:07 | 1 Records Fetched
+[ITEM]    [P2] [Project: 183/276 :: Event: 1/1] 2026-07-07 11:59:07 | Fetching metadata Details of Event: Doc2419719439 [Project ID: WS2419719430]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:12 | 1 Records Fetched
+[ITEM]    [P2] [Project: 184/276 :: Event: 1/1] 2026-07-07 11:59:12 | Fetching metadata Details of Event: SYS0119 [Project ID: SYS0238]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:18 | 1 Records Fetched
+[ITEM]    [P2] [Project: 185/276 :: Event: 1/1] 2026-07-07 11:59:18 | Fetching metadata Details of Event: SYS0120 [Project ID: SYS0239]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:23 | 1 Records Fetched
+[ITEM]    [P2] [Project: 186/276 :: Event: 1/1] 2026-07-07 11:59:23 | Fetching metadata Details of Event: Doc2360005721 [Project ID: WS2360005712]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:31 | 1 Records Fetched
+[ITEM]    [P2] [Project: 187/276 :: Event: 1/1] 2026-07-07 11:59:31 | Fetching metadata Details of Event: Doc2335581292 [Project ID: WS2335581283]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:38 | 1 Records Fetched
+[ITEM]    [P2] [Project: 188/276 :: Event: 1/1] 2026-07-07 11:59:38 | Fetching metadata Details of Event: Doc2335444371 [Project ID: WS2335444362]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:45 | 1 Records Fetched
+[ITEM]    [P2] [Project: 189/276 :: Event: 1/1] 2026-07-07 11:59:45 | Fetching metadata Details of Event: Doc2335444325 [Project ID: WS2335444316]
+[ITEM]    [P2] [/events] 2026-07-07 11:59:52 | 1 Records Fetched
+[ITEM]    [P2] [Project: 190/276 :: Event: 1/1] 2026-07-07 11:59:52 | Fetching metadata Details of Event: Doc2335050902 [Project ID: WS2335050893]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:00 | 1 Records Fetched
+[ITEM]    [P2] [Project: 191/276 :: Event: 1/1] 2026-07-07 12:00:00 | Fetching metadata Details of Event: Doc2334961275 [Project ID: WS2334895466]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:07 | 1 Records Fetched
+[ITEM]    [P2] [Project: 192/276 :: Event: 1/1] 2026-07-07 12:00:07 | Fetching metadata Details of Event: Doc2334850953 [Project ID: WS2334850944]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:12 | 1 Records Fetched
+[ITEM]    [P2] [Project: 193/276 :: Event: 1/1] 2026-07-07 12:00:12 | Fetching metadata Details of Event: Doc2334822003 [Project ID: WS2334821994]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:19 | 1 Records Fetched
+[ITEM]    [P2] [Project: 194/276 :: Event: 1/1] 2026-07-07 12:00:19 | Fetching metadata Details of Event: Doc2334806280 [Project ID: WS2334784171]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:25 | 1 Records Fetched
+[ITEM]    [P2] [Project: 195/276 :: Event: 1/1] 2026-07-07 12:00:25 | Fetching metadata Details of Event: Doc2334772061 [Project ID: WS2334772052]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:32 | 1 Records Fetched
+[ITEM]    [P2] [Project: 196/276 :: Event: 1/1] 2026-07-07 12:00:32 | Fetching metadata Details of Event: Doc2333706013 [Project ID: WS2333706004]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:39 | 1 Records Fetched
+[ITEM]    [P2] [Project: 197/276 :: Event: 1/1] 2026-07-07 12:00:39 | Fetching metadata Details of Event: Doc2333705977 [Project ID: WS2333675368]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:46 | 1 Records Fetched
+[ITEM]    [P2] [Project: 198/276 :: Event: 1/1] 2026-07-07 12:00:46 | Fetching metadata Details of Event: Doc2333675357 [Project ID: WS2333675348]
+[ITEM]    [P2] [/events] 2026-07-07 12:00:53 | 1 Records Fetched
+[ITEM]    [P2] [Project: 199/276 :: Event: 1/1] 2026-07-07 12:00:53 | Fetching metadata Details of Event: Doc2333642831 [Project ID: WS2333642822]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:00 | 1 Records Fetched
+[ITEM]    [P2] [Project: 200/276 :: Event: 1/1] 2026-07-07 12:01:00 | Fetching metadata Details of Event: Doc2333642810 [Project ID: WS2333642801]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:07 | 1 Records Fetched
+[ITEM]    [P2] [Project: 201/276 :: Event: 1/1] 2026-07-07 12:01:07 | Fetching metadata Details of Event: Doc2333634448 [Project ID: WS2333634439]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:14 | 1 Records Fetched
+[ITEM]    [P2] [Project: 202/276 :: Event: 1/1] 2026-07-07 12:01:14 | Fetching metadata Details of Event: Doc2333634409 [Project ID: WS2333634400]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:21 | 1 Records Fetched
+[ITEM]    [P2] [Project: 203/276 :: Event: 1/1] 2026-07-07 12:01:21 | Fetching metadata Details of Event: Doc2333581147 [Project ID: WS2333581138]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:27 | 1 Records Fetched
+[ITEM]    [P2] [Project: 204/276 :: Event: 1/1] 2026-07-07 12:01:27 | Fetching metadata Details of Event: Doc2333581122 [Project ID: WS2333581113]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:34 | 1 Records Fetched
+[ITEM]    [P2] [Project: 205/276 :: Event: 1/1] 2026-07-07 12:01:34 | Fetching metadata Details of Event: Doc2333149084 [Project ID: WS2333149075]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:41 | 1 Records Fetched
+[ITEM]    [P2] [Project: 206/276 :: Event: 1/1] 2026-07-07 12:01:41 | Fetching metadata Details of Event: Doc2322916020 [Project ID: WS2322916011]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:47 | 1 Records Fetched
+[ITEM]    [P2] [Project: 207/276 :: Event: 1/1] 2026-07-07 12:01:47 | Fetching metadata Details of Event: Doc2322915987 [Project ID: WS2322915978]
+[ITEM]    [P2] [/events] 2026-07-07 12:01:53 | 1 Records Fetched
+[ITEM]    [P2] [Project: 208/276 :: Event: 1/1] 2026-07-07 12:01:53 | Fetching metadata Details of Event: Doc2313600334 [Project ID: WS2313600325]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:00 | 1 Records Fetched
+[ITEM]    [P2] [Project: 209/276 :: Event: 1/1] 2026-07-07 12:02:00 | Fetching metadata Details of Event: Doc2313382684 [Project ID: WS2313382675]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:06 | 1 Records Fetched
+[ITEM]    [P2] [Project: 210/276 :: Event: 1/1] 2026-07-07 12:02:06 | Fetching metadata Details of Event: Doc2313207285 [Project ID: WS2313207276]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:13 | 1 Records Fetched
+[ITEM]    [P2] [Project: 211/276 :: Event: 1/1] 2026-07-07 12:02:13 | Fetching metadata Details of Event: Doc2312493337 [Project ID: WS2312493328]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:21 | 1 Records Fetched
+[ITEM]    [P2] [Project: 212/276 :: Event: 1/1] 2026-07-07 12:02:21 | Fetching metadata Details of Event: Doc2312493299 [Project ID: WS2312493290]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:26 | 1 Records Fetched
+[ITEM]    [P2] [Project: 213/276 :: Event: 1/1] 2026-07-07 12:02:26 | Fetching metadata Details of Event: Doc2313096864 [Project ID: WS2313096855]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:33 | 1 Records Fetched
+[ITEM]    [P2] [Project: 214/276 :: Event: 1/1] 2026-07-07 12:02:33 | Fetching metadata Details of Event: Doc2313096844 [Project ID: WS2313096835]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:40 | 1 Records Fetched
+[ITEM]    [P2] [Project: 215/276 :: Event: 1/1] 2026-07-07 12:02:40 | Fetching metadata Details of Event: Doc2312972951 [Project ID: WS2312972942]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:47 | 1 Records Fetched
+[ITEM]    [P2] [Project: 216/276 :: Event: 1/1] 2026-07-07 12:02:47 | Fetching metadata Details of Event: Doc2312972918 [Project ID: WS2312972909]
+[ITEM]    [P2] [/events] 2026-07-07 12:02:53 | 1 Records Fetched
+[ITEM]    [P2] [Project: 217/276 :: Event: 1/1] 2026-07-07 12:02:53 | Fetching metadata Details of Event: Doc2310784506 [Project ID: WS2310784497]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:01 | 1 Records Fetched
+[ITEM]    [P2] [Project: 218/276 :: Event: 1/1] 2026-07-07 12:03:01 | Fetching metadata Details of Event: Doc2310745437 [Project ID: WS2310745428]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:07 | 1 Records Fetched
+[ITEM]    [P2] [Project: 219/276 :: Event: 1/1] 2026-07-07 12:03:07 | Fetching metadata Details of Event: Doc2300475027 [Project ID: WS2300475018]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:14 | 1 Records Fetched
+[ITEM]    [P2] [Project: 220/276 :: Event: 1/1] 2026-07-07 12:03:14 | Fetching metadata Details of Event: Doc2012074766 [Project ID: WS2012074758]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:21 | 1 Records Fetched
+[ITEM]    [P2] [Project: 221/276 :: Event: 1/1] 2026-07-07 12:03:21 | Fetching metadata Details of Event: Doc2011903571 [Project ID: WS2011903563]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:26 | 1 Records Fetched
+[ITEM]    [P2] [Project: 222/276 :: Event: 1/1] 2026-07-07 12:03:26 | Fetching metadata Details of Event: Doc2002201134 [Project ID: WS2002201126]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:31 | 1 Records Fetched
+[ITEM]    [P2] [Project: 223/276 :: Event: 1/1] 2026-07-07 12:03:31 | Fetching metadata Details of Event: Doc2002146375 [Project ID: WS2002021467]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:37 | 1 Records Fetched
+[ITEM]    [P2] [Project: 224/276 :: Event: 1/1] 2026-07-07 12:03:37 | Fetching metadata Details of Event: Doc1916118842 [Project ID: WS1916118833]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:44 | 1 Records Fetched
+[ITEM]    [P2] [Project: 225/276 :: Event: 1/1] 2026-07-07 12:03:44 | Fetching metadata Details of Event: Doc1403251978 [Project ID: WS1403245569]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:52 | 1 Records Fetched
+[ITEM]    [P2] [Project: 226/276 :: Event: 1/1] 2026-07-07 12:03:52 | Fetching metadata Details of Event: Doc1403245538 [Project ID: WS1403245529]
+[ITEM]    [P2] [/events] 2026-07-07 12:03:57 | 1 Records Fetched
+[ITEM]    [P2] [Project: 227/276 :: Event: 1/2] 2026-07-07 12:03:57 | Fetching metadata Details of Event: Doc1316824223 [Project ID: CW2220824]
+[ITEM]    [P2] [/events] 2026-07-07 12:04:04 | 1 Records Fetched
+[ITEM]    [P2] [Project: 227/276 :: Event: 2/2] 2026-07-07 12:04:04 | Fetching metadata Details of Event: Doc1316824219 [Project ID: CW2220824]
+[ITEM]    [P2] [/events] 2026-07-07 12:04:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 228/276 :: Event: 1/1] 2026-07-07 12:04:10 | Fetching metadata Details of Event: Doc1074408280 [Project ID: WS1074407871]
+[ITEM]    [P2] [/events] 2026-07-07 12:04:16 | 1 Records Fetched
+[ITEM]    [P2] [Project: 229/276 :: Event: 1/1] 2026-07-07 12:04:16 | Fetching metadata Details of Event: Doc1055353742 [Project ID: WS1055286339]
+[ITEM]    [P2] [/events] 2026-07-07 12:04:22 | 1 Records Fetched
+[ITEM]    [P2] [Project: 230/276 :: Event: 1/2] 2026-07-07 12:04:22 | Fetching metadata Details of Event: Doc1042391078 [Project ID: WS1042383082]
+[ITEM]    [P2] [/events] 2026-07-07 12:04:28 | 1 Records Fetched
+[ITEM]    [P2] [Project: 230/276 :: Event: 2/2] 2026-07-07 12:04:28 | Fetching metadata Details of Event: Doc1054734581 [Project ID: WS1042383082]
+[ITEM]    [P2] [/events] 2026-07-07 12:04:34 | 1 Records Fetched
+[ITEM]    [P2] [Project: 231/276 :: Event: 1/1] 2026-07-07 12:04:34 | Fetching metadata Details of Event: Doc1035408658 [Project ID: WS1035408649]
+[INFO]    [P2] 2026-07-07 12:04:40 | Sourcing Event Access Token Fetched
+[ITEM]    [P2] [/events] 2026-07-07 12:04:48 | 1 Records Fetched
+[ITEM]    [P2] [Project: 232/276 :: Event: 1/1] 2026-07-07 12:04:48 | Fetching metadata Details of Event: Doc1035207222 [Project ID: WS1035207213]
+[ITEM]    [P2] [/events] 2026-07-07 12:04:54 | 1 Records Fetched
+[ITEM]    [P2] [Project: 233/276 :: Event: 1/1] 2026-07-07 12:04:54 | Fetching metadata Details of Event: Doc1035190967 [Project ID: WS1035190884]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:01 | 1 Records Fetched
+[ITEM]    [P2] [Project: 234/276 :: Event: 1/1] 2026-07-07 12:05:02 | Fetching metadata Details of Event: Doc1034587356 [Project ID: WS1034587347]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:08 | 1 Records Fetched
+[ITEM]    [P2] [Project: 235/276 :: Event: 1/1] 2026-07-07 12:05:08 | Fetching metadata Details of Event: Doc1029208839 [Project ID: WS1029208830]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:14 | 1 Records Fetched
+[ITEM]    [P2] [Project: 236/276 :: Event: 1/1] 2026-07-07 12:05:14 | Fetching metadata Details of Event: Doc1024595418 [Project ID: WS1024595409]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:22 | 1 Records Fetched
+[ITEM]    [P2] [Project: 237/276 :: Event: 1/1] 2026-07-07 12:05:22 | Fetching metadata Details of Event: Doc1016513169 [Project ID: WS1016513160]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:28 | 1 Records Fetched
+[ITEM]    [P2] [Project: 238/276 :: Event: 1/1] 2026-07-07 12:05:28 | Fetching metadata Details of Event: Doc1017421363 [Project ID: WS1015213751]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:35 | 1 Records Fetched
+[ITEM]    [P2] [Project: 239/276 :: Event: 1/1] 2026-07-07 12:05:35 | Fetching metadata Details of Event: Doc1015065098 [Project ID: WS1015065089]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:42 | 1 Records Fetched
+[ITEM]    [P2] [Project: 240/276 :: Event: 1/1] 2026-07-07 12:05:42 | Fetching metadata Details of Event: Doc1013728699 [Project ID: WS1013728690]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:48 | 1 Records Fetched
+[ITEM]    [P2] [Project: 241/276 :: Event: 1/1] 2026-07-07 12:05:48 | Fetching metadata Details of Event: Doc1013565697 [Project ID: WS1013565688]
+[ITEM]    [P2] [/events] 2026-07-07 12:05:54 | 1 Records Fetched
+[ITEM]    [P2] [Project: 242/276 :: Event: 1/1] 2026-07-07 12:05:54 | Fetching metadata Details of Event: Doc1011242921 [Project ID: WS1011242912]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:02 | 1 Records Fetched
+[ITEM]    [P2] [Project: 243/276 :: Event: 1/1] 2026-07-07 12:06:02 | Fetching metadata Details of Event: Doc1006548180 [Project ID: WS1006521750]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:08 | 1 Records Fetched
+[ITEM]    [P2] [Project: 244/276 :: Event: 1/1] 2026-07-07 12:06:08 | Fetching metadata Details of Event: Doc1009072570 [Project ID: WS1004261129]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:15 | 1 Records Fetched
+[ITEM]    [P2] [Project: 245/276 :: Event: 1/1] 2026-07-07 12:06:15 | Fetching metadata Details of Event: Doc1000036546 [Project ID: WS1000036537]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:21 | 1 Records Fetched
+[ITEM]    [P2] [Project: 246/276 :: Event: 1/1] 2026-07-07 12:06:21 | Fetching metadata Details of Event: Doc998903173 [Project ID: WS998775564]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:26 | 1 Records Fetched
+[ITEM]    [P2] [Project: 247/276 :: Event: 1/1] 2026-07-07 12:06:26 | Fetching metadata Details of Event: Doc998073728 [Project ID: WS998073719]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:33 | 1 Records Fetched
+[ITEM]    [P2] [Project: 248/276 :: Event: 1/1] 2026-07-07 12:06:33 | Fetching metadata Details of Event: Doc997880058 [Project ID: WS997880049]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:39 | 1 Records Fetched
+[ITEM]    [P2] [Project: 249/276 :: Event: 1/1] 2026-07-07 12:06:39 | Fetching metadata Details of Event: Doc997790634 [Project ID: WS997790625]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:45 | 1 Records Fetched
+[ITEM]    [P2] [Project: 250/276 :: Event: 1/1] 2026-07-07 12:06:45 | Fetching metadata Details of Event: Doc997099727 [Project ID: WS997099718]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:51 | 1 Records Fetched
+[ITEM]    [P2] [Project: 251/276 :: Event: 1/1] 2026-07-07 12:06:51 | Fetching metadata Details of Event: Doc997099701 [Project ID: WS997099692]
+[ITEM]    [P2] [/events] 2026-07-07 12:06:56 | 1 Records Fetched
+[ITEM]    [P2] [Project: 252/276 :: Event: 1/1] 2026-07-07 12:06:56 | Fetching metadata Details of Event: Doc996949607 [Project ID: WS996949598]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:01 | 1 Records Fetched
+[ITEM]    [P2] [Project: 253/276 :: Event: 1/1] 2026-07-07 12:07:01 | Fetching metadata Details of Event: Doc996949581 [Project ID: WS996916572]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:06 | 1 Records Fetched
+[ITEM]    [P2] [Project: 254/276 :: Event: 1/2] 2026-07-07 12:07:06 | Fetching metadata Details of Event: Doc993347056 [Project ID: WS989201052]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 254/276 :: Event: 2/2] 2026-07-07 12:07:10 | Fetching metadata Details of Event: Doc1023588350 [Project ID: WS989201052]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:15 | 1 Records Fetched
+[ITEM]    [P2] [Project: 255/276 :: Event: 1/1] 2026-07-07 12:07:15 | Fetching metadata Details of Event: Doc992223673 [Project ID: WS992149064]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:20 | 1 Records Fetched
+[ITEM]    [P2] [Project: 256/276 :: Event: 1/1] 2026-07-07 12:07:20 | Fetching metadata Details of Event: Doc989329211 [Project ID: WS989329202]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:24 | 1 Records Fetched
+[ITEM]    [P2] [Project: 257/276 :: Event: 1/1] 2026-07-07 12:07:24 | Fetching metadata Details of Event: Doc989329193 [Project ID: WS989329184]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:29 | 1 Records Fetched
+[ITEM]    [P2] [Project: 258/276 :: Event: 1/1] 2026-07-07 12:07:29 | Fetching metadata Details of Event: Doc989266539 [Project ID: WS989266530]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:35 | 1 Records Fetched
+[ITEM]    [P2] [Project: 259/276 :: Event: 1/1] 2026-07-07 12:07:35 | Fetching metadata Details of Event: Doc975823900 [Project ID: WS975822365]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:42 | 1 Records Fetched
+[ITEM]    [P2] [Project: 260/276 :: Event: 1/1] 2026-07-07 12:07:42 | Fetching metadata Details of Event: SYS0112 [Project ID: SYS0212]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:49 | 1 Records Fetched
+[ITEM]    [P2] [Project: 261/276 :: Event: 1/1] 2026-07-07 12:07:49 | Fetching metadata Details of Event: SYS0141 [Project ID: SYS0241]
+[ITEM]    [P2] [/events] 2026-07-07 12:07:56 | 1 Records Fetched
+[ITEM]    [P2] [Project: 262/276 :: Event: 1/1] 2026-07-07 12:07:56 | Fetching metadata Details of Event: SYS0118 [Project ID: SYS0218]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:03 | 1 Records Fetched
+[ITEM]    [P2] [Project: 263/276 :: Event: 1/1] 2026-07-07 12:08:03 | Fetching metadata Details of Event: SYS0116 [Project ID: SYS0216]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:10 | 1 Records Fetched
+[ITEM]    [P2] [Project: 264/276 :: Event: 1/1] 2026-07-07 12:08:10 | Fetching metadata Details of Event: SYS0117 [Project ID: SYS0217]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:16 | 1 Records Fetched
+[ITEM]    [P2] [Project: 265/276 :: Event: 1/1] 2026-07-07 12:08:16 | Fetching metadata Details of Event: SYS0113 [Project ID: SYS0213]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:23 | 1 Records Fetched
+[ITEM]    [P2] [Project: 266/276 :: Event: 1/1] 2026-07-07 12:08:23 | Fetching metadata Details of Event: SYS0114 [Project ID: SYS0214]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:31 | 1 Records Fetched
+[ITEM]    [P2] [Project: 267/276 :: Event: 1/1] 2026-07-07 12:08:31 | Fetching metadata Details of Event: SYS0109 [Project ID: SYS0210]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:38 | 1 Records Fetched
+[ITEM]    [P2] [Project: 268/276 :: Event: 1/1] 2026-07-07 12:08:38 | Fetching metadata Details of Event: SYS0108 [Project ID: SYS0211]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:44 | 1 Records Fetched
+[ITEM]    [P2] [Project: 269/276 :: Event: 1/1] 2026-07-07 12:08:44 | Fetching metadata Details of Event: SYS0107 [Project ID: SYS0207]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:52 | 1 Records Fetched
+[ITEM]    [P2] [Project: 270/276 :: Event: 1/1] 2026-07-07 12:08:52 | Fetching metadata Details of Event: SYS0102 [Project ID: SYS0202]
+[ITEM]    [P2] [/events] 2026-07-07 12:08:58 | 1 Records Fetched
+[ITEM]    [P2] [Project: 271/276 :: Event: 1/1] 2026-07-07 12:08:58 | Fetching metadata Details of Event: SYS0101 [Project ID: SYS0201]
+[ITEM]    [P2] [/events] 2026-07-07 12:09:05 | 1 Records Fetched
+[ITEM]    [P2] [Project: 272/276 :: Event: 1/1] 2026-07-07 12:09:05 | Fetching metadata Details of Event: SYS0103 [Project ID: SYS0203]
+[ITEM]    [P2] [/events] 2026-07-07 12:09:12 | 1 Records Fetched
+[ITEM]    [P2] [Project: 273/276 :: Event: 1/1] 2026-07-07 12:09:12 | Fetching metadata Details of Event: SYS0100 [Project ID: SYS0200]
+[ITEM]    [P2] [/events] 2026-07-07 12:09:19 | 1 Records Fetched
+[ITEM]    [P2] [Project: 274/276 :: Event: 1/1] 2026-07-07 12:09:19 | Fetching metadata Details of Event: SYS0105 [Project ID: SYS0205]
+[ITEM]    [P2] [/events] 2026-07-07 12:09:25 | 1 Records Fetched
+[ITEM]    [P2] [Project: 275/276 :: Event: 1/1] 2026-07-07 12:09:25 | Fetching metadata Details of Event: SYS0106 [Project ID: SYS0206]
+[ITEM]    [P2] [/events] 2026-07-07 12:09:32 | 1 Records Fetched
+[ITEM]    [P2] [Project: 276/276 :: Event: 1/1] 2026-07-07 12:09:32 | Fetching metadata Details of Event: SYS0104 [Project ID: SYS0204]
+[ITEM]    [P2] [/events] 2026-07-07 12:09:39 | 1 Records Fetched
+
+PHASE 2 COMPLETE
+DURATION : 00h 28m 55s
+
+
+================================================================================
+PHASE 3 : Extrating awards of Events
+START : 2026-07-07 12:09:39
+================================================================================
+[ITEM]    [P3] [Project: 1/276 :: Event: 1/1] 2026-07-07 12:09:39 | Fetching awards Details of Event: Doc5764051229 [Project ID: WS5764051220]
+[ITEM]    [P3] [/events/Doc5764051229/awards] 2026-07-07 12:09:45 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:09:45 | Empty Response: awards data couldn't be fetched for event: Doc5764051229
+[ITEM]    [P3] [Project: 2/276 :: Event: 1/1] 2026-07-07 12:09:45 | Fetching awards Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P3] [/events/Doc5690780609/awards] 2026-07-07 12:09:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:09:52 | Empty Response: awards data couldn't be fetched for event: Doc5690780609
+[ITEM]    [P3] [Project: 3/276 :: Event: 1/1] 2026-07-07 12:09:52 | Fetching awards Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P3] [/events/Doc4549224290/awards] 2026-07-07 12:09:59 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:09:59 | Empty Response: awards data couldn't be fetched for event: Doc4549224290
+[ITEM]    [P3] [Project: 4/276 :: Event: 1/1] 2026-07-07 12:09:59 | Fetching awards Details of Event: Doc4549224262 [Project ID: WS4549224253]
+[ITEM]    [P3] [/events/Doc4549224262/awards] 2026-07-07 12:10:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:05 | Empty Response: awards data couldn't be fetched for event: Doc4549224262
+[ITEM]    [P3] [Project: 5/276 :: Event: 1/1] 2026-07-07 12:10:05 | Fetching awards Details of Event: Doc4549224234 [Project ID: WS4549224225]
+[ITEM]    [P3] [/events/Doc4549224234/awards] 2026-07-07 12:10:12 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:12 | Empty Response: awards data couldn't be fetched for event: Doc4549224234
+[ITEM]    [P3] [Project: 6/276 :: Event: 1/1] 2026-07-07 12:10:12 | Fetching awards Details of Event: Doc4549224206 [Project ID: WS4549224197]
+[ITEM]    [P3] [/events/Doc4549224206/awards] 2026-07-07 12:10:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:18 | Empty Response: awards data couldn't be fetched for event: Doc4549224206
+[ITEM]    [P3] [Project: 7/276 :: Event: 1/1] 2026-07-07 12:10:18 | Fetching awards Details of Event: Doc4549224178 [Project ID: WS4549224069]
+[ITEM]    [P3] [/events/Doc4549224178/awards] 2026-07-07 12:10:24 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:24 | Empty Response: awards data couldn't be fetched for event: Doc4549224178
+[ITEM]    [P3] [Project: 8/276 :: Event: 1/1] 2026-07-07 12:10:24 | Fetching awards Details of Event: Doc4549224054 [Project ID: WS4549224046]
+[ITEM]    [P3] [/events/Doc4549224054/awards] 2026-07-07 12:10:31 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:31 | Empty Response: awards data couldn't be fetched for event: Doc4549224054
+[ITEM]    [P3] [Project: 9/276 :: Event: 1/1] 2026-07-07 12:10:31 | Fetching awards Details of Event: Doc4549224027 [Project ID: WS4549224018]
+[ITEM]    [P3] [/events/Doc4549224027/awards] 2026-07-07 12:10:37 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:37 | Empty Response: awards data couldn't be fetched for event: Doc4549224027
+[ITEM]    [P3] [Project: 10/276 :: Event: 1/1] 2026-07-07 12:10:37 | Fetching awards Details of Event: Doc4549223999 [Project ID: WS4549223990]
+[ITEM]    [P3] [/events/Doc4549223999/awards] 2026-07-07 12:10:41 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:41 | Empty Response: awards data couldn't be fetched for event: Doc4549223999
+[ITEM]    [P3] [Project: 11/276 :: Event: 1/1] 2026-07-07 12:10:41 | Fetching awards Details of Event: Doc4549223971 [Project ID: WS4549223962]
+[ITEM]    [P3] [/events/Doc4549223971/awards] 2026-07-07 12:10:48 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:48 | Empty Response: awards data couldn't be fetched for event: Doc4549223971
+[ITEM]    [P3] [Project: 12/276 :: Event: 1/1] 2026-07-07 12:10:48 | Fetching awards Details of Event: Doc4549223947 [Project ID: WS4549223939]
+[ITEM]    [P3] [/events/Doc4549223947/awards] 2026-07-07 12:10:54 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:10:54 | Empty Response: awards data couldn't be fetched for event: Doc4549223947
+[ITEM]    [P3] [Project: 13/276 :: Event: 1/1] 2026-07-07 12:10:54 | Fetching awards Details of Event: Doc4549223924 [Project ID: WS4549223916]
+[ITEM]    [P3] [/events/Doc4549223924/awards] 2026-07-07 12:11:01 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:01 | Empty Response: awards data couldn't be fetched for event: Doc4549223924
+[ITEM]    [P3] [Project: 14/276 :: Event: 1/1] 2026-07-07 12:11:01 | Fetching awards Details of Event: Doc4549223901 [Project ID: WS4549223893]
+[ITEM]    [P3] [/events/Doc4549223901/awards] 2026-07-07 12:11:07 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:07 | Empty Response: awards data couldn't be fetched for event: Doc4549223901
+[ITEM]    [P3] [Project: 15/276 :: Event: 1/1] 2026-07-07 12:11:07 | Fetching awards Details of Event: Doc4549223878 [Project ID: WS4549223770]
+[ITEM]    [P3] [/events/Doc4549223878/awards] 2026-07-07 12:11:14 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:14 | Empty Response: awards data couldn't be fetched for event: Doc4549223878
+[ITEM]    [P3] [Project: 16/276 :: Event: 1/1] 2026-07-07 12:11:14 | Fetching awards Details of Event: Doc4549223755 [Project ID: WS4549223747]
+[ITEM]    [P3] [/events/Doc4549223755/awards] 2026-07-07 12:11:20 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:20 | Empty Response: awards data couldn't be fetched for event: Doc4549223755
+[ITEM]    [P3] [Project: 17/276 :: Event: 1/1] 2026-07-07 12:11:20 | Fetching awards Details of Event: Doc4549223732 [Project ID: WS4549223724]
+[ITEM]    [P3] [/events/Doc4549223732/awards] 2026-07-07 12:11:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:26 | Empty Response: awards data couldn't be fetched for event: Doc4549223732
+[ITEM]    [P3] [Project: 18/276 :: Event: 1/1] 2026-07-07 12:11:26 | Fetching awards Details of Event: Doc4549223709 [Project ID: WS4549223701]
+[ITEM]    [P3] [/events/Doc4549223709/awards] 2026-07-07 12:11:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:32 | Empty Response: awards data couldn't be fetched for event: Doc4549223709
+[ITEM]    [P3] [Project: 19/276 :: Event: 1/1] 2026-07-07 12:11:32 | Fetching awards Details of Event: Doc4549223686 [Project ID: WS4549223678]
+[ITEM]    [P3] [/events/Doc4549223686/awards] 2026-07-07 12:11:38 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:38 | Empty Response: awards data couldn't be fetched for event: Doc4549223686
+[ITEM]    [P3] [Project: 20/276 :: Event: 1/1] 2026-07-07 12:11:38 | Fetching awards Details of Event: Doc4549223663 [Project ID: WS4549223655]
+[ITEM]    [P3] [/events/Doc4549223663/awards] 2026-07-07 12:11:45 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:45 | Empty Response: awards data couldn't be fetched for event: Doc4549223663
+[ITEM]    [P3] [Project: 21/276 :: Event: 1/1] 2026-07-07 12:11:45 | Fetching awards Details of Event: Doc4549223640 [Project ID: WS4549223632]
+[ITEM]    [P3] [/events/Doc4549223640/awards] 2026-07-07 12:11:51 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:51 | Empty Response: awards data couldn't be fetched for event: Doc4549223640
+[ITEM]    [P3] [Project: 22/276 :: Event: 1/1] 2026-07-07 12:11:51 | Fetching awards Details of Event: Doc4549223613 [Project ID: WS4549223604]
+[ITEM]    [P3] [/events/Doc4549223613/awards] 2026-07-07 12:11:57 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:11:57 | Empty Response: awards data couldn't be fetched for event: Doc4549223613
+[ITEM]    [P3] [Project: 23/276 :: Event: 1/1] 2026-07-07 12:11:57 | Fetching awards Details of Event: Doc4549223593 [Project ID: WS4549223588]
+[ITEM]    [P3] [/events/Doc4549223593/awards] 2026-07-07 12:12:03 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:03 | Empty Response: awards data couldn't be fetched for event: Doc4549223593
+[ITEM]    [P3] [Project: 24/276 :: Event: 1/1] 2026-07-07 12:12:03 | Fetching awards Details of Event: Doc4549223461 [Project ID: WS4549223452]
+[ITEM]    [P3] [/events/Doc4549223461/awards] 2026-07-07 12:12:09 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:09 | Empty Response: awards data couldn't be fetched for event: Doc4549223461
+[ITEM]    [P3] [Project: 25/276 :: Event: 1/1] 2026-07-07 12:12:09 | Fetching awards Details of Event: Doc4549223436 [Project ID: WS4549223427]
+[ITEM]    [P3] [/events/Doc4549223436/awards] 2026-07-07 12:12:14 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:14 | Empty Response: awards data couldn't be fetched for event: Doc4549223436
+[ITEM]    [P3] [Project: 26/276 :: Event: 1/1] 2026-07-07 12:12:14 | Fetching awards Details of Event: Doc4549223408 [Project ID: WS4549223399]
+[ITEM]    [P3] [/events/Doc4549223408/awards] 2026-07-07 12:12:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:18 | Empty Response: awards data couldn't be fetched for event: Doc4549223408
+[ITEM]    [P3] [Project: 27/276 :: Event: 1/1] 2026-07-07 12:12:18 | Fetching awards Details of Event: Doc4549223380 [Project ID: WS4549223371]
+[ITEM]    [P3] [/events/Doc4549223380/awards] 2026-07-07 12:12:23 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:23 | Empty Response: awards data couldn't be fetched for event: Doc4549223380
+[ITEM]    [P3] [Project: 28/276 :: Event: 1/1] 2026-07-07 12:12:23 | Fetching awards Details of Event: SYS0136 [Project ID: SYS0276]
+[ITEM]    [P3] [/events/SYS0136/awards] 2026-07-07 12:12:29 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:29 | Empty Response: awards data couldn't be fetched for event: SYS0136
+[ITEM]    [P3] [Project: 29/276 :: Event: 1/1] 2026-07-07 12:12:29 | Fetching awards Details of Event: Doc3870122711 [Project ID: WS3870122702]
+[ITEM]    [P3] [/events/Doc3870122711/awards] 2026-07-07 12:12:36 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:36 | Empty Response: awards data couldn't be fetched for event: Doc3870122711
+[ITEM]    [P3] [Project: 30/276 :: Event: 1/1] 2026-07-07 12:12:36 | Fetching awards Details of Event: SYS0139 [Project ID: SYS0279]
+[ITEM]    [P3] [/events/SYS0139/awards] 2026-07-07 12:12:42 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:42 | Empty Response: awards data couldn't be fetched for event: SYS0139
+[ITEM]    [P3] [Project: 31/276 :: Event: 1/1] 2026-07-07 12:12:42 | Fetching awards Details of Event: SYS0138 [Project ID: SYS0278]
+[ITEM]    [P3] [/events/SYS0138/awards] 2026-07-07 12:12:49 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:49 | Empty Response: awards data couldn't be fetched for event: SYS0138
+[ITEM]    [P3] [Project: 32/276 :: Event: 1/1] 2026-07-07 12:12:49 | Fetching awards Details of Event: SYS0137 [Project ID: SYS0277]
+[ITEM]    [P3] [/events/SYS0137/awards] 2026-07-07 12:12:56 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:12:56 | Empty Response: awards data couldn't be fetched for event: SYS0137
+[ITEM]    [P3] [Project: 33/276 :: Event: 1/1] 2026-07-07 12:12:56 | Fetching awards Details of Event: SYS0135 [Project ID: SYS0275]
+[ITEM]    [P3] [/events/SYS0135/awards] 2026-07-07 12:13:02 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:02 | Empty Response: awards data couldn't be fetched for event: SYS0135
+[ITEM]    [P3] [Project: 34/276 :: Event: 1/1] 2026-07-07 12:13:02 | Fetching awards Details of Event: Doc3315251777 [Project ID: WS3312460768]
+[ITEM]    [P3] [/events/Doc3315251777/awards] 2026-07-07 12:13:06 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:06 | Empty Response: awards data couldn't be fetched for event: Doc3315251777
+[ITEM]    [P3] [Project: 35/276 :: Event: 1/1] 2026-07-07 12:13:06 | Fetching awards Details of Event: Doc3256244806 [Project ID: WS3256244797]
+[ITEM]    [P3] [/events/Doc3256244806/awards] 2026-07-07 12:13:10 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:10 | Empty Response: awards data couldn't be fetched for event: Doc3256244806
+[ITEM]    [P3] [Project: 36/276 :: Event: 1/1] 2026-07-07 12:13:10 | Fetching awards Details of Event: SYS0133 [Project ID: SYS0273]
+[ITEM]    [P3] [/events/SYS0133/awards] 2026-07-07 12:13:15 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:15 | Empty Response: awards data couldn't be fetched for event: SYS0133
+[ITEM]    [P3] [Project: 37/276 :: Event: 1/1] 2026-07-07 12:13:15 | Fetching awards Details of Event: SYS0134 [Project ID: SYS0274]
+[ITEM]    [P3] [/events/SYS0134/awards] 2026-07-07 12:13:20 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:20 | Empty Response: awards data couldn't be fetched for event: SYS0134
+[ITEM]    [P3] [Project: 38/276 :: Event: 1/1] 2026-07-07 12:13:20 | Fetching awards Details of Event: Doc3187750887 [Project ID: WS3187750878]
+[ITEM]    [P3] [/events/Doc3187750887/awards] 2026-07-07 12:13:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:26 | Empty Response: awards data couldn't be fetched for event: Doc3187750887
+[ITEM]    [P3] [Project: 39/276 :: Event: 1/1] 2026-07-07 12:13:26 | Fetching awards Details of Event: Doc3187703653 [Project ID: WS3187703644]
+[ITEM]    [P3] [/events/Doc3187703653/awards] 2026-07-07 12:13:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:32 | Empty Response: awards data couldn't be fetched for event: Doc3187703653
+[ITEM]    [P3] [Project: 40/276 :: Event: 1/1] 2026-07-07 12:13:32 | Fetching awards Details of Event: Doc3187703617 [Project ID: WS3187703608]
+[ITEM]    [P3] [/events/Doc3187703617/awards] 2026-07-07 12:13:37 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:37 | Empty Response: awards data couldn't be fetched for event: Doc3187703617
+[ITEM]    [P3] [Project: 41/276 :: Event: 1/1] 2026-07-07 12:13:37 | Fetching awards Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P3] [/events/Doc3177542740/awards] 2026-07-07 12:13:43 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:43 | Empty Response: awards data couldn't be fetched for event: Doc3177542740
+[ITEM]    [P3] [Project: 42/276 :: Event: 1/1] 2026-07-07 12:13:43 | Fetching awards Details of Event: Doc3177542722 [Project ID: WS3177539596]
+[ITEM]    [P3] [/events/Doc3177542722/awards] 2026-07-07 12:13:49 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:49 | Empty Response: awards data couldn't be fetched for event: Doc3177542722
+[ITEM]    [P3] [Project: 43/276 :: Event: 1/1] 2026-07-07 12:13:49 | Fetching awards Details of Event: Doc3172833355 [Project ID: WS3172833346]
+[ITEM]    [P3] [/events/Doc3172833355/awards] 2026-07-07 12:13:55 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:13:55 | Empty Response: awards data couldn't be fetched for event: Doc3172833355
+[ITEM]    [P3] [Project: 44/276 :: Event: 1/1] 2026-07-07 12:13:55 | Fetching awards Details of Event: Doc3172280730 [Project ID: WS3172280721]
+[ITEM]    [P3] [/events/Doc3172280730/awards] 2026-07-07 12:14:02 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:02 | Empty Response: awards data couldn't be fetched for event: Doc3172280730
+[ITEM]    [P3] [Project: 45/276 :: Event: 1/1] 2026-07-07 12:14:02 | Fetching awards Details of Event: Doc3166819616 [Project ID: WS3166819607]
+[ITEM]    [P3] [/events/Doc3166819616/awards] 2026-07-07 12:14:07 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:07 | Empty Response: awards data couldn't be fetched for event: Doc3166819616
+[ITEM]    [P3] [Project: 46/276 :: Event: 1/1] 2026-07-07 12:14:07 | Fetching awards Details of Event: Doc3142884111 [Project ID: WS3142884102]
+[ITEM]    [P3] [/events/Doc3142884111/awards] 2026-07-07 12:14:12 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:12 | Empty Response: awards data couldn't be fetched for event: Doc3142884111
+[ITEM]    [P3] [Project: 47/276 :: Event: 1/1] 2026-07-07 12:14:12 | Fetching awards Details of Event: Doc3142884077 [Project ID: WS3142862068]
+[ITEM]    [P3] [/events/Doc3142884077/awards] 2026-07-07 12:14:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:18 | Empty Response: awards data couldn't be fetched for event: Doc3142884077
+[ITEM]    [P3] [Project: 48/276 :: Event: 1/1] 2026-07-07 12:14:18 | Fetching awards Details of Event: Doc3138937129 [Project ID: WS3138937120]
+[ITEM]    [P3] [/events/Doc3138937129/awards] 2026-07-07 12:14:24 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:24 | Empty Response: awards data couldn't be fetched for event: Doc3138937129
+[ITEM]    [P3] [Project: 49/276 :: Event: 1/1] 2026-07-07 12:14:24 | Fetching awards Details of Event: Doc3137399401 [Project ID: WS3137399392]
+[ITEM]    [P3] [/events/Doc3137399401/awards] 2026-07-07 12:14:29 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:29 | Empty Response: awards data couldn't be fetched for event: Doc3137399401
+[ITEM]    [P3] [Project: 50/276 :: Event: 1/1] 2026-07-07 12:14:29 | Fetching awards Details of Event: Doc3137322960 [Project ID: WS3137322951]
+[ITEM]    [P3] [/events/Doc3137322960/awards] 2026-07-07 12:14:36 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:36 | Empty Response: awards data couldn't be fetched for event: Doc3137322960
+[ITEM]    [P3] [Project: 51/276 :: Event: 1/1] 2026-07-07 12:14:36 | Fetching awards Details of Event: Doc3137222245 [Project ID: WS3137222236]
+[ITEM]    [P3] [/events/Doc3137222245/awards] 2026-07-07 12:14:42 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:42 | Empty Response: awards data couldn't be fetched for event: Doc3137222245
+[ITEM]    [P3] [Project: 52/276 :: Event: 1/1] 2026-07-07 12:14:42 | Fetching awards Details of Event: Doc3133350724 [Project ID: WS3133350715]
+[ITEM]    [P3] [/events/Doc3133350724/awards] 2026-07-07 12:14:49 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:49 | Empty Response: awards data couldn't be fetched for event: Doc3133350724
+[ITEM]    [P3] [Project: 53/276 :: Event: 1/1] 2026-07-07 12:14:49 | Fetching awards Details of Event: Doc3133350690 [Project ID: WS3133350681]
+[ITEM]    [P3] [/events/Doc3133350690/awards] 2026-07-07 12:14:54 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:14:54 | Empty Response: awards data couldn't be fetched for event: Doc3133350690
+[ITEM]    [P3] [Project: 54/276 :: Event: 1/1] 2026-07-07 12:14:54 | Fetching awards Details of Event: Doc3133329154 [Project ID: WS3133329145]
+[ITEM]    [P3] [/events/Doc3133329154/awards] 2026-07-07 12:15:00 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:00 | Empty Response: awards data couldn't be fetched for event: Doc3133329154
+[ITEM]    [P3] [Project: 55/276 :: Event: 1/1] 2026-07-07 12:15:00 | Fetching awards Details of Event: Doc3123276076 [Project ID: WS3123091167]
+[ITEM]    [P3] [/events/Doc3123276076/awards] 2026-07-07 12:15:07 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:07 | Empty Response: awards data couldn't be fetched for event: Doc3123276076
+[ITEM]    [P3] [Project: 56/276 :: Event: 1/1] 2026-07-07 12:15:07 | Fetching awards Details of Event: Doc3123091136 [Project ID: WS3123091127]
+[ITEM]    [P3] [/events/Doc3123091136/awards] 2026-07-07 12:15:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:13 | Empty Response: awards data couldn't be fetched for event: Doc3123091136
+[ITEM]    [P3] [Project: 57/276 :: Event: 1/1] 2026-07-07 12:15:13 | Fetching awards Details of Event: Doc3078537030 [Project ID: WS3078537021]
+[ITEM]    [P3] [/events/Doc3078537030/awards] 2026-07-07 12:15:19 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:19 | Empty Response: awards data couldn't be fetched for event: Doc3078537030
+[ITEM]    [P3] [Project: 58/276 :: Event: 1/1] 2026-07-07 12:15:19 | Fetching awards Details of Event: Doc3078536986 [Project ID: WS3078536977]
+[ITEM]    [P3] [/events/Doc3078536986/awards] 2026-07-07 12:15:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:26 | Empty Response: awards data couldn't be fetched for event: Doc3078536986
+[ITEM]    [P3] [Project: 59/276 :: Event: 1/1] 2026-07-07 12:15:26 | Fetching awards Details of Event: Doc3078516636 [Project ID: WS3078516627]
+[ITEM]    [P3] [/events/Doc3078516636/awards] 2026-07-07 12:15:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:32 | Empty Response: awards data couldn't be fetched for event: Doc3078516636
+[ITEM]    [P3] [Project: 60/276 :: Event: 1/1] 2026-07-07 12:15:32 | Fetching awards Details of Event: Doc3069077145 [Project ID: WS3069077136]
+[ITEM]    [P3] [/events/Doc3069077145/awards] 2026-07-07 12:15:39 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:39 | Empty Response: awards data couldn't be fetched for event: Doc3069077145
+[ITEM]    [P3] [Project: 61/276 :: Event: 1/1] 2026-07-07 12:15:39 | Fetching awards Details of Event: Doc3069174983 [Project ID: WS3069174974]
+[ITEM]    [P3] [/events/Doc3069174983/awards] 2026-07-07 12:15:45 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:45 | Empty Response: awards data couldn't be fetched for event: Doc3069174983
+[ITEM]    [P3] [Project: 62/276 :: Event: 1/1] 2026-07-07 12:15:45 | Fetching awards Details of Event: Doc3069164774 [Project ID: WS3069072465]
+[ITEM]    [P3] [/events/Doc3069164774/awards] 2026-07-07 12:15:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:52 | Empty Response: awards data couldn't be fetched for event: Doc3069164774
+[ITEM]    [P3] [Project: 63/276 :: Event: 1/1] 2026-07-07 12:15:52 | Fetching awards Details of Event: Doc3044615319 [Project ID: WS3044615310]
+[ITEM]    [P3] [/events/Doc3044615319/awards] 2026-07-07 12:15:58 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:15:58 | Empty Response: awards data couldn't be fetched for event: Doc3044615319
+[ITEM]    [P3] [Project: 64/276 :: Event: 1/1] 2026-07-07 12:15:58 | Fetching awards Details of Event: Doc3044615299 [Project ID: WS3044615290]
+[ITEM]    [P3] [/events/Doc3044615299/awards] 2026-07-07 12:16:04 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:04 | Empty Response: awards data couldn't be fetched for event: Doc3044615299
+[ITEM]    [P3] [Project: 65/276 :: Event: 1/1] 2026-07-07 12:16:04 | Fetching awards Details of Event: Doc3039530554 [Project ID: WS3039530545]
+[ITEM]    [P3] [/events/Doc3039530554/awards] 2026-07-07 12:16:09 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:09 | Empty Response: awards data couldn't be fetched for event: Doc3039530554
+[ITEM]    [P3] [Project: 66/276 :: Event: 1/1] 2026-07-07 12:16:09 | Fetching awards Details of Event: Doc3020951386 [Project ID: WS3020951377]
+[ITEM]    [P3] [/events/Doc3020951386/awards] 2026-07-07 12:16:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:13 | Empty Response: awards data couldn't be fetched for event: Doc3020951386
+[ITEM]    [P3] [Project: 67/276 :: Event: 1/1] 2026-07-07 12:16:13 | Fetching awards Details of Event: Doc2995903313 [Project ID: CW2232017]
+[ITEM]    [P3] [/events/Doc2995903313/awards] 2026-07-07 12:16:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:18 | Empty Response: awards data couldn't be fetched for event: Doc2995903313
+[ITEM]    [P3] [Project: 68/276 :: Event: 1/1] 2026-07-07 12:16:18 | Fetching awards Details of Event: Doc2990179631 [Project ID: CW2231938]
+[ITEM]    [P3] [/events/Doc2990179631/awards] 2026-07-07 12:16:22 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:22 | Empty Response: awards data couldn't be fetched for event: Doc2990179631
+[ITEM]    [P3] [Project: 69/276 :: Event: 1/1] 2026-07-07 12:16:22 | Fetching awards Details of Event: Doc2990138356 [Project ID: CW2231928]
+[ITEM]    [P3] [/events/Doc2990138356/awards] 2026-07-07 12:16:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:26 | Empty Response: awards data couldn't be fetched for event: Doc2990138356
+[ITEM]    [P3] [Project: 70/276 :: Event: 1/1] 2026-07-07 12:16:26 | Fetching awards Details of Event: Doc2990113997 [Project ID: CW2231921]
+[ITEM]    [P3] [/events/Doc2990113997/awards] 2026-07-07 12:16:31 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:31 | Empty Response: awards data couldn't be fetched for event: Doc2990113997
+[ITEM]    [P3] [Project: 71/276 :: Event: 1/1] 2026-07-07 12:16:31 | Fetching awards Details of Event: Doc2989800904 [Project ID: CW2231908]
+[ITEM]    [P3] [/events/Doc2989800904/awards] 2026-07-07 12:16:36 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:36 | Empty Response: awards data couldn't be fetched for event: Doc2989800904
+[ITEM]    [P3] [Project: 72/276 :: Event: 1/1] 2026-07-07 12:16:36 | Fetching awards Details of Event: Doc2985557956 [Project ID: WS2985557947]
+[ITEM]    [P3] [/events/Doc2985557956/awards] 2026-07-07 12:16:40 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:40 | Empty Response: awards data couldn't be fetched for event: Doc2985557956
+[ITEM]    [P3] [Project: 73/276 :: Event: 1/1] 2026-07-07 12:16:40 | Fetching awards Details of Event: Doc2985432577 [Project ID: CW2231846]
+[ITEM]    [P3] [/events/Doc2985432577/awards] 2026-07-07 12:16:44 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:44 | Empty Response: awards data couldn't be fetched for event: Doc2985432577
+[ITEM]    [P3] [Project: 74/276 :: Event: 1/1] 2026-07-07 12:16:44 | Fetching awards Details of Event: Doc2985401157 [Project ID: WS2985209870]
+[ITEM]    [P3] [/events/Doc2985401157/awards] 2026-07-07 12:16:49 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:49 | Empty Response: awards data couldn't be fetched for event: Doc2985401157
+[ITEM]    [P3] [Project: 75/276 :: Event: 1/1] 2026-07-07 12:16:49 | Fetching awards Details of Event: Doc2974433686 [Project ID: WS2974399591]
+[ITEM]    [P3] [/events/Doc2974433686/awards] 2026-07-07 12:16:54 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:54 | Empty Response: awards data couldn't be fetched for event: Doc2974433686
+[ITEM]    [P3] [Project: 76/276 :: Event: 1/1] 2026-07-07 12:16:54 | Fetching awards Details of Event: Doc2965758270 [Project ID: WS2965758261]
+[ITEM]    [P3] [/events/Doc2965758270/awards] 2026-07-07 12:16:58 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:16:58 | Empty Response: awards data couldn't be fetched for event: Doc2965758270
+[ITEM]    [P3] [Project: 77/276 :: Event: 1/1] 2026-07-07 12:16:58 | Fetching awards Details of Event: Doc2951492233 [Project ID: CW2231410]
+[ITEM]    [P3] [/events/Doc2951492233/awards] 2026-07-07 12:17:02 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:02 | Empty Response: awards data couldn't be fetched for event: Doc2951492233
+[ITEM]    [P3] [Project: 78/276 :: Event: 1/1] 2026-07-07 12:17:02 | Fetching awards Details of Event: Doc2950358754 [Project ID: CW2231397]
+[ITEM]    [P3] [/events/Doc2950358754/awards] 2026-07-07 12:17:07 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:07 | Empty Response: awards data couldn't be fetched for event: Doc2950358754
+[ITEM]    [P3] [Project: 79/276 :: Event: 1/1] 2026-07-07 12:17:07 | Fetching awards Details of Event: SYS0132 [Project ID: SYS0272]
+[ITEM]    [P3] [/events/SYS0132/awards] 2026-07-07 12:17:11 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:11 | Empty Response: awards data couldn't be fetched for event: SYS0132
+[ITEM]    [P3] [Project: 80/276 :: Event: 1/1] 2026-07-07 12:17:11 | Fetching awards Details of Event: Doc2908901510 [Project ID: WS2908901501]
+[ITEM]    [P3] [/events/Doc2908901510/awards] 2026-07-07 12:17:15 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:15 | Empty Response: awards data couldn't be fetched for event: Doc2908901510
+[ITEM]    [P3] [Project: 81/276 :: Event: 1/1] 2026-07-07 12:17:15 | Fetching awards Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P3] [/events/Doc2908901484/awards] 2026-07-07 12:17:20 | 1 Records Fetched
+[ITEM]    [P3] [Project: 82/276 :: Event: 1/1] 2026-07-07 12:17:20 | Fetching awards Details of Event: Doc2908860557 [Project ID: WS2908860548]
+[ITEM]    [P3] [/events/Doc2908860557/awards] 2026-07-07 12:17:24 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:24 | Empty Response: awards data couldn't be fetched for event: Doc2908860557
+[ITEM]    [P3] [Project: 83/276 :: Event: 1/1] 2026-07-07 12:17:24 | Fetching awards Details of Event: SYS0131 [Project ID: SYS0271]
+[ITEM]    [P3] [/events/SYS0131/awards] 2026-07-07 12:17:28 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:28 | Empty Response: awards data couldn't be fetched for event: SYS0131
+[ITEM]    [P3] [Project: 84/276 :: Event: 1/1] 2026-07-07 12:17:28 | Fetching awards Details of Event: Doc2801079781 [Project ID: WS2800807972]
+[ITEM]    [P3] [/events/Doc2801079781/awards] 2026-07-07 12:17:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:32 | Empty Response: awards data couldn't be fetched for event: Doc2801079781
+[ITEM]    [P3] [Project: 85/276 :: Event: 1/1] 2026-07-07 12:17:32 | Fetching awards Details of Event: Doc2773163609 [Project ID: WS2773163600]
+[ITEM]    [P3] [/events/Doc2773163609/awards] 2026-07-07 12:17:37 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:37 | Empty Response: awards data couldn't be fetched for event: Doc2773163609
+[ITEM]    [P3] [Project: 86/276 :: Event: 1/1] 2026-07-07 12:17:37 | Fetching awards Details of Event: Doc2715273798 [Project ID: WS2715273789]
+[ITEM]    [P3] [/events/Doc2715273798/awards] 2026-07-07 12:17:41 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:41 | Empty Response: awards data couldn't be fetched for event: Doc2715273798
+[ITEM]    [P3] [Project: 87/276 :: Event: 1/1] 2026-07-07 12:17:41 | Fetching awards Details of Event: Doc2715017967 [Project ID: WS2715017958]
+[ITEM]    [P3] [/events/Doc2715017967/awards] 2026-07-07 12:17:46 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:46 | Empty Response: awards data couldn't be fetched for event: Doc2715017967
+[ITEM]    [P3] [Project: 88/276 :: Event: 1/1] 2026-07-07 12:17:46 | Fetching awards Details of Event: Doc2708038905 [Project ID: WS2708038896]
+[ITEM]    [P3] [/events/Doc2708038905/awards] 2026-07-07 12:17:51 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:51 | Empty Response: awards data couldn't be fetched for event: Doc2708038905
+[ITEM]    [P3] [Project: 89/276 :: Event: 1/1] 2026-07-07 12:17:51 | Fetching awards Details of Event: Doc2708023703 [Project ID: WS2708023694]
+[ITEM]    [P3] [/events/Doc2708023703/awards] 2026-07-07 12:17:56 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:17:56 | Empty Response: awards data couldn't be fetched for event: Doc2708023703
+[ITEM]    [P3] [Project: 90/276 :: Event: 1/1] 2026-07-07 12:17:56 | Fetching awards Details of Event: Doc2707972306 [Project ID: WS2707972297]
+[ITEM]    [P3] [/events/Doc2707972306/awards] 2026-07-07 12:18:02 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:02 | Empty Response: awards data couldn't be fetched for event: Doc2707972306
+[ITEM]    [P3] [Project: 91/276 :: Event: 1/1] 2026-07-07 12:18:02 | Fetching awards Details of Event: Doc2707972284 [Project ID: WS2707972275]
+[ITEM]    [P3] [/events/Doc2707972284/awards] 2026-07-07 12:18:06 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:06 | Empty Response: awards data couldn't be fetched for event: Doc2707972284
+[ITEM]    [P3] [Project: 92/276 :: Event: 1/1] 2026-07-07 12:18:06 | Fetching awards Details of Event: Doc2707921982 [Project ID: WS2707921973]
+[ITEM]    [P3] [/events/Doc2707921982/awards] 2026-07-07 12:18:11 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:11 | Empty Response: awards data couldn't be fetched for event: Doc2707921982
+[ITEM]    [P3] [Project: 93/276 :: Event: 1/1] 2026-07-07 12:18:11 | Fetching awards Details of Event: Doc2706924340 [Project ID: WS2706924331]
+[ITEM]    [P3] [/events/Doc2706924340/awards] 2026-07-07 12:18:16 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:16 | Empty Response: awards data couldn't be fetched for event: Doc2706924340
+[ITEM]    [P3] [Project: 94/276 :: Event: 1/1] 2026-07-07 12:18:16 | Fetching awards Details of Event: Doc2706344940 [Project ID: WS2706344931]
+[ITEM]    [P3] [/events/Doc2706344940/awards] 2026-07-07 12:18:20 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:20 | Empty Response: awards data couldn't be fetched for event: Doc2706344940
+[ITEM]    [P3] [Project: 95/276 :: Event: 1/1] 2026-07-07 12:18:20 | Fetching awards Details of Event: Doc2706228997 [Project ID: WS2706228988]
+[ITEM]    [P3] [/events/Doc2706228997/awards] 2026-07-07 12:18:24 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:24 | Empty Response: awards data couldn't be fetched for event: Doc2706228997
+[ITEM]    [P3] [Project: 96/276 :: Event: 1/1] 2026-07-07 12:18:24 | Fetching awards Details of Event: Doc2706228979 [Project ID: WS2706173570]
+[ITEM]    [P3] [/events/Doc2706228979/awards] 2026-07-07 12:18:29 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:29 | Empty Response: awards data couldn't be fetched for event: Doc2706228979
+[ITEM]    [P3] [Project: 97/276 :: Event: 1/1] 2026-07-07 12:18:29 | Fetching awards Details of Event: Doc2704783228 [Project ID: WS2704783219]
+[ITEM]    [P3] [/events/Doc2704783228/awards] 2026-07-07 12:18:34 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:34 | Empty Response: awards data couldn't be fetched for event: Doc2704783228
+[ITEM]    [P3] [Project: 98/276 :: Event: 1/1] 2026-07-07 12:18:34 | Fetching awards Details of Event: Doc2704686378 [Project ID: WS2704632469]
+[ITEM]    [P3] [/events/Doc2704686378/awards] 2026-07-07 12:18:38 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:38 | Empty Response: awards data couldn't be fetched for event: Doc2704686378
+[ITEM]    [P3] [Project: 99/276 :: Event: 1/1] 2026-07-07 12:18:38 | Fetching awards Details of Event: Doc2704632433 [Project ID: WS2704632424]
+[ITEM]    [P3] [/events/Doc2704632433/awards] 2026-07-07 12:18:42 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:42 | Empty Response: awards data couldn't be fetched for event: Doc2704632433
+[ITEM]    [P3] [Project: 100/276 :: Event: 1/1] 2026-07-07 12:18:42 | Fetching awards Details of Event: Doc2704632382 [Project ID: WS2704632373]
+[ITEM]    [P3] [/events/Doc2704632382/awards] 2026-07-07 12:18:47 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:47 | Empty Response: awards data couldn't be fetched for event: Doc2704632382
+[ITEM]    [P3] [Project: 101/276 :: Event: 1/1] 2026-07-07 12:18:47 | Fetching awards Details of Event: Doc2704596348 [Project ID: WS2704596339]
+[ITEM]    [P3] [/events/Doc2704596348/awards] 2026-07-07 12:18:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:52 | Empty Response: awards data couldn't be fetched for event: Doc2704596348
+[ITEM]    [P3] [Project: 102/276 :: Event: 1/1] 2026-07-07 12:18:52 | Fetching awards Details of Event: Doc2704596330 [Project ID: WS2704596321]
+[ITEM]    [P3] [/events/Doc2704596330/awards] 2026-07-07 12:18:56 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:18:56 | Empty Response: awards data couldn't be fetched for event: Doc2704596330
+[ITEM]    [P3] [Project: 103/276 :: Event: 1/1] 2026-07-07 12:18:56 | Fetching awards Details of Event: Doc2704596294 [Project ID: WS2704596285]
+[ITEM]    [P3] [/events/Doc2704596294/awards] 2026-07-07 12:19:00 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:01 | Empty Response: awards data couldn't be fetched for event: Doc2704596294
+[ITEM]    [P3] [Project: 104/276 :: Event: 1/1] 2026-07-07 12:19:01 | Fetching awards Details of Event: Doc2704547735 [Project ID: WS2704547726]
+[ITEM]    [P3] [/events/Doc2704547735/awards] 2026-07-07 12:19:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:05 | Empty Response: awards data couldn't be fetched for event: Doc2704547735
+[ITEM]    [P3] [Project: 105/276 :: Event: 1/1] 2026-07-07 12:19:05 | Fetching awards Details of Event: Doc2704521937 [Project ID: WS2704521928]
+[ITEM]    [P3] [/events/Doc2704521937/awards] 2026-07-07 12:19:09 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:09 | Empty Response: awards data couldn't be fetched for event: Doc2704521937
+[ITEM]    [P3] [Project: 106/276 :: Event: 1/1] 2026-07-07 12:19:09 | Fetching awards Details of Event: Doc2702153470 [Project ID: WS2702153461]
+[ITEM]    [P3] [/events/Doc2702153470/awards] 2026-07-07 12:19:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:14 | Empty Response: awards data couldn't be fetched for event: Doc2702153470
+[ITEM]    [P3] [Project: 107/276 :: Event: 1/1] 2026-07-07 12:19:14 | Fetching awards Details of Event: Doc2702153418 [Project ID: WS2702153409]
+[ITEM]    [P3] [/events/Doc2702153418/awards] 2026-07-07 12:19:20 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:20 | Empty Response: awards data couldn't be fetched for event: Doc2702153418
+[ITEM]    [P3] [Project: 108/276 :: Event: 1/1] 2026-07-07 12:19:20 | Fetching awards Details of Event: Doc2702446755 [Project ID: WS2702446746]
+[ITEM]    [P3] [/events/Doc2702446755/awards] 2026-07-07 12:19:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:26 | Empty Response: awards data couldn't be fetched for event: Doc2702446755
+[ITEM]    [P3] [Project: 109/276 :: Event: 1/1] 2026-07-07 12:19:26 | Fetching awards Details of Event: Doc2701495362 [Project ID: WS2701495353]
+[ITEM]    [P3] [/events/Doc2701495362/awards] 2026-07-07 12:19:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:32 | Empty Response: awards data couldn't be fetched for event: Doc2701495362
+[ITEM]    [P3] [Project: 110/276 :: Event: 1/1] 2026-07-07 12:19:32 | Fetching awards Details of Event: Doc2701840767 [Project ID: WS2701840758]
+[ITEM]    [P3] [/events/Doc2701840767/awards] 2026-07-07 12:19:38 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:38 | Empty Response: awards data couldn't be fetched for event: Doc2701840767
+[ITEM]    [P3] [Project: 111/276 :: Event: 1/4] 2026-07-07 12:19:38 | Fetching awards Details of Event: Doc2700564009 [Project ID: WS2689897574]
+[ITEM]    [P3] [/events/Doc2700564009/awards] 2026-07-07 12:19:43 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:43 | Empty Response: awards data couldn't be fetched for event: Doc2700564009
+[ITEM]    [P3] [Project: 111/276 :: Event: 2/4] 2026-07-07 12:19:43 | Fetching awards Details of Event: Doc2700360139 [Project ID: WS2689897574]
+[ITEM]    [P3] [/events/Doc2700360139/awards] 2026-07-07 12:19:47 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:19:47 | Empty Response: awards data couldn't be fetched for event: Doc2700360139
+[ITEM]    [P3] [Project: 111/276 :: Event: 3/4] 2026-07-07 12:19:47 | Fetching awards Details of Event: Doc2700360129 [Project ID: WS2689897574]
+[ITEM]    [P3] [/events/Doc2700360129/awards] 2026-07-07 12:19:52 | 1 Records Fetched
+[ITEM]    [P3] [Project: 111/276 :: Event: 4/4] 2026-07-07 12:19:52 | Fetching awards Details of Event: Doc2700360108 [Project ID: WS2689897574]
+[ITEM]    [P3] [/events/Doc2700360108/awards] 2026-07-07 12:19:56 | 1 Records Fetched
+[ITEM]    [P3] [Project: 112/276 :: Event: 1/1] 2026-07-07 12:19:56 | Fetching awards Details of Event: Doc2700563985 [Project ID: WS2700563976]
+[ITEM]    [P3] [/events/Doc2700563985/awards] 2026-07-07 12:20:01 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:01 | Empty Response: awards data couldn't be fetched for event: Doc2700563985
+[ITEM]    [P3] [Project: 113/276 :: Event: 1/1] 2026-07-07 12:20:01 | Fetching awards Details of Event: Doc2639737293 [Project ID: WS2639737284]
+[ITEM]    [P3] [/events/Doc2639737293/awards] 2026-07-07 12:20:06 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:06 | Empty Response: awards data couldn't be fetched for event: Doc2639737293
+[ITEM]    [P3] [Project: 114/276 :: Event: 1/1] 2026-07-07 12:20:06 | Fetching awards Details of Event: Doc2639684255 [Project ID: WS2639684246]
+[ITEM]    [P3] [/events/Doc2639684255/awards] 2026-07-07 12:20:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:13 | Empty Response: awards data couldn't be fetched for event: Doc2639684255
+[ITEM]    [P3] [Project: 115/276 :: Event: 1/1] 2026-07-07 12:20:13 | Fetching awards Details of Event: Doc2639684183 [Project ID: WS2639684174]
+[ITEM]    [P3] [/events/Doc2639684183/awards] 2026-07-07 12:20:17 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:17 | Empty Response: awards data couldn't be fetched for event: Doc2639684183
+[ITEM]    [P3] [Project: 116/276 :: Event: 1/1] 2026-07-07 12:20:17 | Fetching awards Details of Event: Doc2639306460 [Project ID: WS2639306451]
+[ITEM]    [P3] [/events/Doc2639306460/awards] 2026-07-07 12:20:22 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:22 | Empty Response: awards data couldn't be fetched for event: Doc2639306460
+[ITEM]    [P3] [Project: 117/276 :: Event: 1/1] 2026-07-07 12:20:22 | Fetching awards Details of Event: Doc2639306424 [Project ID: WS2639306415]
+[ITEM]    [P3] [/events/Doc2639306424/awards] 2026-07-07 12:20:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:26 | Empty Response: awards data couldn't be fetched for event: Doc2639306424
+[ITEM]    [P3] [Project: 118/276 :: Event: 1/1] 2026-07-07 12:20:26 | Fetching awards Details of Event: Doc2638172295 [Project ID: WS2638172286]
+[ITEM]    [P3] [/events/Doc2638172295/awards] 2026-07-07 12:20:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:32 | Empty Response: awards data couldn't be fetched for event: Doc2638172295
+[ITEM]    [P3] [Project: 119/276 :: Event: 1/1] 2026-07-07 12:20:32 | Fetching awards Details of Event: Doc2638162423 [Project ID: WS2638162414]
+[ITEM]    [P3] [/events/Doc2638162423/awards] 2026-07-07 12:20:37 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:37 | Empty Response: awards data couldn't be fetched for event: Doc2638162423
+[ITEM]    [P3] [Project: 120/276 :: Event: 1/1] 2026-07-07 12:20:37 | Fetching awards Details of Event: Doc2637946298 [Project ID: WS2637946289]
+[ITEM]    [P3] [/events/Doc2637946298/awards] 2026-07-07 12:20:41 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:41 | Empty Response: awards data couldn't be fetched for event: Doc2637946298
+[ITEM]    [P3] [Project: 121/276 :: Event: 1/1] 2026-07-07 12:20:41 | Fetching awards Details of Event: Doc2637325853 [Project ID: WS2637325844]
+[ITEM]    [P3] [/events/Doc2637325853/awards] 2026-07-07 12:20:46 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:46 | Empty Response: awards data couldn't be fetched for event: Doc2637325853
+[ITEM]    [P3] [Project: 122/276 :: Event: 1/1] 2026-07-07 12:20:46 | Fetching awards Details of Event: Doc2633676931 [Project ID: WS2633676922]
+[ITEM]    [P3] [/events/Doc2633676931/awards] 2026-07-07 12:20:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:52 | Empty Response: awards data couldn't be fetched for event: Doc2633676931
+[ITEM]    [P3] [Project: 123/276 :: Event: 1/1] 2026-07-07 12:20:52 | Fetching awards Details of Event: Doc2631035956 [Project ID: WS2631035947]
+[ITEM]    [P3] [/events/Doc2631035956/awards] 2026-07-07 12:20:59 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:20:59 | Empty Response: awards data couldn't be fetched for event: Doc2631035956
+[ITEM]    [P3] [Project: 124/276 :: Event: 1/1] 2026-07-07 12:20:59 | Fetching awards Details of Event: Doc2631654707 [Project ID: WS2631654698]
+[ITEM]    [P3] [/events/Doc2631654707/awards] 2026-07-07 12:21:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:21:05 | Empty Response: awards data couldn't be fetched for event: Doc2631654707
+[ITEM]    [P3] [Project: 125/276 :: Event: 1/1] 2026-07-07 12:21:05 | Fetching awards Details of Event: Doc2628357366 [Project ID: WS2628357357]
+[ITEM]    [P3] [/events/Doc2628357366/awards] 2026-07-07 12:21:10 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:21:10 | Empty Response: awards data couldn't be fetched for event: Doc2628357366
+[ITEM]    [P3] [Project: 126/276 :: Event: 1/1] 2026-07-07 12:21:10 | Fetching awards Details of Event: Doc2623290667 [Project ID: WS2623290661]
+[ITEM]    [P3] [/events/Doc2623290667/awards] 2026-07-07 12:21:15 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:21:15 | Empty Response: awards data couldn't be fetched for event: Doc2623290667
+[ITEM]    [P3] [Project: 127/276 :: Event: 1/1] 2026-07-07 12:21:15 | Fetching awards Details of Event: Doc2618047815 [Project ID: WS2617542840]
+[ITEM]    [P3] [/events/Doc2618047815/awards] 2026-07-07 12:21:22 | 1 Records Fetched
+[ITEM]    [P3] [Project: 128/276 :: Event: 1/1] 2026-07-07 12:21:22 | Fetching awards Details of Event: Doc2617542809 [Project ID: WS2617542800]
+[ITEM]    [P3] [/events/Doc2617542809/awards] 2026-07-07 12:21:29 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:21:29 | Empty Response: awards data couldn't be fetched for event: Doc2617542809
+[ITEM]    [P3] [Project: 129/276 :: Event: 1/1] 2026-07-07 12:21:29 | Fetching awards Details of Event: Doc2616112492 [Project ID: WS2616112486]
+[ITEM]    [P3] [/events/Doc2616112492/awards] 2026-07-07 12:21:35 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:21:35 | Empty Response: awards data couldn't be fetched for event: Doc2616112492
+[ITEM]    [P3] [Project: 130/276 :: Event: 1/2] 2026-07-07 12:21:35 | Fetching awards Details of Event: Doc2616112484 [Project ID: WS2615665493]
+[ITEM]    [P3] [/events/Doc2616112484/awards] 2026-07-07 12:21:42 | 1 Records Fetched
+[ITEM]    [P3] [Project: 130/276 :: Event: 2/2] 2026-07-07 12:21:42 | Fetching awards Details of Event: Doc2615806581 [Project ID: WS2615665493]
+[ITEM]    [P3] [/events/Doc2615806581/awards] 2026-07-07 12:21:48 | 1 Records Fetched
+[ITEM]    [P3] [Project: 131/276 :: Event: 1/1] 2026-07-07 12:21:48 | Fetching awards Details of Event: Doc2615241588 [Project ID: WS2615241579]
+[ITEM]    [P3] [/events/Doc2615241588/awards] 2026-07-07 12:21:54 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:21:54 | Empty Response: awards data couldn't be fetched for event: Doc2615241588
+[ITEM]    [P3] [Project: 132/276 :: Event: 1/1] 2026-07-07 12:21:54 | Fetching awards Details of Event: Doc2606220034 [Project ID: WS2606124347]
+[ITEM]    [P3] [/events/Doc2606220034/awards] 2026-07-07 12:22:01 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:01 | Empty Response: awards data couldn't be fetched for event: Doc2606220034
+[ITEM]    [P3] [Project: 133/276 :: Event: 1/1] 2026-07-07 12:22:01 | Fetching awards Details of Event: Doc2585168870 [Project ID: WS2585168861]
+[ITEM]    [P3] [/events/Doc2585168870/awards] 2026-07-07 12:22:07 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:07 | Empty Response: awards data couldn't be fetched for event: Doc2585168870
+[ITEM]    [P3] [Project: 134/276 :: Event: 1/1] 2026-07-07 12:22:07 | Fetching awards Details of Event: Doc2582532517 [Project ID: WS2582532508]
+[ITEM]    [P3] [/events/Doc2582532517/awards] 2026-07-07 12:22:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:13 | Empty Response: awards data couldn't be fetched for event: Doc2582532517
+[ITEM]    [P3] [Project: 135/276 :: Event: 1/1] 2026-07-07 12:22:13 | Fetching awards Details of Event: Doc2582532490 [Project ID: WS2582532481]
+[ITEM]    [P3] [/events/Doc2582532490/awards] 2026-07-07 12:22:20 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:20 | Empty Response: awards data couldn't be fetched for event: Doc2582532490
+[ITEM]    [P3] [Project: 136/276 :: Event: 1/1] 2026-07-07 12:22:20 | Fetching awards Details of Event: Doc2575721563 [Project ID: WS2575721557]
+[ITEM]    [P3] [/events/Doc2575721563/awards] 2026-07-07 12:22:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:26 | Empty Response: awards data couldn't be fetched for event: Doc2575721563
+[ITEM]    [P3] [Project: 137/276 :: Event: 1/1] 2026-07-07 12:22:26 | Fetching awards Details of Event: Doc2574594640 [Project ID: WS2574594634]
+[ITEM]    [P3] [/events/Doc2574594640/awards] 2026-07-07 12:22:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:32 | Empty Response: awards data couldn't be fetched for event: Doc2574594640
+[ITEM]    [P3] [Project: 138/276 :: Event: 1/1] 2026-07-07 12:22:32 | Fetching awards Details of Event: Doc2574594580 [Project ID: WS2573905371]
+[ITEM]    [P3] [/events/Doc2574594580/awards] 2026-07-07 12:22:39 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:39 | Empty Response: awards data couldn't be fetched for event: Doc2574594580
+[ITEM]    [P3] [Project: 139/276 :: Event: 1/1] 2026-07-07 12:22:39 | Fetching awards Details of Event: Doc2561764371 [Project ID: WS2561764362]
+[ITEM]    [P3] [/events/Doc2561764371/awards] 2026-07-07 12:22:44 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:44 | Empty Response: awards data couldn't be fetched for event: Doc2561764371
+[ITEM]    [P3] [Project: 140/276 :: Event: 1/1] 2026-07-07 12:22:44 | Fetching awards Details of Event: Doc2537414178 [Project ID: WS2537019572]
+[ITEM]    [P3] [/events/Doc2537414178/awards] 2026-07-07 12:22:48 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:48 | Empty Response: awards data couldn't be fetched for event: Doc2537414178
+[ITEM]    [P3] [Project: 141/276 :: Event: 1/1] 2026-07-07 12:22:48 | Fetching awards Details of Event: SYS0121 [Project ID: SYS0244]
+[ITEM]    [P3] [/events/SYS0121/awards] 2026-07-07 12:22:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:52 | Empty Response: awards data couldn't be fetched for event: SYS0121
+[ITEM]    [P3] [Project: 142/276 :: Event: 1/1] 2026-07-07 12:22:52 | Fetching awards Details of Event: Doc2508111814 [Project ID: WS2508111808]
+[ITEM]    [P3] [/events/Doc2508111814/awards] 2026-07-07 12:22:58 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:22:58 | Empty Response: awards data couldn't be fetched for event: Doc2508111814
+[ITEM]    [P3] [Project: 143/276 :: Event: 1/1] 2026-07-07 12:22:58 | Fetching awards Details of Event: Doc2495594683 [Project ID: WS2495594677]
+[ITEM]    [P3] [/events/Doc2495594683/awards] 2026-07-07 12:23:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:05 | Empty Response: awards data couldn't be fetched for event: Doc2495594683
+[ITEM]    [P3] [Project: 144/276 :: Event: 1/1] 2026-07-07 12:23:05 | Fetching awards Details of Event: Doc2485569944 [Project ID: WS2485569938]
+[ITEM]    [P3] [/events/Doc2485569944/awards] 2026-07-07 12:23:09 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:09 | Empty Response: awards data couldn't be fetched for event: Doc2485569944
+[ITEM]    [P3] [Project: 145/276 :: Event: 1/1] 2026-07-07 12:23:09 | Fetching awards Details of Event: Doc2483696916 [Project ID: WS2483696910]
+[ITEM]    [P3] [/events/Doc2483696916/awards] 2026-07-07 12:23:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:13 | Empty Response: awards data couldn't be fetched for event: Doc2483696916
+[ITEM]    [P3] [Project: 146/276 :: Event: 1/1] 2026-07-07 12:23:13 | Fetching awards Details of Event: Doc2483696887 [Project ID: WS2483696881]
+[ITEM]    [P3] [/events/Doc2483696887/awards] 2026-07-07 12:23:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:18 | Empty Response: awards data couldn't be fetched for event: Doc2483696887
+[ITEM]    [P3] [Project: 147/276 :: Event: 1/1] 2026-07-07 12:23:18 | Fetching awards Details of Event: Doc2479084537 [Project ID: WS2479084531]
+[ITEM]    [P3] [/events/Doc2479084537/awards] 2026-07-07 12:23:23 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:23 | Empty Response: awards data couldn't be fetched for event: Doc2479084537
+[ITEM]    [P3] [Project: 148/276 :: Event: 1/1] 2026-07-07 12:23:23 | Fetching awards Details of Event: Doc2479072311 [Project ID: WS2479072305]
+[ITEM]    [P3] [/events/Doc2479072311/awards] 2026-07-07 12:23:28 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:28 | Empty Response: awards data couldn't be fetched for event: Doc2479072311
+[ITEM]    [P3] [Project: 149/276 :: Event: 1/1] 2026-07-07 12:23:28 | Fetching awards Details of Event: Doc2476367498 [Project ID: WS2476367492]
+[ITEM]    [P3] [/events/Doc2476367498/awards] 2026-07-07 12:23:34 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:34 | Empty Response: awards data couldn't be fetched for event: Doc2476367498
+[ITEM]    [P3] [Project: 150/276 :: Event: 1/1] 2026-07-07 12:23:34 | Fetching awards Details of Event: Doc2470260212 [Project ID: WS2470260206]
+[ITEM]    [P3] [/events/Doc2470260212/awards] 2026-07-07 12:23:41 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:41 | Empty Response: awards data couldn't be fetched for event: Doc2470260212
+[ITEM]    [P3] [Project: 151/276 :: Event: 1/1] 2026-07-07 12:23:41 | Fetching awards Details of Event: Doc2465512818 [Project ID: WS2465512812]
+[ITEM]    [P3] [/events/Doc2465512818/awards] 2026-07-07 12:23:47 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:47 | Empty Response: awards data couldn't be fetched for event: Doc2465512818
+[ITEM]    [P3] [Project: 152/276 :: Event: 1/1] 2026-07-07 12:23:47 | Fetching awards Details of Event: Doc2465421268 [Project ID: WS2465421259]
+[ITEM]    [P3] [/events/Doc2465421268/awards] 2026-07-07 12:23:54 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:23:54 | Empty Response: awards data couldn't be fetched for event: Doc2465421268
+[ITEM]    [P3] [Project: 153/276 :: Event: 1/1] 2026-07-07 12:23:54 | Fetching awards Details of Event: Doc2443134516 [Project ID: WS2443134507]
+[ITEM]    [P3] [/events/Doc2443134516/awards] 2026-07-07 12:24:01 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:01 | Empty Response: awards data couldn't be fetched for event: Doc2443134516
+[ITEM]    [P3] [Project: 154/276 :: Event: 1/1] 2026-07-07 12:24:01 | Fetching awards Details of Event: Doc2438524790 [Project ID: WS2438524781]
+[ITEM]    [P3] [/events/Doc2438524790/awards] 2026-07-07 12:24:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:05 | Empty Response: awards data couldn't be fetched for event: Doc2438524790
+[ITEM]    [P3] [Project: 155/276 :: Event: 1/1] 2026-07-07 12:24:05 | Fetching awards Details of Event: Doc2438221393 [Project ID: WS2438221384]
+[ITEM]    [P3] [/events/Doc2438221393/awards] 2026-07-07 12:24:09 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:09 | Empty Response: awards data couldn't be fetched for event: Doc2438221393
+[ITEM]    [P3] [Project: 156/276 :: Event: 1/1] 2026-07-07 12:24:09 | Fetching awards Details of Event: Doc2435842577 [Project ID: WS2435766168]
+[ITEM]    [P3] [/events/Doc2435842577/awards] 2026-07-07 12:24:14 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:14 | Empty Response: awards data couldn't be fetched for event: Doc2435842577
+[ITEM]    [P3] [Project: 157/276 :: Event: 1/1] 2026-07-07 12:24:14 | Fetching awards Details of Event: Doc2434926336 [Project ID: WS2434926327]
+[ITEM]    [P3] [/events/Doc2434926336/awards] 2026-07-07 12:24:20 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:20 | Empty Response: awards data couldn't be fetched for event: Doc2434926336
+[ITEM]    [P3] [Project: 158/276 :: Event: 1/1] 2026-07-07 12:24:20 | Fetching awards Details of Event: Doc2434003024 [Project ID: WS2434003015]
+[ITEM]    [P3] [/events/Doc2434003024/awards] 2026-07-07 12:24:27 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:27 | Empty Response: awards data couldn't be fetched for event: Doc2434003024
+[ITEM]    [P3] [Project: 159/276 :: Event: 1/1] 2026-07-07 12:24:27 | Fetching awards Details of Event: Doc2431177344 [Project ID: WS2431177335]
+[ITEM]    [P3] [/events/Doc2431177344/awards] 2026-07-07 12:24:33 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:33 | Empty Response: awards data couldn't be fetched for event: Doc2431177344
+[ITEM]    [P3] [Project: 160/276 :: Event: 1/1] 2026-07-07 12:24:33 | Fetching awards Details of Event: Doc2431177294 [Project ID: WS2431177285]
+[ITEM]    [P3] [/events/Doc2431177294/awards] 2026-07-07 12:24:40 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:40 | Empty Response: awards data couldn't be fetched for event: Doc2431177294
+[ITEM]    [P3] [Project: 161/276 :: Event: 1/1] 2026-07-07 12:24:40 | Fetching awards Details of Event: Doc2431090269 [Project ID: WS2431090260]
+[ITEM]    [P3] [/events/Doc2431090269/awards] 2026-07-07 12:24:47 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:47 | Empty Response: awards data couldn't be fetched for event: Doc2431090269
+[ITEM]    [P3] [Project: 162/276 :: Event: 1/1] 2026-07-07 12:24:47 | Fetching awards Details of Event: Doc2429433565 [Project ID: WS2429433556]
+[ITEM]    [P3] [/events/Doc2429433565/awards] 2026-07-07 12:24:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:52 | Empty Response: awards data couldn't be fetched for event: Doc2429433565
+[ITEM]    [P3] [Project: 163/276 :: Event: 1/1] 2026-07-07 12:24:52 | Fetching awards Details of Event: Doc2429433530 [Project ID: WS2429433521]
+[ITEM]    [P3] [/events/Doc2429433530/awards] 2026-07-07 12:24:56 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:24:56 | Empty Response: awards data couldn't be fetched for event: Doc2429433530
+[ITEM]    [P3] [Project: 164/276 :: Event: 1/1] 2026-07-07 12:24:56 | Fetching awards Details of Event: Doc2429433507 [Project ID: WS2429433498]
+[ITEM]    [P3] [/events/Doc2429433507/awards] 2026-07-07 12:25:01 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:01 | Empty Response: awards data couldn't be fetched for event: Doc2429433507
+[ITEM]    [P3] [Project: 165/276 :: Event: 1/1] 2026-07-07 12:25:01 | Fetching awards Details of Event: Doc2428961121 [Project ID: WS2428961112]
+[ITEM]    [P3] [/events/Doc2428961121/awards] 2026-07-07 12:25:06 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:06 | Empty Response: awards data couldn't be fetched for event: Doc2428961121
+[ITEM]    [P3] [Project: 166/276 :: Event: 1/1] 2026-07-07 12:25:06 | Fetching awards Details of Event: Doc2427077076 [Project ID: WS2426989367]
+[ITEM]    [P3] [/events/Doc2427077076/awards] 2026-07-07 12:25:10 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:10 | Empty Response: awards data couldn't be fetched for event: Doc2427077076
+[ITEM]    [P3] [Project: 167/276 :: Event: 1/1] 2026-07-07 12:25:10 | Fetching awards Details of Event: Doc2426989340 [Project ID: WS2426989331]
+[ITEM]    [P3] [/events/Doc2426989340/awards] 2026-07-07 12:25:14 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:14 | Empty Response: awards data couldn't be fetched for event: Doc2426989340
+[ITEM]    [P3] [Project: 168/276 :: Event: 1/1] 2026-07-07 12:25:14 | Fetching awards Details of Event: Doc2426989315 [Project ID: WS2426989306]
+[ITEM]    [P3] [/events/Doc2426989315/awards] 2026-07-07 12:25:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:18 | Empty Response: awards data couldn't be fetched for event: Doc2426989315
+[ITEM]    [P3] [Project: 169/276 :: Event: 1/1] 2026-07-07 12:25:18 | Fetching awards Details of Event: Doc2425300086 [Project ID: WS2425300077]
+[ITEM]    [P3] [/events/Doc2425300086/awards] 2026-07-07 12:25:23 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:23 | Empty Response: awards data couldn't be fetched for event: Doc2425300086
+[ITEM]    [P3] [Project: 170/276 :: Event: 1/1] 2026-07-07 12:25:23 | Fetching awards Details of Event: Doc2425290265 [Project ID: WS2425290256]
+[ITEM]    [P3] [/events/Doc2425290265/awards] 2026-07-07 12:25:29 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:29 | Empty Response: awards data couldn't be fetched for event: Doc2425290265
+[ITEM]    [P3] [Project: 171/276 :: Event: 1/1] 2026-07-07 12:25:29 | Fetching awards Details of Event: Doc2425290229 [Project ID: WS2425290220]
+[ITEM]    [P3] [/events/Doc2425290229/awards] 2026-07-07 12:25:35 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:35 | Empty Response: awards data couldn't be fetched for event: Doc2425290229
+[ITEM]    [P3] [Project: 172/276 :: Event: 1/1] 2026-07-07 12:25:35 | Fetching awards Details of Event: Doc2425290208 [Project ID: WS2425290199]
+[ITEM]    [P3] [/events/Doc2425290208/awards] 2026-07-07 12:25:40 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:40 | Empty Response: awards data couldn't be fetched for event: Doc2425290208
+[ITEM]    [P3] [Project: 173/276 :: Event: 1/1] 2026-07-07 12:25:40 | Fetching awards Details of Event: Doc2424966371 [Project ID: WS2424966362]
+[ITEM]    [P3] [/events/Doc2424966371/awards] 2026-07-07 12:25:44 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:44 | Empty Response: awards data couldn't be fetched for event: Doc2424966371
+[ITEM]    [P3] [Project: 174/276 :: Event: 1/1] 2026-07-07 12:25:44 | Fetching awards Details of Event: Doc2425246621 [Project ID: WS2425246612]
+[ITEM]    [P3] [/events/Doc2425246621/awards] 2026-07-07 12:25:49 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:49 | Empty Response: awards data couldn't be fetched for event: Doc2425246621
+[ITEM]    [P3] [Project: 175/276 :: Event: 1/1] 2026-07-07 12:25:49 | Fetching awards Details of Event: Doc2425019852 [Project ID: WS2425019843]
+[ITEM]    [P3] [/events/Doc2425019852/awards] 2026-07-07 12:25:54 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:54 | Empty Response: awards data couldn't be fetched for event: Doc2425019852
+[ITEM]    [P3] [Project: 176/276 :: Event: 1/1] 2026-07-07 12:25:54 | Fetching awards Details of Event: Doc2424941043 [Project ID: WS2424941034]
+[ITEM]    [P3] [/events/Doc2424941043/awards] 2026-07-07 12:25:58 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:25:58 | Empty Response: awards data couldn't be fetched for event: Doc2424941043
+[ITEM]    [P3] [Project: 177/276 :: Event: 1/1] 2026-07-07 12:25:58 | Fetching awards Details of Event: Doc2424941006 [Project ID: WS2424940997]
+[ITEM]    [P3] [/events/Doc2424941006/awards] 2026-07-07 12:26:04 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:04 | Empty Response: awards data couldn't be fetched for event: Doc2424941006
+[ITEM]    [P3] [Project: 178/276 :: Event: 1/1] 2026-07-07 12:26:04 | Fetching awards Details of Event: Doc2424940980 [Project ID: WS2424842871]
+[ITEM]    [P3] [/events/Doc2424940980/awards] 2026-07-07 12:26:10 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:10 | Empty Response: awards data couldn't be fetched for event: Doc2424940980
+[ITEM]    [P3] [Project: 179/276 :: Event: 1/1] 2026-07-07 12:26:10 | Fetching awards Details of Event: Doc2424504171 [Project ID: WS2424504162]
+[ITEM]    [P3] [/events/Doc2424504171/awards] 2026-07-07 12:26:16 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:16 | Empty Response: awards data couldn't be fetched for event: Doc2424504171
+[ITEM]    [P3] [Project: 180/276 :: Event: 1/1] 2026-07-07 12:26:16 | Fetching awards Details of Event: Doc2424504099 [Project ID: WS2424504090]
+[ITEM]    [P3] [/events/Doc2424504099/awards] 2026-07-07 12:26:21 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:21 | Empty Response: awards data couldn't be fetched for event: Doc2424504099
+[ITEM]    [P3] [Project: 181/276 :: Event: 1/1] 2026-07-07 12:26:21 | Fetching awards Details of Event: Doc2424177462 [Project ID: WS2424177453]
+[ITEM]    [P3] [/events/Doc2424177462/awards] 2026-07-07 12:26:25 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:25 | Empty Response: awards data couldn't be fetched for event: Doc2424177462
+[ITEM]    [P3] [Project: 182/276 :: Event: 1/1] 2026-07-07 12:26:25 | Fetching awards Details of Event: Doc2420425474 [Project ID: WS2419719465]
+[ITEM]    [P3] [/events/Doc2420425474/awards] 2026-07-07 12:26:31 | 1 Records Fetched
+[ITEM]    [P3] [Project: 183/276 :: Event: 1/1] 2026-07-07 12:26:31 | Fetching awards Details of Event: Doc2419719439 [Project ID: WS2419719430]
+[ITEM]    [P3] [/events/Doc2419719439/awards] 2026-07-07 12:26:37 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:37 | Empty Response: awards data couldn't be fetched for event: Doc2419719439
+[ITEM]    [P3] [Project: 184/276 :: Event: 1/1] 2026-07-07 12:26:37 | Fetching awards Details of Event: SYS0119 [Project ID: SYS0238]
+[ITEM]    [P3] [/events/SYS0119/awards] 2026-07-07 12:26:44 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:44 | Empty Response: awards data couldn't be fetched for event: SYS0119
+[ITEM]    [P3] [Project: 185/276 :: Event: 1/1] 2026-07-07 12:26:44 | Fetching awards Details of Event: SYS0120 [Project ID: SYS0239]
+[ITEM]    [P3] [/events/SYS0120/awards] 2026-07-07 12:26:50 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:50 | Empty Response: awards data couldn't be fetched for event: SYS0120
+[ITEM]    [P3] [Project: 186/276 :: Event: 1/1] 2026-07-07 12:26:50 | Fetching awards Details of Event: Doc2360005721 [Project ID: WS2360005712]
+[ITEM]    [P3] [/events/Doc2360005721/awards] 2026-07-07 12:26:55 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:55 | Empty Response: awards data couldn't be fetched for event: Doc2360005721
+[ITEM]    [P3] [Project: 187/276 :: Event: 1/1] 2026-07-07 12:26:55 | Fetching awards Details of Event: Doc2335581292 [Project ID: WS2335581283]
+[ITEM]    [P3] [/events/Doc2335581292/awards] 2026-07-07 12:26:59 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:26:59 | Empty Response: awards data couldn't be fetched for event: Doc2335581292
+[ITEM]    [P3] [Project: 188/276 :: Event: 1/1] 2026-07-07 12:26:59 | Fetching awards Details of Event: Doc2335444371 [Project ID: WS2335444362]
+[ITEM]    [P3] [/events/Doc2335444371/awards] 2026-07-07 12:27:04 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:04 | Empty Response: awards data couldn't be fetched for event: Doc2335444371
+[ITEM]    [P3] [Project: 189/276 :: Event: 1/1] 2026-07-07 12:27:04 | Fetching awards Details of Event: Doc2335444325 [Project ID: WS2335444316]
+[ITEM]    [P3] [/events/Doc2335444325/awards] 2026-07-07 12:27:09 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:09 | Empty Response: awards data couldn't be fetched for event: Doc2335444325
+[ITEM]    [P3] [Project: 190/276 :: Event: 1/1] 2026-07-07 12:27:09 | Fetching awards Details of Event: Doc2335050902 [Project ID: WS2335050893]
+[ITEM]    [P3] [/events/Doc2335050902/awards] 2026-07-07 12:27:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:13 | Empty Response: awards data couldn't be fetched for event: Doc2335050902
+[ITEM]    [P3] [Project: 191/276 :: Event: 1/1] 2026-07-07 12:27:13 | Fetching awards Details of Event: Doc2334961275 [Project ID: WS2334895466]
+[ITEM]    [P3] [/events/Doc2334961275/awards] 2026-07-07 12:27:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:18 | Empty Response: awards data couldn't be fetched for event: Doc2334961275
+[ITEM]    [P3] [Project: 192/276 :: Event: 1/1] 2026-07-07 12:27:18 | Fetching awards Details of Event: Doc2334850953 [Project ID: WS2334850944]
+[ITEM]    [P3] [/events/Doc2334850953/awards] 2026-07-07 12:27:22 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:22 | Empty Response: awards data couldn't be fetched for event: Doc2334850953
+[ITEM]    [P3] [Project: 193/276 :: Event: 1/1] 2026-07-07 12:27:22 | Fetching awards Details of Event: Doc2334822003 [Project ID: WS2334821994]
+[ITEM]    [P3] [/events/Doc2334822003/awards] 2026-07-07 12:27:26 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:26 | Empty Response: awards data couldn't be fetched for event: Doc2334822003
+[ITEM]    [P3] [Project: 194/276 :: Event: 1/1] 2026-07-07 12:27:26 | Fetching awards Details of Event: Doc2334806280 [Project ID: WS2334784171]
+[ITEM]    [P3] [/events/Doc2334806280/awards] 2026-07-07 12:27:30 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:30 | Empty Response: awards data couldn't be fetched for event: Doc2334806280
+[ITEM]    [P3] [Project: 195/276 :: Event: 1/1] 2026-07-07 12:27:30 | Fetching awards Details of Event: Doc2334772061 [Project ID: WS2334772052]
+[ITEM]    [P3] [/events/Doc2334772061/awards] 2026-07-07 12:27:34 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:34 | Empty Response: awards data couldn't be fetched for event: Doc2334772061
+[ITEM]    [P3] [Project: 196/276 :: Event: 1/1] 2026-07-07 12:27:34 | Fetching awards Details of Event: Doc2333706013 [Project ID: WS2333706004]
+[ITEM]    [P3] [/events/Doc2333706013/awards] 2026-07-07 12:27:38 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:38 | Empty Response: awards data couldn't be fetched for event: Doc2333706013
+[ITEM]    [P3] [Project: 197/276 :: Event: 1/1] 2026-07-07 12:27:38 | Fetching awards Details of Event: Doc2333705977 [Project ID: WS2333675368]
+[ITEM]    [P3] [/events/Doc2333705977/awards] 2026-07-07 12:27:44 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:44 | Empty Response: awards data couldn't be fetched for event: Doc2333705977
+[ITEM]    [P3] [Project: 198/276 :: Event: 1/1] 2026-07-07 12:27:44 | Fetching awards Details of Event: Doc2333675357 [Project ID: WS2333675348]
+[ITEM]    [P3] [/events/Doc2333675357/awards] 2026-07-07 12:27:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:52 | Empty Response: awards data couldn't be fetched for event: Doc2333675357
+[ITEM]    [P3] [Project: 199/276 :: Event: 1/1] 2026-07-07 12:27:52 | Fetching awards Details of Event: Doc2333642831 [Project ID: WS2333642822]
+[ITEM]    [P3] [/events/Doc2333642831/awards] 2026-07-07 12:27:59 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:27:59 | Empty Response: awards data couldn't be fetched for event: Doc2333642831
+[ITEM]    [P3] [Project: 200/276 :: Event: 1/1] 2026-07-07 12:27:59 | Fetching awards Details of Event: Doc2333642810 [Project ID: WS2333642801]
+[ITEM]    [P3] [/events/Doc2333642810/awards] 2026-07-07 12:28:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:05 | Empty Response: awards data couldn't be fetched for event: Doc2333642810
+[ITEM]    [P3] [Project: 201/276 :: Event: 1/1] 2026-07-07 12:28:05 | Fetching awards Details of Event: Doc2333634448 [Project ID: WS2333634439]
+[ITEM]    [P3] [/events/Doc2333634448/awards] 2026-07-07 12:28:12 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:12 | Empty Response: awards data couldn't be fetched for event: Doc2333634448
+[ITEM]    [P3] [Project: 202/276 :: Event: 1/1] 2026-07-07 12:28:12 | Fetching awards Details of Event: Doc2333634409 [Project ID: WS2333634400]
+[ITEM]    [P3] [/events/Doc2333634409/awards] 2026-07-07 12:28:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:18 | Empty Response: awards data couldn't be fetched for event: Doc2333634409
+[ITEM]    [P3] [Project: 203/276 :: Event: 1/1] 2026-07-07 12:28:18 | Fetching awards Details of Event: Doc2333581147 [Project ID: WS2333581138]
+[ITEM]    [P3] [/events/Doc2333581147/awards] 2026-07-07 12:28:24 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:24 | Empty Response: awards data couldn't be fetched for event: Doc2333581147
+[ITEM]    [P3] [Project: 204/276 :: Event: 1/1] 2026-07-07 12:28:24 | Fetching awards Details of Event: Doc2333581122 [Project ID: WS2333581113]
+[ITEM]    [P3] [/events/Doc2333581122/awards] 2026-07-07 12:28:30 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:30 | Empty Response: awards data couldn't be fetched for event: Doc2333581122
+[ITEM]    [P3] [Project: 205/276 :: Event: 1/1] 2026-07-07 12:28:30 | Fetching awards Details of Event: Doc2333149084 [Project ID: WS2333149075]
+[ITEM]    [P3] [/events/Doc2333149084/awards] 2026-07-07 12:28:36 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:36 | Empty Response: awards data couldn't be fetched for event: Doc2333149084
+[ITEM]    [P3] [Project: 206/276 :: Event: 1/1] 2026-07-07 12:28:36 | Fetching awards Details of Event: Doc2322916020 [Project ID: WS2322916011]
+[ITEM]    [P3] [/events/Doc2322916020/awards] 2026-07-07 12:28:41 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:41 | Empty Response: awards data couldn't be fetched for event: Doc2322916020
+[ITEM]    [P3] [Project: 207/276 :: Event: 1/1] 2026-07-07 12:28:41 | Fetching awards Details of Event: Doc2322915987 [Project ID: WS2322915978]
+[INFO]    [P3] 2026-07-07 12:28:47 | Sourcing Event Access Token Fetched
+[ITEM]    [P3] [/events/Doc2322915987/awards] 2026-07-07 12:28:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:52 | Empty Response: awards data couldn't be fetched for event: Doc2322915987
+[ITEM]    [P3] [Project: 208/276 :: Event: 1/1] 2026-07-07 12:28:52 | Fetching awards Details of Event: Doc2313600334 [Project ID: WS2313600325]
+[ITEM]    [P3] [/events/Doc2313600334/awards] 2026-07-07 12:28:56 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:28:56 | Empty Response: awards data couldn't be fetched for event: Doc2313600334
+[ITEM]    [P3] [Project: 209/276 :: Event: 1/1] 2026-07-07 12:28:56 | Fetching awards Details of Event: Doc2313382684 [Project ID: WS2313382675]
+[ITEM]    [P3] [/events/Doc2313382684/awards] 2026-07-07 12:29:03 | 1 Records Fetched
+[ITEM]    [P3] [Project: 210/276 :: Event: 1/1] 2026-07-07 12:29:03 | Fetching awards Details of Event: Doc2313207285 [Project ID: WS2313207276]
+[ITEM]    [P3] [/events/Doc2313207285/awards] 2026-07-07 12:29:09 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:09 | Empty Response: awards data couldn't be fetched for event: Doc2313207285
+[ITEM]    [P3] [Project: 211/276 :: Event: 1/1] 2026-07-07 12:29:09 | Fetching awards Details of Event: Doc2312493337 [Project ID: WS2312493328]
+[ITEM]    [P3] [/events/Doc2312493337/awards] 2026-07-07 12:29:15 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:15 | Empty Response: awards data couldn't be fetched for event: Doc2312493337
+[ITEM]    [P3] [Project: 212/276 :: Event: 1/1] 2026-07-07 12:29:15 | Fetching awards Details of Event: Doc2312493299 [Project ID: WS2312493290]
+[ITEM]    [P3] [/events/Doc2312493299/awards] 2026-07-07 12:29:22 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:22 | Empty Response: awards data couldn't be fetched for event: Doc2312493299
+[ITEM]    [P3] [Project: 213/276 :: Event: 1/1] 2026-07-07 12:29:22 | Fetching awards Details of Event: Doc2313096864 [Project ID: WS2313096855]
+[ITEM]    [P3] [/events/Doc2313096864/awards] 2026-07-07 12:29:28 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:28 | Empty Response: awards data couldn't be fetched for event: Doc2313096864
+[ITEM]    [P3] [Project: 214/276 :: Event: 1/1] 2026-07-07 12:29:28 | Fetching awards Details of Event: Doc2313096844 [Project ID: WS2313096835]
+[ITEM]    [P3] [/events/Doc2313096844/awards] 2026-07-07 12:29:34 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:34 | Empty Response: awards data couldn't be fetched for event: Doc2313096844
+[ITEM]    [P3] [Project: 215/276 :: Event: 1/1] 2026-07-07 12:29:34 | Fetching awards Details of Event: Doc2312972951 [Project ID: WS2312972942]
+[ITEM]    [P3] [/events/Doc2312972951/awards] 2026-07-07 12:29:40 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:40 | Empty Response: awards data couldn't be fetched for event: Doc2312972951
+[ITEM]    [P3] [Project: 216/276 :: Event: 1/1] 2026-07-07 12:29:40 | Fetching awards Details of Event: Doc2312972918 [Project ID: WS2312972909]
+[ITEM]    [P3] [/events/Doc2312972918/awards] 2026-07-07 12:29:46 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:46 | Empty Response: awards data couldn't be fetched for event: Doc2312972918
+[ITEM]    [P3] [Project: 217/276 :: Event: 1/1] 2026-07-07 12:29:46 | Fetching awards Details of Event: Doc2310784506 [Project ID: WS2310784497]
+[ITEM]    [P3] [/events/Doc2310784506/awards] 2026-07-07 12:29:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:52 | Empty Response: awards data couldn't be fetched for event: Doc2310784506
+[ITEM]    [P3] [Project: 218/276 :: Event: 1/1] 2026-07-07 12:29:52 | Fetching awards Details of Event: Doc2310745437 [Project ID: WS2310745428]
+[ITEM]    [P3] [/events/Doc2310745437/awards] 2026-07-07 12:29:59 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:29:59 | Empty Response: awards data couldn't be fetched for event: Doc2310745437
+[ITEM]    [P3] [Project: 219/276 :: Event: 1/1] 2026-07-07 12:29:59 | Fetching awards Details of Event: Doc2300475027 [Project ID: WS2300475018]
+[ITEM]    [P3] [/events/Doc2300475027/awards] 2026-07-07 12:30:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:05 | Empty Response: awards data couldn't be fetched for event: Doc2300475027
+[ITEM]    [P3] [Project: 220/276 :: Event: 1/1] 2026-07-07 12:30:05 | Fetching awards Details of Event: Doc2012074766 [Project ID: WS2012074758]
+[ITEM]    [P3] [/events/Doc2012074766/awards] 2026-07-07 12:30:12 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:12 | Empty Response: awards data couldn't be fetched for event: Doc2012074766
+[ITEM]    [P3] [Project: 221/276 :: Event: 1/1] 2026-07-07 12:30:12 | Fetching awards Details of Event: Doc2011903571 [Project ID: WS2011903563]
+[ITEM]    [P3] [/events/Doc2011903571/awards] 2026-07-07 12:30:18 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:18 | Empty Response: awards data couldn't be fetched for event: Doc2011903571
+[ITEM]    [P3] [Project: 222/276 :: Event: 1/1] 2026-07-07 12:30:18 | Fetching awards Details of Event: Doc2002201134 [Project ID: WS2002201126]
+[ITEM]    [P3] [/events/Doc2002201134/awards] 2026-07-07 12:30:24 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:24 | Empty Response: awards data couldn't be fetched for event: Doc2002201134
+[ITEM]    [P3] [Project: 223/276 :: Event: 1/1] 2026-07-07 12:30:24 | Fetching awards Details of Event: Doc2002146375 [Project ID: WS2002021467]
+[ITEM]    [P3] [/events/Doc2002146375/awards] 2026-07-07 12:30:30 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:30 | Empty Response: awards data couldn't be fetched for event: Doc2002146375
+[ITEM]    [P3] [Project: 224/276 :: Event: 1/1] 2026-07-07 12:30:30 | Fetching awards Details of Event: Doc1916118842 [Project ID: WS1916118833]
+[ITEM]    [P3] [/events/Doc1916118842/awards] 2026-07-07 12:30:37 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:37 | Empty Response: awards data couldn't be fetched for event: Doc1916118842
+[ITEM]    [P3] [Project: 225/276 :: Event: 1/1] 2026-07-07 12:30:37 | Fetching awards Details of Event: Doc1403251978 [Project ID: WS1403245569]
+[ITEM]    [P3] [/events/Doc1403251978/awards] 2026-07-07 12:30:43 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:43 | Empty Response: awards data couldn't be fetched for event: Doc1403251978
+[ITEM]    [P3] [Project: 226/276 :: Event: 1/1] 2026-07-07 12:30:43 | Fetching awards Details of Event: Doc1403245538 [Project ID: WS1403245529]
+[ITEM]    [P3] [/events/Doc1403245538/awards] 2026-07-07 12:30:49 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:49 | Empty Response: awards data couldn't be fetched for event: Doc1403245538
+[ITEM]    [P3] [Project: 227/276 :: Event: 1/2] 2026-07-07 12:30:49 | Fetching awards Details of Event: Doc1316824223 [Project ID: CW2220824]
+[ITEM]    [P3] [/events/Doc1316824223/awards] 2026-07-07 12:30:55 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:30:55 | Empty Response: awards data couldn't be fetched for event: Doc1316824223
+[ITEM]    [P3] [Project: 227/276 :: Event: 2/2] 2026-07-07 12:30:55 | Fetching awards Details of Event: Doc1316824219 [Project ID: CW2220824]
+[ITEM]    [P3] [/events/Doc1316824219/awards] 2026-07-07 12:31:02 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:02 | Empty Response: awards data couldn't be fetched for event: Doc1316824219
+[ITEM]    [P3] [Project: 228/276 :: Event: 1/1] 2026-07-07 12:31:02 | Fetching awards Details of Event: Doc1074408280 [Project ID: WS1074407871]
+[ITEM]    [P3] [/events/Doc1074408280/awards] 2026-07-07 12:31:08 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:08 | Empty Response: awards data couldn't be fetched for event: Doc1074408280
+[ITEM]    [P3] [Project: 229/276 :: Event: 1/1] 2026-07-07 12:31:08 | Fetching awards Details of Event: Doc1055353742 [Project ID: WS1055286339]
+[ITEM]    [P3] [/events/Doc1055353742/awards] 2026-07-07 12:31:14 | 1 Records Fetched
+[ITEM]    [P3] [Project: 230/276 :: Event: 1/2] 2026-07-07 12:31:14 | Fetching awards Details of Event: Doc1042391078 [Project ID: WS1042383082]
+[ITEM]    [P3] [/events/Doc1042391078/awards] 2026-07-07 12:31:20 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:20 | Empty Response: awards data couldn't be fetched for event: Doc1042391078
+[ITEM]    [P3] [Project: 230/276 :: Event: 2/2] 2026-07-07 12:31:20 | Fetching awards Details of Event: Doc1054734581 [Project ID: WS1042383082]
+[ITEM]    [P3] [/events/Doc1054734581/awards] 2026-07-07 12:31:27 | 1 Records Fetched
+[ITEM]    [P3] [Project: 231/276 :: Event: 1/1] 2026-07-07 12:31:27 | Fetching awards Details of Event: Doc1035408658 [Project ID: WS1035408649]
+[ITEM]    [P3] [/events/Doc1035408658/awards] 2026-07-07 12:31:33 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:33 | Empty Response: awards data couldn't be fetched for event: Doc1035408658
+[ITEM]    [P3] [Project: 232/276 :: Event: 1/1] 2026-07-07 12:31:33 | Fetching awards Details of Event: Doc1035207222 [Project ID: WS1035207213]
+[ITEM]    [P3] [/events/Doc1035207222/awards] 2026-07-07 12:31:39 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:39 | Empty Response: awards data couldn't be fetched for event: Doc1035207222
+[ITEM]    [P3] [Project: 233/276 :: Event: 1/1] 2026-07-07 12:31:39 | Fetching awards Details of Event: Doc1035190967 [Project ID: WS1035190884]
+[ITEM]    [P3] [/events/Doc1035190967/awards] 2026-07-07 12:31:46 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:46 | Empty Response: awards data couldn't be fetched for event: Doc1035190967
+[ITEM]    [P3] [Project: 234/276 :: Event: 1/1] 2026-07-07 12:31:46 | Fetching awards Details of Event: Doc1034587356 [Project ID: WS1034587347]
+[ITEM]    [P3] [/events/Doc1034587356/awards] 2026-07-07 12:31:52 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:52 | Empty Response: awards data couldn't be fetched for event: Doc1034587356
+[ITEM]    [P3] [Project: 235/276 :: Event: 1/1] 2026-07-07 12:31:52 | Fetching awards Details of Event: Doc1029208839 [Project ID: WS1029208830]
+[ITEM]    [P3] [/events/Doc1029208839/awards] 2026-07-07 12:31:59 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:31:59 | Empty Response: awards data couldn't be fetched for event: Doc1029208839
+[ITEM]    [P3] [Project: 236/276 :: Event: 1/1] 2026-07-07 12:31:59 | Fetching awards Details of Event: Doc1024595418 [Project ID: WS1024595409]
+[ITEM]    [P3] [/events/Doc1024595418/awards] 2026-07-07 12:32:05 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:05 | Empty Response: awards data couldn't be fetched for event: Doc1024595418
+[ITEM]    [P3] [Project: 237/276 :: Event: 1/1] 2026-07-07 12:32:05 | Fetching awards Details of Event: Doc1016513169 [Project ID: WS1016513160]
+[ITEM]    [P3] [/events/Doc1016513169/awards] 2026-07-07 12:32:11 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:11 | Empty Response: awards data couldn't be fetched for event: Doc1016513169
+[ITEM]    [P3] [Project: 238/276 :: Event: 1/1] 2026-07-07 12:32:11 | Fetching awards Details of Event: Doc1017421363 [Project ID: WS1015213751]
+[ITEM]    [P3] [/events/Doc1017421363/awards] 2026-07-07 12:32:17 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:17 | Empty Response: awards data couldn't be fetched for event: Doc1017421363
+[ITEM]    [P3] [Project: 239/276 :: Event: 1/1] 2026-07-07 12:32:17 | Fetching awards Details of Event: Doc1015065098 [Project ID: WS1015065089]
+[ITEM]    [P3] [/events/Doc1015065098/awards] 2026-07-07 12:32:23 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:23 | Empty Response: awards data couldn't be fetched for event: Doc1015065098
+[ITEM]    [P3] [Project: 240/276 :: Event: 1/1] 2026-07-07 12:32:23 | Fetching awards Details of Event: Doc1013728699 [Project ID: WS1013728690]
+[ITEM]    [P3] [/events/Doc1013728699/awards] 2026-07-07 12:32:29 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:29 | Empty Response: awards data couldn't be fetched for event: Doc1013728699
+[ITEM]    [P3] [Project: 241/276 :: Event: 1/1] 2026-07-07 12:32:29 | Fetching awards Details of Event: Doc1013565697 [Project ID: WS1013565688]
+[ITEM]    [P3] [/events/Doc1013565697/awards] 2026-07-07 12:32:36 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:36 | Empty Response: awards data couldn't be fetched for event: Doc1013565697
+[ITEM]    [P3] [Project: 242/276 :: Event: 1/1] 2026-07-07 12:32:36 | Fetching awards Details of Event: Doc1011242921 [Project ID: WS1011242912]
+[ITEM]    [P3] [/events/Doc1011242921/awards] 2026-07-07 12:32:42 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:42 | Empty Response: awards data couldn't be fetched for event: Doc1011242921
+[ITEM]    [P3] [Project: 243/276 :: Event: 1/1] 2026-07-07 12:32:42 | Fetching awards Details of Event: Doc1006548180 [Project ID: WS1006521750]
+[ITEM]    [P3] [/events/Doc1006548180/awards] 2026-07-07 12:32:48 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:48 | Empty Response: awards data couldn't be fetched for event: Doc1006548180
+[ITEM]    [P3] [Project: 244/276 :: Event: 1/1] 2026-07-07 12:32:48 | Fetching awards Details of Event: Doc1009072570 [Project ID: WS1004261129]
+[ITEM]    [P3] [/events/Doc1009072570/awards] 2026-07-07 12:32:54 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:32:54 | Empty Response: awards data couldn't be fetched for event: Doc1009072570
+[ITEM]    [P3] [Project: 245/276 :: Event: 1/1] 2026-07-07 12:32:54 | Fetching awards Details of Event: Doc1000036546 [Project ID: WS1000036537]
+[ITEM]    [P3] [/events/Doc1000036546/awards] 2026-07-07 12:33:01 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:01 | Empty Response: awards data couldn't be fetched for event: Doc1000036546
+[ITEM]    [P3] [Project: 246/276 :: Event: 1/1] 2026-07-07 12:33:01 | Fetching awards Details of Event: Doc998903173 [Project ID: WS998775564]
+[ITEM]    [P3] [/events/Doc998903173/awards] 2026-07-07 12:33:07 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:07 | Empty Response: awards data couldn't be fetched for event: Doc998903173
+[ITEM]    [P3] [Project: 247/276 :: Event: 1/1] 2026-07-07 12:33:07 | Fetching awards Details of Event: Doc998073728 [Project ID: WS998073719]
+[ITEM]    [P3] [/events/Doc998073728/awards] 2026-07-07 12:33:11 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:11 | Empty Response: awards data couldn't be fetched for event: Doc998073728
+[ITEM]    [P3] [Project: 248/276 :: Event: 1/1] 2026-07-07 12:33:11 | Fetching awards Details of Event: Doc997880058 [Project ID: WS997880049]
+[ITEM]    [P3] [/events/Doc997880058/awards] 2026-07-07 12:33:16 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:16 | Empty Response: awards data couldn't be fetched for event: Doc997880058
+[ITEM]    [P3] [Project: 249/276 :: Event: 1/1] 2026-07-07 12:33:16 | Fetching awards Details of Event: Doc997790634 [Project ID: WS997790625]
+[ITEM]    [P3] [/events/Doc997790634/awards] 2026-07-07 12:33:23 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:23 | Empty Response: awards data couldn't be fetched for event: Doc997790634
+[ITEM]    [P3] [Project: 250/276 :: Event: 1/1] 2026-07-07 12:33:23 | Fetching awards Details of Event: Doc997099727 [Project ID: WS997099718]
+[ITEM]    [P3] [/events/Doc997099727/awards] 2026-07-07 12:33:28 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:28 | Empty Response: awards data couldn't be fetched for event: Doc997099727
+[ITEM]    [P3] [Project: 251/276 :: Event: 1/1] 2026-07-07 12:33:28 | Fetching awards Details of Event: Doc997099701 [Project ID: WS997099692]
+[ITEM]    [P3] [/events/Doc997099701/awards] 2026-07-07 12:33:32 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:32 | Empty Response: awards data couldn't be fetched for event: Doc997099701
+[ITEM]    [P3] [Project: 252/276 :: Event: 1/1] 2026-07-07 12:33:32 | Fetching awards Details of Event: Doc996949607 [Project ID: WS996949598]
+[ITEM]    [P3] [/events/Doc996949607/awards] 2026-07-07 12:33:37 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:37 | Empty Response: awards data couldn't be fetched for event: Doc996949607
+[ITEM]    [P3] [Project: 253/276 :: Event: 1/1] 2026-07-07 12:33:37 | Fetching awards Details of Event: Doc996949581 [Project ID: WS996916572]
+[ITEM]    [P3] [/events/Doc996949581/awards] 2026-07-07 12:33:43 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:43 | Empty Response: awards data couldn't be fetched for event: Doc996949581
+[ITEM]    [P3] [Project: 254/276 :: Event: 1/2] 2026-07-07 12:33:43 | Fetching awards Details of Event: Doc993347056 [Project ID: WS989201052]
+[ITEM]    [P3] [/events/Doc993347056/awards] 2026-07-07 12:33:49 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:50 | Empty Response: awards data couldn't be fetched for event: Doc993347056
+[ITEM]    [P3] [Project: 254/276 :: Event: 2/2] 2026-07-07 12:33:50 | Fetching awards Details of Event: Doc1023588350 [Project ID: WS989201052]
+[ITEM]    [P3] [/events/Doc1023588350/awards] 2026-07-07 12:33:56 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:33:56 | Empty Response: awards data couldn't be fetched for event: Doc1023588350
+[ITEM]    [P3] [Project: 255/276 :: Event: 1/1] 2026-07-07 12:33:56 | Fetching awards Details of Event: Doc992223673 [Project ID: WS992149064]
+[ITEM]    [P3] [/events/Doc992223673/awards] 2026-07-07 12:34:02 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:02 | Empty Response: awards data couldn't be fetched for event: Doc992223673
+[ITEM]    [P3] [Project: 256/276 :: Event: 1/1] 2026-07-07 12:34:02 | Fetching awards Details of Event: Doc989329211 [Project ID: WS989329202]
+[ITEM]    [P3] [/events/Doc989329211/awards] 2026-07-07 12:34:06 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:06 | Empty Response: awards data couldn't be fetched for event: Doc989329211
+[ITEM]    [P3] [Project: 257/276 :: Event: 1/1] 2026-07-07 12:34:06 | Fetching awards Details of Event: Doc989329193 [Project ID: WS989329184]
+[ITEM]    [P3] [/events/Doc989329193/awards] 2026-07-07 12:34:10 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:10 | Empty Response: awards data couldn't be fetched for event: Doc989329193
+[ITEM]    [P3] [Project: 258/276 :: Event: 1/1] 2026-07-07 12:34:10 | Fetching awards Details of Event: Doc989266539 [Project ID: WS989266530]
+[ITEM]    [P3] [/events/Doc989266539/awards] 2026-07-07 12:34:15 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:15 | Empty Response: awards data couldn't be fetched for event: Doc989266539
+[ITEM]    [P3] [Project: 259/276 :: Event: 1/1] 2026-07-07 12:34:15 | Fetching awards Details of Event: Doc975823900 [Project ID: WS975822365]
+[ITEM]    [P3] [/events/Doc975823900/awards] 2026-07-07 12:34:19 | 1 Records Fetched
+[ITEM]    [P3] [Project: 260/276 :: Event: 1/1] 2026-07-07 12:34:19 | Fetching awards Details of Event: SYS0112 [Project ID: SYS0212]
+[ITEM]    [P3] [/events/SYS0112/awards] 2026-07-07 12:34:24 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:24 | Empty Response: awards data couldn't be fetched for event: SYS0112
+[ITEM]    [P3] [Project: 261/276 :: Event: 1/1] 2026-07-07 12:34:24 | Fetching awards Details of Event: SYS0141 [Project ID: SYS0241]
+[ITEM]    [P3] [/events/SYS0141/awards] 2026-07-07 12:34:29 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:29 | Empty Response: awards data couldn't be fetched for event: SYS0141
+[ITEM]    [P3] [Project: 262/276 :: Event: 1/1] 2026-07-07 12:34:29 | Fetching awards Details of Event: SYS0118 [Project ID: SYS0218]
+[ITEM]    [P3] [/events/SYS0118/awards] 2026-07-07 12:34:34 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:34 | Empty Response: awards data couldn't be fetched for event: SYS0118
+[ITEM]    [P3] [Project: 263/276 :: Event: 1/1] 2026-07-07 12:34:34 | Fetching awards Details of Event: SYS0116 [Project ID: SYS0216]
+[ITEM]    [P3] [/events/SYS0116/awards] 2026-07-07 12:34:38 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:38 | Empty Response: awards data couldn't be fetched for event: SYS0116
+[ITEM]    [P3] [Project: 264/276 :: Event: 1/1] 2026-07-07 12:34:38 | Fetching awards Details of Event: SYS0117 [Project ID: SYS0217]
+[ITEM]    [P3] [/events/SYS0117/awards] 2026-07-07 12:34:43 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:43 | Empty Response: awards data couldn't be fetched for event: SYS0117
+[ITEM]    [P3] [Project: 265/276 :: Event: 1/1] 2026-07-07 12:34:43 | Fetching awards Details of Event: SYS0113 [Project ID: SYS0213]
+[ITEM]    [P3] [/events/SYS0113/awards] 2026-07-07 12:34:47 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:47 | Empty Response: awards data couldn't be fetched for event: SYS0113
+[ITEM]    [P3] [Project: 266/276 :: Event: 1/1] 2026-07-07 12:34:47 | Fetching awards Details of Event: SYS0114 [Project ID: SYS0214]
+[ITEM]    [P3] [/events/SYS0114/awards] 2026-07-07 12:34:51 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:51 | Empty Response: awards data couldn't be fetched for event: SYS0114
+[ITEM]    [P3] [Project: 267/276 :: Event: 1/1] 2026-07-07 12:34:51 | Fetching awards Details of Event: SYS0109 [Project ID: SYS0210]
+[ITEM]    [P3] [/events/SYS0109/awards] 2026-07-07 12:34:57 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:34:57 | Empty Response: awards data couldn't be fetched for event: SYS0109
+[ITEM]    [P3] [Project: 268/276 :: Event: 1/1] 2026-07-07 12:34:57 | Fetching awards Details of Event: SYS0108 [Project ID: SYS0211]
+[ITEM]    [P3] [/events/SYS0108/awards] 2026-07-07 12:35:03 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:03 | Empty Response: awards data couldn't be fetched for event: SYS0108
+[ITEM]    [P3] [Project: 269/276 :: Event: 1/1] 2026-07-07 12:35:03 | Fetching awards Details of Event: SYS0107 [Project ID: SYS0207]
+[ITEM]    [P3] [/events/SYS0107/awards] 2026-07-07 12:35:08 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:08 | Empty Response: awards data couldn't be fetched for event: SYS0107
+[ITEM]    [P3] [Project: 270/276 :: Event: 1/1] 2026-07-07 12:35:08 | Fetching awards Details of Event: SYS0102 [Project ID: SYS0202]
+[ITEM]    [P3] [/events/SYS0102/awards] 2026-07-07 12:35:13 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:13 | Empty Response: awards data couldn't be fetched for event: SYS0102
+[ITEM]    [P3] [Project: 271/276 :: Event: 1/1] 2026-07-07 12:35:13 | Fetching awards Details of Event: SYS0101 [Project ID: SYS0201]
+[ITEM]    [P3] [/events/SYS0101/awards] 2026-07-07 12:35:19 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:19 | Empty Response: awards data couldn't be fetched for event: SYS0101
+[ITEM]    [P3] [Project: 272/276 :: Event: 1/1] 2026-07-07 12:35:19 | Fetching awards Details of Event: SYS0103 [Project ID: SYS0203]
+[ITEM]    [P3] [/events/SYS0103/awards] 2026-07-07 12:35:25 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:25 | Empty Response: awards data couldn't be fetched for event: SYS0103
+[ITEM]    [P3] [Project: 273/276 :: Event: 1/1] 2026-07-07 12:35:25 | Fetching awards Details of Event: SYS0100 [Project ID: SYS0200]
+[ITEM]    [P3] [/events/SYS0100/awards] 2026-07-07 12:35:30 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:30 | Empty Response: awards data couldn't be fetched for event: SYS0100
+[ITEM]    [P3] [Project: 274/276 :: Event: 1/1] 2026-07-07 12:35:30 | Fetching awards Details of Event: SYS0105 [Project ID: SYS0205]
+[ITEM]    [P3] [/events/SYS0105/awards] 2026-07-07 12:35:34 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:34 | Empty Response: awards data couldn't be fetched for event: SYS0105
+[ITEM]    [P3] [Project: 275/276 :: Event: 1/1] 2026-07-07 12:35:34 | Fetching awards Details of Event: SYS0106 [Project ID: SYS0206]
+[ITEM]    [P3] [/events/SYS0106/awards] 2026-07-07 12:35:38 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:38 | Empty Response: awards data couldn't be fetched for event: SYS0106
+[ITEM]    [P3] [Project: 276/276 :: Event: 1/1] 2026-07-07 12:35:38 | Fetching awards Details of Event: SYS0104 [Project ID: SYS0204]
+[ITEM]    [P3] [/events/SYS0104/awards] 2026-07-07 12:35:43 | 0 Records Fetched
+[ALERT]   [P3] 2026-07-07 12:35:43 | Empty Response: awards data couldn't be fetched for event: SYS0104
+
+PHASE 3 COMPLETE
+DURATION : 00h 52m 04s
+
+
+================================================================================
+PHASE 4 : Extracting Key Metrics for sourcing_event_list
+START : 2026-07-07 13:01:44
+================================================================================
+[INFO]    [P4] 2026-07-07 13:01:49 | Sourcing Event Access Token Fetched
+[ITEM]    [P4] [/events/Doc2908901484/supplierInvitations/test-selin@ariba.com] 2026-07-07 13:01:54 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2700360129/supplierInvitations/0000011198] 2026-07-07 13:02:01 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2700360129/supplierInvitations/0000011198] 2026-07-07 13:02:06 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2700360108/supplierInvitations/0000011198] 2026-07-07 13:02:11 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2700360108/supplierInvitations/0000011198] 2026-07-07 13:02:15 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2618047815/supplierInvitations/ACM_127582735] 2026-07-07 13:02:21 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2616112484/supplierInvitations/ACM_127582735] 2026-07-07 13:02:25 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2615806581/supplierInvitations/ACM_127582735] 2026-07-07 13:02:31 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2420425474/supplierInvitations/proveedor_test3@ismamiranda.33mail.com] 2026-07-07 13:02:37 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc2313382684/supplierInvitations/proveedor_test1@ismamiranda.33mail.com] 2026-07-07 13:02:44 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc1055353742/supplierInvitations/prueba@proveedorprueba.com] 2026-07-07 13:02:51 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc1054734581/supplierInvitations/prueba@proveedorprueba.com] 2026-07-07 13:02:55 | 1 Records Fetched
+[ITEM]    [P4] [/events/Doc975823900/supplierInvitations/diego.prieto@sap.com] 2026-07-07 13:03:02 | 1 Records Fetched
+[INFO]    [P4] 2026-07-07 13:03:02 | Number of Duplicate Records Removed: 0
+[INFO]    [P4] 2026-07-07 13:03:03 | Check sourcing_events_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P4] 2026-07-07 13:03:03 | sourcing_event_list data extracted!
+
+PHASE 4 COMPLETE
+DURATION : 00h 01m 19s
+
+
+================================================================================
+PHASE 5 : Initiating KEY Layer Data Upload
+START : 2026-07-07 13:03:03
+================================================================================
+[INFO]    [P5] 2026-07-07 13:03:04 | AribaStaging DB Connection Successful
+[SUCCESS] [P5] 2026-07-07 13:03:05 | sourcing_event_list data loaded into sourcing_event_list table successfully!
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 6 : Convert Sourcing and Events Details into Excel
+START : 2026-07-07 13:03:05
+================================================================================
+[SUCCESS] [P6] 2026-07-07 13:03:05 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-07 13:03:05
+DURATION : 01h 22m 40s
+================================================================================

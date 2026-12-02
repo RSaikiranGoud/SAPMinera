@@ -1,0 +1,90 @@
+================================================================================
+PROCESS STARTED : 2026-06-24 07:14:06.232849
+================================================================================
+[INFO]    [P0] 2026-06-24 07:14:07 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-06-24 07:14:07
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-06-24 07:14:09 | Loop Ended: Totally 282 records fetched [Loop Count: 3.0]
+[SUCCESS] [P1] 2026-06-24 07:14:09 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 03s
+
+
+================================================================================
+PHASE 2 : Extrating metadata of Events
+START : 2026-06-24 07:14:10
+================================================================================
+[ITEM]    [P2] [Project: 1/275 :: Event: 1/1] 2026-06-24 07:14:10 | Fetching metadata Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:11 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 2/275 :: Event: 1/1] 2026-06-24 07:14:11 | Fetching metadata Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:12 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 3/275 :: Event: 1/1] 2026-06-24 07:14:12 | Fetching metadata Details of Event: Doc4549224262 [Project ID: WS4549224253]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:14 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 4/275 :: Event: 1/1] 2026-06-24 07:14:14 | Fetching metadata Details of Event: Doc4549224234 [Project ID: WS4549224225]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:15 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 5/275 :: Event: 1/1] 2026-06-24 07:14:15 | Fetching metadata Details of Event: Doc4549224206 [Project ID: WS4549224197]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:17 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 6/275 :: Event: 1/1] 2026-06-24 07:14:17 | Fetching metadata Details of Event: Doc4549224178 [Project ID: WS4549224069]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:18 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 7/275 :: Event: 1/1] 2026-06-24 07:14:18 | Fetching metadata Details of Event: Doc4549224054 [Project ID: WS4549224046]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:20 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 8/275 :: Event: 1/1] 2026-06-24 07:14:20 | Fetching metadata Details of Event: Doc4549224027 [Project ID: WS4549224018]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:24 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 9/275 :: Event: 1/1] 2026-06-24 07:14:24 | Fetching metadata Details of Event: Doc4549223999 [Project ID: WS4549223990]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:29 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 10/275 :: Event: 1/1] 2026-06-24 07:14:29 | Fetching metadata Details of Event: Doc4549223971 [Project ID: WS4549223962]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:34 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 11/275 :: Event: 1/1] 2026-06-24 07:14:34 | Fetching metadata Details of Event: Doc4549223947 [Project ID: WS4549223939]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:39 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 12/275 :: Event: 1/1] 2026-06-24 07:14:39 | Fetching metadata Details of Event: Doc4549223924 [Project ID: WS4549223916]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:44 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 13/275 :: Event: 1/1] 2026-06-24 07:14:44 | Fetching metadata Details of Event: Doc4549223901 [Project ID: WS4549223893]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:48 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 14/275 :: Event: 1/1] 2026-06-24 07:14:48 | Fetching metadata Details of Event: Doc4549223878 [Project ID: WS4549223770]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:52 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 15/275 :: Event: 1/1] 2026-06-24 07:14:52 | Fetching metadata Details of Event: Doc4549223755 [Project ID: WS4549223747]
+[ITEM]    [P2] [/events] 2026-06-24 07:14:57 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 16/275 :: Event: 1/1] 2026-06-24 07:14:57 | Fetching metadata Details of Event: Doc4549223732 [Project ID: WS4549223724]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:03 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 17/275 :: Event: 1/1] 2026-06-24 07:15:03 | Fetching metadata Details of Event: Doc4549223709 [Project ID: WS4549223701]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:07 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 18/275 :: Event: 1/1] 2026-06-24 07:15:07 | Fetching metadata Details of Event: Doc4549223686 [Project ID: WS4549223678]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:11 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 19/275 :: Event: 1/1] 2026-06-24 07:15:11 | Fetching metadata Details of Event: Doc4549223663 [Project ID: WS4549223655]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:16 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 20/275 :: Event: 1/1] 2026-06-24 07:15:16 | Fetching metadata Details of Event: Doc4549223640 [Project ID: WS4549223632]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:21 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 21/275 :: Event: 1/1] 2026-06-24 07:15:21 | Fetching metadata Details of Event: Doc4549223613 [Project ID: WS4549223604]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:26 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 22/275 :: Event: 1/1] 2026-06-24 07:15:26 | Fetching metadata Details of Event: Doc4549223593 [Project ID: WS4549223588]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:31 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 23/275 :: Event: 1/1] 2026-06-24 07:15:31 | Fetching metadata Details of Event: Doc4549223461 [Project ID: WS4549223452]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:36 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 24/275 :: Event: 1/1] 2026-06-24 07:15:36 | Fetching metadata Details of Event: Doc4549223436 [Project ID: WS4549223427]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:41 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 25/275 :: Event: 1/1] 2026-06-24 07:15:41 | Fetching metadata Details of Event: Doc4549223408 [Project ID: WS4549223399]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:45 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 26/275 :: Event: 1/1] 2026-06-24 07:15:45 | Fetching metadata Details of Event: Doc4549223380 [Project ID: WS4549223371]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:50 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 27/275 :: Event: 1/1] 2026-06-24 07:15:50 | Fetching metadata Details of Event: SYS0136 [Project ID: SYS0276]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:54 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 28/275 :: Event: 1/1] 2026-06-24 07:15:54 | Fetching metadata Details of Event: Doc3870122711 [Project ID: WS3870122702]
+[ITEM]    [P2] [/events] 2026-06-24 07:15:59 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 29/275 :: Event: 1/1] 2026-06-24 07:15:59 | Fetching metadata Details of Event: SYS0139 [Project ID: SYS0279]
+[ITEM]    [P2] [/events] 2026-06-24 07:16:04 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 30/275 :: Event: 1/1] 2026-06-24 07:16:04 | Fetching metadata Details of Event: SYS0138 [Project ID: SYS0278]
+[ITEM]    [P2] [/events] 2026-06-24 07:16:10 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 31/275 :: Event: 1/1] 2026-06-24 07:16:10 | Fetching metadata Details of Event: SYS0137 [Project ID: SYS0277]
+[ITEM]    [P2] [/events] 2026-06-24 07:16:14 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 32/275 :: Event: 1/1] 2026-06-24 07:16:14 | Fetching metadata Details of Event: SYS0135 [Project ID: SYS0275]
+[ITEM]    [P2] [/events] 2026-06-24 07:16:20 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 33/275 :: Event: 1/1] 2026-06-24 07:16:20 | Fetching metadata Details of Event: Doc3315251777 [Project ID: WS3312460768]
+[ITEM]    [P2] [/events] 2026-06-24 07:16:24 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 34/275 :: Event: 1/1] 2026-06-24 07:16:24 | Fetching metadata Details of Event: Doc3256244806 [Project ID: WS3256244797]
+[ITEM]    [P2] [/events] 2026-06-24 07:16:30 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 35/275 :: Event: 1/1] 2026-06-24 07:16:30 | Fetching metadata Details of Event: SYS0133 [Project ID: SYS0273]
+[ERROR]   [P2] 2026-06-24 07:16:44 | Error in API Endpoint /events: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))

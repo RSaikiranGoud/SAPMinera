@@ -1,0 +1,51 @@
+================================================================================
+PROCESS STARTED : 2026-07-02 08:12:21.102377
+================================================================================
+[INFO]    [P0] 2026-07-02 08:12:25 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-02 08:12:25 | Run Mode: TEST
+[META] 2026-07-02 08:12:25 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-02 08:12:25
+================================================================================
+[INFO]    [P1] 2026-07-02 08:12:32 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-02 08:12:32 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 07s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-02 08:12:32
+================================================================================
+[INFO]    [P2] 2026-07-02 08:12:32 | Fetching access token...
+[INFO]    [P2] 2026-07-02 08:13:15 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578
+[INFO]    [P2] 2026-07-02 08:13:21 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:13:41 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:14:02 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P2] 2026-07-02 08:14:02 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-02 08:14:27 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Requerimientos
+[INFO]    [P2] 2026-07-02 08:14:56 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588
+[INFO]    [P2] 2026-07-02 08:15:03 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:15:21 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:15:42 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[INFO]    [P2] 2026-07-02 08:16:02 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Requerimientos
+[INFO]    [P2] 2026-07-02 08:16:17 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-02 08:16:17 | No. of Documents Processed: 8 for total 2 Contracts!!!
+[INFO]    [P2] 2026-07-02 08:16:17 | No. of contract error: 0
+[INFO]    [P2] 2026-07-02 08:16:17 | Documents available in F:\Ariba_share_test
+
+PHASE 2 COMPLETE
+DURATION : 00h 03m 44s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-02 08:16:17
+DURATION : 00h 03m 56s
+================================================================================

@@ -1,0 +1,31 @@
+================================================================================
+PROCESS STARTED : 2026-07-04 18:37:56.235568
+================================================================================
+[INFO]    [P0] 2026-07-04 18:37:57 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-04 18:37:57 | Run Mode: TEST
+[META] 2026-07-04 18:37:57 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-04 18:37:57
+================================================================================
+[INFO]    [P1] 2026-07-04 18:37:59 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-04 18:37:59 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-04 18:37:59 | Fetching SharePoint access token...
+[META] 2026-07-04 18:38:02 | Run Mode: TEST
+[META] 2026-07-04 18:38:02 | Test Run: True
+[ERROR]   [P1] 2026-07-04 18:38:03 | contract_documents_metadata
+[ERROR]   [P1] 2026-07-04 18:38:03 | Error in Contract Workspaces: Excel file './contract_workspace/data//contract_documents_metadata' does not exist.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 06s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-04 18:38:03
+DURATION : 00h 00m 07s
+================================================================================

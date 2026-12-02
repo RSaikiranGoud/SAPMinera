@@ -1,0 +1,102 @@
+================================================================================
+PROCESS STARTED : 2026-07-06 05:07:56.399657
+================================================================================
+[INFO]    [P0] 2026-07-06 05:08:02 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extrating metadata of Events
+START : 2026-07-06 05:08:02
+================================================================================
+[ITEM]    [P1] [Project: 1/3 :: Event: 1/1] 2026-07-06 05:08:02 | Fetching metadata Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P1] [/events] 2026-07-06 05:08:07 | 1 Records Fetched
+[ITEM]    [P1] [Project: 2/3 :: Event: 1/1] 2026-07-06 05:08:07 | Fetching metadata Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P1] [/events] 2026-07-06 05:08:13 | 1 Records Fetched
+[ITEM]    [P1] [Project: 3/3 :: Event: 1/1] 2026-07-06 05:08:13 | Fetching metadata Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P1] [/events] 2026-07-06 05:08:18 | 1 Records Fetched
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 16s
+
+
+================================================================================
+PHASE 2 : Extrating awards of Events
+START : 2026-07-06 05:08:18
+================================================================================
+[ITEM]    [P2] [Project: 1/3 :: Event: 1/1] 2026-07-06 05:08:18 | Fetching awards Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P2] [/events/Doc2908901484/awards] 2026-07-06 05:08:24 | 1 Records Fetched
+[ITEM]    [P2] [Project: 2/3 :: Event: 1/1] 2026-07-06 05:08:24 | Fetching awards Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P2] [/events/Doc3177542740/awards] 2026-07-06 05:08:31 | 0 Records Fetched
+[ALERT]   [P2] 2026-07-06 05:08:31 | Empty Response: awards data couldn't be fetched for event: Doc3177542740
+[ITEM]    [P2] [Project: 3/3 :: Event: 1/1] 2026-07-06 05:08:31 | Fetching awards Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events/Doc5690780609/awards] 2026-07-06 05:08:36 | 0 Records Fetched
+[ALERT]   [P2] 2026-07-06 05:08:36 | Empty Response: awards data couldn't be fetched for event: Doc5690780609
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 38s
+
+
+================================================================================
+PHASE 3 : Extracting Key Metrics for sourcing_event_list
+START : 2026-07-06 05:08:57
+================================================================================
+[ITEM]    [P3] [/events/Doc2908901484/supplierInvitations/test-selin@ariba.com] 2026-07-06 05:09:03 | 1 Records Fetched
+[INFO]    [P3] 2026-07-06 05:09:03 | Number of Duplicate Records Removed: 0
+[INFO]    [P3] 2026-07-06 05:09:04 | Check sourcing_events_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P3] 2026-07-06 05:09:04 | sourcing_event_list data extracted!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 07s
+
+
+================================================================================
+PHASE 4 : Initiating KEY Layer Data Upload
+START : 2026-07-06 05:09:04
+================================================================================
+[INFO]    [P4] 2026-07-06 05:09:04 | AribaStaging DB Connection Successful
+[ERROR]   [P4] 2026-07-06 05:09:05 | Error in sourcing_event_list Table: Execution failed on sql 'INSERT INTO sourcing_event_list (project_title, owner_name, category, project_id, target_savings, event_type, contract_effective_date, event_id, project_status, purchasing_organization, purchasing_group, supplier) VALUES (:project_title, :owner_name, :category, :project_id, :target_savings, :event_type, :contract_effective_date, :event_id, :project_status, :purchasing_organization, :purchasing_group, :supplier)': (pyodbc.ProgrammingError) ('42S22', "[42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'contract_effective_date'. (207) (SQLExecDirectW); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'purchasing_organization'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'contract_effective_date'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'purchasing_organization'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Statement(s) could not be prepared. (8180)")
+[SQL: INSERT INTO sourcing_event_list (project_title, owner_name, category, project_id, target_savings, event_type, contract_effective_date, event_id, project_status, purchasing_organization, purchasing_group, supplier) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('6000000075 prueba imputacion IMC2', 'Customer Support Admin', '', 'WS2908901475', None, 'RFP', None, 'Doc2908901484', 'Active', '', 'M22 Jaime Castillo [ES]', 'SELIN S.R.L', '6000000965-STK-058-VOLVO (E)', 'LIZZETTE CARMEN SIMBORTH LOZADA', '', 'WS3177539925', None, 'RFP', None, 'Doc3177542740', 'Active', 'PE01', 'P45 Comprador P45 [ES]', None, 'Proyecto de Sourcing sin título', 'REDDY KIRAN', 'Categorías de Compra AMC', 'WS5690780600', None, 'RFP', None, 'Doc5690780609', 'Active', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P4] 2026-07-06 05:09:05 | Please check the error_log.txt for more details
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 5 : Extracting Key Metrics for sourcing_document_file_registry
+START : 2026-07-06 05:09:05
+================================================================================
+[INFO]    [P5] 2026-07-06 05:09:05 | Number of Duplicate Records Removed: 0
+[INFO]    [P5] 2026-07-06 05:09:05 | Check sourcing_document_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P5] 2026-07-06 05:09:05 | sourcing_document_file_registry key metrics extracted
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 6 : Initiating KEY Layer Data Upload
+START : 2026-07-06 05:09:05
+================================================================================
+[INFO]    [P6] 2026-07-06 05:09:05 | AribaStaging DB Connection Successful
+[SUCCESS] [P6] 2026-07-06 05:09:05 | sourcing_document_details data loaded into sourcing_document_details table successfully!
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 7 : Convert Sourcing and Events Details into Excel
+START : 2026-07-06 05:09:05
+================================================================================
+[SUCCESS] [P7] 2026-07-06 05:09:05 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 7 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-06 05:09:05
+DURATION : 00h 01m 09s
+================================================================================

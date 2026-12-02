@@ -1,0 +1,94 @@
+================================================================================
+PROCESS STARTED : 2026-07-26 11:56:18.937580
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-26 11:56:18 | Run Mode: PROD
+[META] 2026-07-26 11:56:18 | Test Run: False
+[INFO]    [P0] 2026-07-26 11:56:19 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-26 11:56:19
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-26 11:56:22 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-26 11:56:22 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 2 : Extrating items of Events
+START : 2026-07-26 11:56:22
+================================================================================
+[ITEM]    [P2] [Project: 1/1 :: Event: 1/1] 2026-07-26 11:56:22 | Fetching items Details of Event: Doc1577084159 [Project ID: WS1390847861]
+[ITEM]    [P2] [/events/Doc1577084159/items] 2026-07-26 11:56:23 | 37 Records Fetched
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 3 : Extrating supplierInvitations of Events
+START : 2026-07-26 11:56:23
+================================================================================
+[ITEM]    [P3] [Project: 1/1 :: Event: 1/1] 2026-07-26 11:56:23 | Fetching supplierInvitations Details of Event: Doc1577084159 [Project ID: WS1390847861]
+[ITEM]    [P3] [/events/Doc1577084159/supplierInvitations] 2026-07-26 11:56:25 | Loop Ended: Totally 9 records fetched [Loop Count: 2.0]
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 4 : Extrating supplierBids of Events
+START : 2026-07-26 11:56:25
+================================================================================
+[ITEM]    [P4] [Project: 1/1 :: Event: 1/1] 2026-07-26 11:56:25 | Fetching supplierBids Details of Event: Doc1577084159 [Project ID: WS1390847861]
+[ITEM]    [P4] [/events/Doc1577084159/supplierBids] 2026-07-26 11:56:30 | 152 Records Fetched
+[INFO]    [P4] 2026-07-26 11:56:30 | Fetching SharePoint access token...
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 08s
+
+
+================================================================================
+PHASE 5 : Extracting Key Metrics for sourcing_events_contents
+START : 2026-07-26 11:56:34
+================================================================================
+[INFO]    [P5] 2026-07-26 12:20:44 | Sourcing Event Access Token Fetched
+
+PHASE 5 COMPLETE
+DURATION : 00h 38m 37s
+
+
+================================================================================
+PHASE 6 : Initiating KEY Layer Data Upload
+START : 2026-07-26 12:35:11
+================================================================================
+[INFO]    [P6] 2026-07-26 12:35:12 | AribaProduction DB Connection Successful
+[SUCCESS] [P6] 2026-07-26 12:35:13 | sourcing_events_contents data loaded into sourcing_events_contents table successfully!
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 7 : Convert Sourcing and Events Details into Excel
+START : 2026-07-26 12:35:13
+================================================================================
+[SUCCESS] [P7] 2026-07-26 12:35:13 | sourcing_events_items_stg data exported to Excel
+[SUCCESS] [P7] 2026-07-26 12:35:13 | sourcing_events_supplierInvitations_stg data exported to Excel
+[SUCCESS] [P7] 2026-07-26 12:35:13 | sourcing_events_supplierBids_stg data exported to Excel
+[SUCCESS] [P7] 2026-07-26 12:35:14 | sourcing_events_contents_key data exported to Excel
+
+PHASE 7 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-26 12:35:14
+DURATION : 00h 38m 55s
+================================================================================

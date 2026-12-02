@@ -1,0 +1,52 @@
+================================================================================
+PROCESS STARTED : 2026-07-03 11:19:22.109397
+================================================================================
+[INFO]    [P0] 2026-07-03 11:19:24 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-03 11:19:24 | Run Mode: TEST
+[META] 2026-07-03 11:19:24 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-03 11:19:24
+================================================================================
+[INFO]    [P1] 2026-07-03 11:19:29 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-03 11:19:29 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 04s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-03 11:19:29
+================================================================================
+[INFO]    [P2] 2026-07-03 11:19:29 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Documents Extraction Initiated
+################################################################################
+[META] 2026-07-03 11:19:35 | Run Mode: TEST
+[META] 2026-07-03 11:19:35 | Test Run: True
+[INFO]    [P2] 2026-07-03 11:20:17 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P2] 2026-07-03 11:20:17 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-03 11:21:49 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[INFO]    [P2] 2026-07-03 11:22:19 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-03 11:22:19 | No. of Documents Processed: 12 for total 2 Contracts
+[INFO]    [P2] 2026-07-03 11:22:19 | No. of Documents Downloaded: 12 for total 2 Contracts
+[INFO]    [P2] 2026-07-03 11:22:19 | No. of Contract error: 0
+[INFO]    [P2] 2026-07-03 11:22:19 | No. of Document error: 0
+[INFO]    [P2] 2026-07-03 11:22:21 | Check contract_documents_error excel file for more info on errors.
+[INFO]    [P2] 2026-07-03 11:22:21 | Documents available in SharePoint
+
+PHASE 2 COMPLETE
+DURATION : 00h 02m 51s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-03 11:22:21
+DURATION : 00h 02m 59s
+================================================================================

@@ -1,0 +1,61 @@
+================================================================================
+PROCESS STARTED : 2026-07-15 10:24:06.919079
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-15 10:24:06 | Run Mode: TEST
+[META] 2026-07-15 10:24:06 | Test Run: True
+[INFO]    [P0] 2026-07-15 10:24:07 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-15 10:24:08
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-15 10:24:09 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[SUCCESS] [P1] 2026-07-15 10:24:09 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 2 : Extrating messages of Events
+START : 2026-07-15 10:24:09
+================================================================================
+[ITEM]    [P2] [Project: 1/2 :: Event: 1/1] 2026-07-15 10:24:09 | Fetching messages Details of Event: Doc5764051229 [Project ID: WS5764051220]
+[ITEM]    [P2] [/events/Doc5764051229/messages] 2026-07-15 10:24:11 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-15 10:24:11 | Empty Response: messages data couldn't be fetched for event: Doc5764051229
+[ITEM]    [P2] [Project: 2/2 :: Event: 1/1] 2026-07-15 10:24:11 | Fetching messages Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events/Doc5690780609/messages] 2026-07-15 10:24:18 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 3 : Initiating STAGE Layer Data Upload
+START : 2026-07-15 10:24:18
+================================================================================
+[INFO]    [P3] 2026-07-15 10:24:18 | AribaStaging DB Connection Successful
+[SUCCESS] [P3] 2026-07-15 10:24:19 | sourcing_events_messages data loaded into stg_sourcing_events_messages table successfully!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Convert Sourcing and Events Details into Excel
+START : 2026-07-15 10:24:19
+================================================================================
+[SUCCESS] [P4] 2026-07-15 10:24:20 | test_sourcing_events_messages_stg data exported to Excel
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-15 10:24:20
+DURATION : 00h 00m 13s
+================================================================================

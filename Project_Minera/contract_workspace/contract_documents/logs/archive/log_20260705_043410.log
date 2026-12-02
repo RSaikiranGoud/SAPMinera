@@ -1,0 +1,37 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 04:34:10.264513
+================================================================================
+[INFO]    [P0] 2026-07-05 04:34:11 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-05 04:34:11 | Run Mode: TEST
+[META] 2026-07-05 04:34:11 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-05 04:34:11
+================================================================================
+[INFO]    [P1] 2026-07-05 04:34:12 | Loop 1.0: 4 contracts fetched
+[SUCCESS] [P1] 2026-07-05 04:34:12 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-05 04:34:12 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-05 04:34:27 | Run Mode: TEST
+[META] 2026-07-05 04:34:27 | Test Run: True
+[WARNING]    [P1] 2026-07-05 04:34:33 | Excel file './contract_workspace/data/contract_documents_error.xlsx' does not exist.
+[INFO]    [P1] 2026-07-05 04:34:33 | 0 Processed Ids: set()
+[INFO]    [P1] 2026-07-05 04:34:33 | 4 Unprocessed Ids: ['CW2243470', 'CW2234340', 'CW2243578', 'CW2243588']
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 22s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-05 04:34:33
+================================================================================
+[ITEM]    [P2] [Contract: 1/4] 2026-07-05 04:34:39 | Fetching Documnets for Contract [CW2243470]

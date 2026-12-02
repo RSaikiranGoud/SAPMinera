@@ -1,0 +1,48 @@
+================================================================================
+PROCESS STARTED : 2026-07-04 19:10:52.638917
+================================================================================
+[INFO]    [P0] 2026-07-04 19:10:53 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-04 19:10:53 | Run Mode: TEST
+[META] 2026-07-04 19:10:53 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-04 19:10:53
+================================================================================
+[INFO]    [P1] 2026-07-04 19:11:02 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-04 19:11:02 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-04 19:11:02 | Fetching SharePoint access token...
+[META] 2026-07-04 19:11:23 | Run Mode: TEST
+[META] 2026-07-04 19:11:23 | Test Run: True
+[WARNING]    [P1] 2026-07-04 19:11:30 | Excel file './contract_workspace/data/contract_documents_metadata.xlsx' does not exist.
+[WARNING]    [P1] 2026-07-04 19:11:30 | Excel file './contract_workspace/data/contract_documents_error.xlsx' does not exist.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 36s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-04 19:11:30
+================================================================================
+[ITEM]    [P2] [Contract: 1/2] 2026-07-04 19:11:37 | Fetching Documnets for Contract [CW2243578]
+[INFO]    [P2] 2026-07-04 19:12:31 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P2] 2026-07-04 19:12:31 | Refreshing authentication context for Contract Line Items API...
+[ERROR]   [P2] 2026-07-04 19:13:19 | Error fetching Contract Document details of CW2243578 : 'list' object has no attribute 'items'
+[ITEM]    [P2] [Contract: 2/2] 2026-07-04 19:13:24 | Fetching Documnets for Contract [CW2243588]
+[INFO]    [P2] 2026-07-04 19:14:22 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[ERROR]   [P2] 2026-07-04 19:15:00 | Error fetching Contract Document details of CW2243588 : 'list' object has no attribute 'items'
+[ALERT]   [P2] 2026-07-04 19:15:00 | No document entities mapped across targeted workspaces.
+
+PHASE 2 COMPLETE
+DURATION : 00h 03m 29s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-04 19:15:00
+DURATION : 00h 04m 07s
+================================================================================

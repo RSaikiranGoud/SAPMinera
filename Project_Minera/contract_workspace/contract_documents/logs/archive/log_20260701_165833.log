@@ -1,0 +1,68 @@
+================================================================================
+PROCESS STARTED : 2026-07-01 16:58:33.308927
+================================================================================
+[INFO]    [P0] 2026-07-01 16:58:40 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-01 16:58:40 | Run Mode: TEST
+[META] 2026-07-01 16:58:40 | Test Run: True
+
+================================================================================
+PHASE 1 : Fetching Contract Workspace...
+START : 2026-07-01 16:58:40
+================================================================================
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 2 : Extracting Contract Workspaces
+START : 2026-07-01 16:58:40
+================================================================================
+[INFO]    [P2] 2026-07-01 16:58:45 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P2] 2026-07-01 16:58:45 | Contract Workspace Data Extraction Completed.
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 05s
+
+
+================================================================================
+PHASE 3 : Fetching Contract Documents...
+START : 2026-07-01 16:58:45
+================================================================================
+[INFO]    [P3] 2026-07-01 16:58:45 | Fetching access token...
+[INFO]    [P3] 2026-07-01 16:59:15 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578
+[INFO]    [P3] 2026-07-01 16:59:20 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Documentos de contrato
+[ERROR]   [P3] 2026-07-01 16:59:32 | 
+Error downloading Doc5711491626 of contract Test/Contracts/CW2243578/Documentos de contrato: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+[INFO]    [P3] 2026-07-01 16:59:36 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Contrato firmado
+[ERROR]   [P3] 2026-07-01 16:59:40 | 
+Error downloading Doc5711491628 of contract Test/Contracts/CW2243578/Contrato firmado: cannot access local variable 'li_response' where it is not associated with a value
+[INFO]    [P3] 2026-07-01 16:59:40 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P3] 2026-07-01 16:59:40 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P3] 2026-07-01 16:59:50 | Streaming data directly from API to SharePoint: Documento de art_culos en l_nea.xlsx (5513 bytes)
+[ERROR]   [P3] 2026-07-01 17:00:02 | 
+Error downloading Doc5711491629 of contract Test/Contracts/CW2243578/Contrato firmado: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P3] 2026-07-01 17:00:10 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Requerimientos
+[ERROR]   [P3] 2026-07-01 17:00:15 | 
+Error downloading Doc5711491631 of contract Test/Contracts/CW2243578/Requerimientos: cannot access local variable 'li_response' where it is not associated with a value
+[INFO]    [P3] 2026-07-01 17:00:30 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588
+[INFO]    [P3] 2026-07-01 17:00:37 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Documentos de contrato
+[ERROR]   [P3] 2026-07-01 17:00:43 | 
+Error downloading Doc5713521824 of contract Test/Contracts/CW2243588/Documentos de contrato: cannot access local variable 'li_response' where it is not associated with a value
+[INFO]    [P3] 2026-07-01 17:00:49 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Contrato firmado
+[INFO]    [P3] 2026-07-01 17:00:54 | API Call Rate limited. Waiting 6 seconds...
+[ERROR]   [P3] 2026-07-01 17:01:10 | 
+Error downloading Doc5713521826 of contract Test/Contracts/CW2243588/Contrato firmado: cannot access local variable 'li_response' where it is not associated with a value
+[INFO]    [P3] 2026-07-01 17:01:10 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[INFO]    [P3] 2026-07-01 17:01:17 | Streaming data directly from API to SharePoint: Documento de art_culos en l_nea.xlsx (5484 bytes)
+[ERROR]   [P3] 2026-07-01 17:01:27 | 
+Error downloading Doc5713521827 of contract Test/Contracts/CW2243588/Contrato firmado: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P3] 2026-07-01 17:01:33 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Requerimientos
+[ERROR]   [P3] 2026-07-01 17:01:39 | 
+Error downloading Doc5713521829 of contract Test/Contracts/CW2243588/Requerimientos: cannot access local variable 'li_response' where it is not associated with a value

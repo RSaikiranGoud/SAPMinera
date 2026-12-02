@@ -1,0 +1,112 @@
+================================================================================
+PROCESS STARTED : 2026-07-23 08:46:14.419563
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-23 08:46:14 | Run Mode: PROD
+[META] 2026-07-23 08:46:14 | Test Run: False
+[INFO]    [P0] 2026-07-23 08:46:15 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-23 08:46:15
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-23 08:46:22 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-23 08:46:22 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 06s
+
+
+================================================================================
+PHASE 2 : Extrating messages of Events
+START : 2026-07-23 08:46:22
+================================================================================
+[ITEM]    [P2] [Project: 1/1 :: Event: 1/1] 2026-07-23 08:46:22 | Fetching messages Details of Event: Doc5531807385 [Project ID: WS5375058379]
+[ITEM]    [P2] [/events/Doc5531807385/messages] 2026-07-23 08:46:39 | Loop Ended: Totally 6 records fetched [Loop Count: 2.0]
+[INFO]    [P2] 2026-07-23 08:46:39 | Fetching SharePoint access token...
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 41s
+
+
+================================================================================
+PHASE 3 : Extracting Key Metrics for sourcing_events_messages
+START : 2026-07-23 08:47:04
+================================================================================
+[ERROR]   [P3] 2026-07-23 08:47:12 | Error in API Endpoint /events/Doc5531807385/messages/MSG673818001/attachments/AJOAAGVMTGdCjQT/content: Expecting value: line 1 column 1 (char 0)
+[ERROR]   [P3] 2026-07-23 08:47:12 | Error Response: None
+[ERROR]   [P3] 2026-07-23 08:47:20 | Error: 'NoneType' object has no attribute 'raw'
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 16s
+
+
+================================================================================
+PHASE 4 : Initiating KEY Layer Data Upload
+START : 2026-07-23 08:47:20
+================================================================================
+[INFO]    [P4] 2026-07-23 08:47:20 | AribaProduction DB Connection Successful
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 5 : Convert Sourcing and Events Details into Excel
+START : 2026-07-23 08:47:20
+================================================================================
+[ERROR]   [P5][sourcing_events_messages_stg] 2026-07-23 08:47:21 | Error while exporting to Excel
+EXCEPTION : [Errno 13] Permission denied: './sourcing/sourcing_event/data/prod_sourcing_events_messages_stg.xlsx'
+Traceback (most recent call last):
+  File "F:\Python_Code\Project_Minera\sourcing\sourcing_event\sourcing_event.py", line 628, in export_to_excel
+    pd.json_normalize(data).to_excel(file_name, index=False)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\00914220\AppData\Roaming\Python\Python313\site-packages\pandas\core\generic.py", line 2312, in to_excel
+    formatter.write(
+    ~~~~~~~~~~~~~~~^
+        excel_writer,
+        ^^^^^^^^^^^^^
+    ...<6 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\00914220\AppData\Roaming\Python\Python313\site-packages\pandas\io\formats\excel.py", line 1003, in write
+    writer = ExcelWriter(
+        writer,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Users\00914220\AppData\Roaming\Python\Python313\site-packages\pandas\io\excel\_openpyxl.py", line 62, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<3 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\00914220\AppData\Roaming\Python\Python313\site-packages\pandas\io\excel\_base.py", line 1281, in __init__
+    self._handles = get_handle(
+                    ~~~~~~~~~~^
+        path, mode, storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\00914220\AppData\Roaming\Python\Python313\site-packages\pandas\io\common.py", line 939, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: './sourcing/sourcing_event/data/prod_sourcing_events_messages_stg.xlsx'
+
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-23 08:47:21
+DURATION : 00h 01m 07s
+================================================================================

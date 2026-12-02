@@ -1,0 +1,53 @@
+================================================================================
+PROCESS STARTED : 2026-07-08 11:05:17.148752
+================================================================================
+[INFO]    [P0] 2026-07-08 11:05:18 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-08 11:05:18 | Run Mode: PROD
+[META] 2026-07-08 11:05:18 | Test Run: False
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-08 11:05:18
+================================================================================
+[INFO]    [P1] 2026-07-08 11:05:30 | Loop 1.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:05:47 | Loop 2.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:06:02 | Loop 3.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:06:20 | Loop 4.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:06:36 | Loop 5.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:06:57 | Loop 6.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:07:14 | Loop 7.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:07:29 | Loop 8.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:07:46 | Loop 9.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:08:01 | Loop 10.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:08:19 | Loop 11.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:08:35 | Loop 12.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:08:49 | Loop 13.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:09:14 | Loop 14.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:09:30 | Loop 15.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:09:46 | Loop 16.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:10:01 | Loop 17.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:10:16 | Loop 18.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:10:33 | Loop 19.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:10:51 | Loop 20.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:11:09 | Loop 21.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:11:29 | Loop 22.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:11:58 | Loop 23.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:12:25 | Loop 24.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:12:42 | Loop 25.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-08 11:13:02 | Loop 26.0: 332 contracts fetched
+[INFO]    [P1] 2026-07-08 11:13:08 | Loop Ended: Totally 10332 contracts fetched
+[SUCCESS] [P1] 2026-07-08 11:13:08 | Contract Workspace Data Extraction Completed.
+[ERROR]   [P1] 2026-07-08 11:13:08 | Error in Contract Workspaces: 'list' object has no attribute 'map'
+
+PHASE 1 COMPLETE
+DURATION : 00h 07m 50s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-08 11:13:08
+DURATION : 00h 07m 51s
+================================================================================

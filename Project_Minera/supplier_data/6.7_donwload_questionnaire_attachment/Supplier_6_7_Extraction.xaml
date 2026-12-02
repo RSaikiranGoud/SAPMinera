@@ -1,0 +1,628 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:si="clr-namespace:System.IO;assembly=System.Private.CoreLib" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1282,10736" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="supplierTable" />
+      <Variable x:TypeArguments="x:String" Name="supplierId" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="700,580" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+      <ueab:ExcelProcessScopeX.Body>
+        <ActivityAction x:TypeArguments="ui:IExcelProcess">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,501" sap2010:WorkflowViewState.IdRef="Sequence_18">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelApplicationCard ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="452,441" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="D:/Ariba/Supplier/supplier_profile.xlsx">
+              <ueab:ExcelApplicationCard.Body>
+                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,221" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ueab:ReadRangeX DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="416,161" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" Range="[Excel.Sheet(&quot;Sheet1&quot;)]" SaveTo="[supplierTable]">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ueab:ReadRangeX>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelApplicationCard.Body>
+            </ueab:ExcelApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ueab:ExcelProcessScopeX.Body>
+    </ueab:ExcelProcessScopeX>
+    <Assign sap:VirtualizedContainerService.HintSize="700,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="sd:DataTable">[supplierTable]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="sd:DataTable">[supplierTable.DefaultView.ToTable(True, "VendorID")]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="700,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Rows loaded: &quot; + supplierTable.Rows.Count.ToString]" />
+    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[supplierTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="700,9783" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+      <ui:ForEachRow.Body>
+        <ActivityAction x:TypeArguments="sd:DataRow">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="698,9610" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Assign sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[supplierId]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[CurrentRow("VendorID").ToString.Trim]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="664,175" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[&quot;Processing supplier: &quot; + supplierId]" />
+            <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome Ariba Spend Management" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="664,9200" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="662,9006" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Proveedores y clientes(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="628,266" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="39, 227, 186, 29" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='SearchBarCategoryMenuId' aw-name='PopupMenuLink' tag='A' /&gt;" Guid="fcc3de88-6899-4534-b495-a5ce732432a4" InformativeScreenshot="ab6f0b9ecb3daf969e4f71d1177bfe72.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                      </uix:NClick.Target>
+                      <uix:NClick.VerifyOptions>
+                        <uix:VerifyExecutionOptions Mode="Appears" Retry="True" Timeout="45">
+                          <uix:VerifyExecutionOptions.Target>
+                            <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="39, 227, 186, 29" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='SearchBarCategoryMenuId' aw-name='PopupMenuLink' tag='A' /&gt;" Guid="5635375a-a8ca-4dfa-baa4-6b0e8c1e89c0" InformativeScreenshot="ab6f0b9ecb3daf969e4f71d1177bfe72.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                          </uix:VerifyExecutionOptions.Target>
+                        </uix:VerifyExecutionOptions>
+                      </uix:NClick.VerifyOptions>
+                    </uix:NClick>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Proveedores y clientes'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="628,194" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="349, 558, 307, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='  Suppliers and Customers' aria-role='menuitem' class='w-pmi-item' parentid='SearchBarCategoryMenuId' tag='A' /&gt;" Guid="b55673cc-c377-4af7-bcb7-376ea2e60696" InformativeScreenshot="3ba7166168f6b265392728485a0e6a23.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'BUTTON _poi6_b'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="628,194" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="914, 282, 100, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-name='TextButton' tag='BUTTON' /&gt;" Guid="0f17f5d9-6b33-4a50-a717-6c322ea553b3" InformativeScreenshot="bb88c010e71c58a91985256a6f4a01d6.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                    <uix:NCheckState DisplayName="Check App State 'Find suppliers and cust…'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="628,609" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Timeout="45" Version="V5">
+                      <uix:NCheckState.IfExists>
+                        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </uix:NCheckState.IfExists>
+                      <uix:NCheckState.IfNotExists>
+                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Throw Exception="[New System.Exception(&quot;Supplier search page did not load within 45 seconds.&quot;)]" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                        </Sequence>
+                      </uix:NCheckState.IfNotExists>
+                      <uix:NCheckState.Target>
+                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="38, 142, 1860, 61" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Search Suppliers and Customers' tag='DIV' /&gt;" Guid="ad16b7f4-8c2b-490b-a0b1-3d63fc6b5fa6" InformativeScreenshot="10a513c0edde96da9372f8b5baac930a.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                      </uix:NCheckState.Target>
+                    </uix:NCheckState>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Buscar utilizando Nombr…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="628,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Text="[supplierId]" Version="V5">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="53, 441, 382, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Search Filter' aw-name='SearchBox' tag='DIV' /&gt;&lt;webctrl aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aw-name='TextField' tag='INPUT' /&gt;" Guid="0d852692-be4b-47a7-8650-42fb7da3b188" InformativeScreenshot="dcc22f93f89d6ffe580ac8f82e6fc587.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Look for'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="628,194" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="1783, 496, 100, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Search Filter' aw-name='SearchBox' tag='DIV' /&gt;&lt;webctrl aw-label='Search' aw-name='TextButton' tag='BUTTON' /&gt;" Guid="e05d979f-3b88-46e0-89ea-192e654e2e63" InformativeScreenshot="d2016adc3ee03ce91a58a27d9fdf68a8.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                    <uix:NCheckState DisplayName="Check App State 'CALABRIAN CORPORATION'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="628,7243" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Timeout="45" Version="V5">
+                      <uix:NCheckState.IfExists>
+                        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="626,6622" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'CALABRIAN CORPORATION'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="592,194" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="116, 641, 347, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Search Results' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aw-collabel='Organization Name' aw-name='HyperLink' aw-tablerow='0' tag='A' /&gt;" Guid="b7686390-1408-4ee5-91d8-f73f4c21e5cc" InformativeScreenshot="cef89953a69b66531960799376263068.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NCheckState DisplayName="Check App State 'Profile'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="592,6368" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Timeout="45" Version="V5">
+                            <uix:NCheckState.IfExists>
+                              <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="590,5747" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="556,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="4" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                  <uix:NMouseScroll.SearchedElement>
+                                    <uix:SearchedElement>
+                                      <uix:SearchedElement.InUiElement>
+                                        <InArgument x:TypeArguments="ui:UiElement" />
+                                      </uix:SearchedElement.InUiElement>
+                                      <uix:SearchedElement.OutUiElement>
+                                        <OutArgument x:TypeArguments="ui:UiElement" />
+                                      </uix:SearchedElement.OutUiElement>
+                                      <uix:SearchedElement.Target>
+                                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="0bzoRe-Dv0yCITaGTs0wyA" DesignTimeRectangle="23, -59, 1860, 1260" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='w-tab-content' tag='DIV' /&gt;" Guid="b0aedbc2-bccc-448a-b7e6-8d8eb8cb77bb" InformativeScreenshot="5b72dafec62508aadfa2380eb55536e3.jpg" Reference="N_8yaiPcqkitFyb-POwEaQ/YvO6xyGbM0OgEUgo-_RHsg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                      </uix:SearchedElement.Target>
+                                      <uix:SearchedElement.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:SearchedElement.Timeout>
+                                    </uix:SearchedElement>
+                                  </uix:NMouseScroll.SearchedElement>
+                                </uix:NMouseScroll>
+                                <uix:NCheckState DisplayName="Check App State 'Profile questionnaire'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="556,5372" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Timeout="10" Version="V5">
+                                  <uix:NCheckState.IfExists>
+                                    <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="554,4751" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'A _poyizb'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,194" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="1841, 856, 27, 18" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl class='awtMMScroll' tag='DIV' /&gt;" Guid="376dfc96-732f-4d6a-bc20-0376e22e4c0a" InformativeScreenshot="975e7905a646d81933df0e8dad91d3ec.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NCheckState DisplayName="Check App State 'Nombre'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="520,460" sap2010:WorkflowViewState.IdRef="NCheckState_6" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                        <uix:NCheckState.IfExists>
+                                          <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll 'Nombre'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,289" sap2010:WorkflowViewState.IdRef="NMouseScroll_4" InteractionMode="HardwareEvents" MovementUnits="5" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                              <uix:NMouseScroll.Target>
+                                                <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="H9O1geXQz0mmlER2gzYTgQ" DesignTimeRectangle="23, 889, 1139, 31" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aaname=' Name ' tag='TH' /&gt;" Guid="1ee0903c-67bb-4104-b693-4a7691659efa" InformativeScreenshot="3c1457454fc37e3895ce6b58bf60754f.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/Cldbb0ktS0yMi8ihPeeEFA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                              </uix:NMouseScroll.Target>
+                                            </uix:NMouseScroll>
+                                          </Sequence>
+                                        </uix:NCheckState.IfExists>
+                                        <uix:NCheckState.IfNotExists>
+                                          <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Sequence>
+                                        </uix:NCheckState.IfNotExists>
+                                        <uix:NCheckState.Target>
+                                          <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="H9O1geXQz0mmlER2gzYTgQ" DesignTimeRectangle="23, 889, 1139, 31" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aaname=' Name ' tag='TH' /&gt;" Guid="1ee0903c-67bb-4104-b693-4a7691659efa" InformativeScreenshot="3c1457454fc37e3895ce6b58bf60754f.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/Cldbb0ktS0yMi8ihPeeEFA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                        </uix:NCheckState.Target>
+                                      </uix:NCheckState>
+                                      <uix:NCheckState DisplayName="Check App State 'Export all rows'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="520,4037" sap2010:WorkflowViewState.IdRef="NCheckState_5" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Timeout="15" Version="V5">
+                                        <uix:NCheckState.IfExists>
+                                          <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="518,3416" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                                            <Sequence.Variables>
+                                              <Variable x:TypeArguments="x:String" Name="destinationFile" />
+                                              <Variable x:TypeArguments="si:FileInfo" Name="downloadedfile" />
+                                            </Sequence.Variables>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <uix:NCheckState DisplayName="Check App State '3.DECLARACION DE PARTE …'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="484,720" sap2010:WorkflowViewState.IdRef="NCheckState_7" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Timeout="15" Version="V5">
+                                              <uix:NCheckState.IfExists>
+                                                <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                </Sequence>
+                                              </uix:NCheckState.IfExists>
+                                              <uix:NCheckState.IfNotExists>
+                                                <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,285" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="RecoverAndReturnToMain - Invoke Workflow File (RecoverAndReturnToMain.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_5" UnSafe="False" WorkflowFileName="RecoverAndReturnToMain.xaml">
+                                                    <ui:InvokeWorkflowFile.Arguments>
+                                                      <InArgument x:TypeArguments="x:Boolean" x:Key="in_CloseProfile">True</InArgument>
+                                                      <InArgument x:TypeArguments="x:String" x:Key="in_ErrorMessage">Skipping: File Link does not Appeared</InArgument>
+                                                      <InArgument x:TypeArguments="x:String" x:Key="in_SupplierId">[supplierId]</InArgument>
+                                                    </ui:InvokeWorkflowFile.Arguments>
+                                                  </ui:InvokeWorkflowFile>
+                                                  <ui:Continue sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Continue_5" />
+                                                </Sequence>
+                                              </uix:NCheckState.IfNotExists>
+                                              <uix:NCheckState.Target>
+                                                <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="VF53iQE91U2OkSVBoSDTzQ" DesignTimeRectangle="166, 499, 224, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aw-collabel='Name' aw-name='PopupMenuLink' aw-tabledetailrow='0' tag='A' /&gt;" Guid="6c5a33d3-6a14-4acc-a1fb-77abe59d90fb" InformativeScreenshot="4ba92c297df9f5cada16fc775d2fa48f.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/9Nnjb0L_fk2zzuciVmMbww" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                              </uix:NCheckState.Target>
+                                            </uix:NCheckState>
+                                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'VIGENCIA PODERES 11Y6 -…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,194" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="HardwareEvents" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                              <uix:NClick.KeyModifiers>
+                                                <InArgument x:TypeArguments="uix:NKeyModifiers" />
+                                              </uix:NClick.KeyModifiers>
+                                              <uix:NClick.Target>
+                                                <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="cqm6XtlwakK6M1BW4fxFHg" DesignTimeRectangle="166, 499, 224, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aw-collabel='Name' aw-name='PopupMenuLink' aw-tabledetailrow='0' tag='A' /&gt;" Guid="f0ab2287-d487-49e6-a080-5b5e7d414146" InformativeScreenshot="1734f1f7f5a97ad1477fbf9c2e5bd910.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/4_sDN6D7RE2StbVI_6-kyg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                              </uix:NClick.Target>
+                                            </uix:NClick>
+                                            <uix:NCheckState DisplayName="Check App State 'Descargar este adjunto'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="484,720" sap2010:WorkflowViewState.IdRef="NCheckState_8" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                              <uix:NCheckState.IfExists>
+                                                <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                </Sequence>
+                                              </uix:NCheckState.IfExists>
+                                              <uix:NCheckState.IfNotExists>
+                                                <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,285" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="RecoverAndReturnToMain - Invoke Workflow File (RecoverAndReturnToMain.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="RecoverAndReturnToMain.xaml">
+                                                    <ui:InvokeWorkflowFile.Arguments>
+                                                      <InArgument x:TypeArguments="x:Boolean" x:Key="in_CloseProfile">True</InArgument>
+                                                      <InArgument x:TypeArguments="x:String" x:Key="in_ErrorMessage">Skipping: Download Button not Appeared</InArgument>
+                                                      <InArgument x:TypeArguments="x:String" x:Key="in_SupplierId">[supplierId]</InArgument>
+                                                    </ui:InvokeWorkflowFile.Arguments>
+                                                  </ui:InvokeWorkflowFile>
+                                                  <ui:Continue sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Continue_6" />
+                                                </Sequence>
+                                              </uix:NCheckState.IfNotExists>
+                                              <uix:NCheckState.Target>
+                                                <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="XFzYGwkMLUS3V-SmPnKNyg" DesignTimeRectangle="237, 610, 211, 32" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='  Download this attachment' aria-role='menuitem' css-selector='body&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;a' tag='A' /&gt;" Guid="313dfc8b-eaa6-4946-b320-2a7c6e27b3d0" InformativeScreenshot="b84d01c7e07363720b82f543d735d0a2.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/tYCa2H7uUk2Nc-9WOB5BVQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                              </uix:NCheckState.Target>
+                                            </uix:NCheckState>
+                                            <ui:GetLastDownloadedFile FileResource="{x:Null}" IgnoreFiles="{x:Null}" DisplayName="Wait for Download" DownloadFolder="[System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), &quot;Downloads&quot;)]" File="[downloadedfile]" sap:VirtualizedContainerService.HintSize="484,537" sap2010:WorkflowViewState.IdRef="GetLastDownloadedFile_1" Timeout="800">
+                                              <ui:GetLastDownloadedFile.Body>
+                                                <ActivityAction>
+                                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,245" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Descargar este adjunto'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,185" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="XFzYGwkMLUS3V-SmPnKNyg" DesignTimeRectangle="237, 610, 211, 32" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='  Download this attachment' aria-role='menuitem' css-selector='body&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;a' tag='A' /&gt;" Guid="313dfc8b-eaa6-4946-b320-2a7c6e27b3d0" InformativeScreenshot="b84d01c7e07363720b82f543d735d0a2.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/tYCa2H7uUk2Nc-9WOB5BVQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                  </Sequence>
+                                                </ActivityAction>
+                                              </ui:GetLastDownloadedFile.Body>
+                                            </ui:GetLastDownloadedFile>
+                                            <Assign sap:VirtualizedContainerService.HintSize="484,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="x:String">[destinationFile]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.IO.Path.Combine(
+    "D:\ariba\SAPAriba\QuestionnaireExports",
+    System.Text.RegularExpressions.Regex.Replace(
+        supplierId.Replace(".", "_"),
+        "[&lt;&gt;:""/\\|?*]",
+        ""
+    ).Trim().TrimEnd("."c),
+    "6.7_" +
+    System.Text.RegularExpressions.Regex.Replace(
+        supplierId.Replace(".", "_"),
+        "[&lt;&gt;:""/\\|?*]",
+        ""
+    ).Trim().TrimEnd("."c) +
+    System.IO.Path.GetExtension(downloadedFile.FullName)
+)]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <ui:CreateDirectory ContinueOnError="{x:Null}" Output="{x:Null}" DisplayName="Create Folder" sap:VirtualizedContainerService.HintSize="484,123" sap2010:WorkflowViewState.IdRef="CreateDirectory_1" Path="[System.IO.Path.GetDirectoryName(destinationFile)]" />
+                                            <ui:MoveFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[destinationFile]" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="484,193" sap2010:WorkflowViewState.IdRef="MoveFile_1" Path="[downloadedfile.FullName]" />
+                                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'DIV'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,194" sap2010:WorkflowViewState.IdRef="NClick_12" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                              <uix:NClick.Target>
+                                                <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" ContentHash="m5ST9CL-bU6TKAJIeg6qEw" DesignTimeRectangle="1841, 119, 27, 18" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl class='awtMMMax' tag='DIV' /&gt;" Guid="37d2dd66-d453-4ffb-a8d1-6fc8dd6b65d2" InformativeScreenshot="f8fd76a1e1c3182aa38bd63e2a5bdf91.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/KcspR-jO60-j0G0YG0XoTQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                              </uix:NClick.Target>
+                                            </uix:NClick>
+                                            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="[UiPath.UIAutomationNext.Enums.NScrollDirection.Up]" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_2" InteractionMode="HardwareEvents" MovementUnits="6" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                              <uix:NMouseScroll.SearchedElement>
+                                                <uix:SearchedElement>
+                                                  <uix:SearchedElement.InUiElement>
+                                                    <InArgument x:TypeArguments="ui:UiElement" />
+                                                  </uix:SearchedElement.InUiElement>
+                                                  <uix:SearchedElement.OutUiElement>
+                                                    <OutArgument x:TypeArguments="ui:UiElement" />
+                                                  </uix:SearchedElement.OutUiElement>
+                                                  <uix:SearchedElement.Target>
+                                                    <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="80, 103, 118, 28" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-name='HyperLink' class='leg-txt-dec-none' tag='A' /&gt;" Guid="ff63b1f2-d128-45f3-a6ee-31df424b4dd2" InformativeScreenshot="18131e7c95245bf50c9a5fe28ebcab80.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                                  </uix:SearchedElement.Target>
+                                                  <uix:SearchedElement.Timeout>
+                                                    <InArgument x:TypeArguments="x:Double" />
+                                                  </uix:SearchedElement.Timeout>
+                                                </uix:SearchedElement>
+                                              </uix:NMouseScroll.SearchedElement>
+                                            </uix:NMouseScroll>
+                                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'A __vgczb'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,185" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c5c35dbd-461a-40ea-953d-3e76d4ea7d17" Version="V5">
+                                              <uix:NClick.Target>
+                                                <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="80, 103, 118, 28" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-name='HyperLink' class='leg-txt-dec-none' tag='A' /&gt;" Guid="1d2cac1d-15bc-453d-92ab-6324f639de81" InformativeScreenshot="18131e7c95245bf50c9a5fe28ebcab80.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                              </uix:NClick.Target>
+                                            </uix:NClick>
+                                          </Sequence>
+                                        </uix:NCheckState.IfExists>
+                                        <uix:NCheckState.IfNotExists>
+                                          <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="518,285" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="RecoverAndReturnToMain - Invoke Workflow File (RecoverAndReturnToMain.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="RecoverAndReturnToMain.xaml">
+                                              <ui:InvokeWorkflowFile.Arguments>
+                                                <InArgument x:TypeArguments="x:Boolean" x:Key="in_CloseProfile">True</InArgument>
+                                                <InArgument x:TypeArguments="x:String" x:Key="in_ErrorMessage">Skipping: Couldn't Find 6.7 Row</InArgument>
+                                                <InArgument x:TypeArguments="x:String" x:Key="in_SupplierId">[supplierId]</InArgument>
+                                              </ui:InvokeWorkflowFile.Arguments>
+                                            </ui:InvokeWorkflowFile>
+                                            <ui:Continue sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Continue_4" />
+                                          </Sequence>
+                                        </uix:NCheckState.IfNotExists>
+                                        <uix:NCheckState.Target>
+                                          <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="68, 635, 892, 15" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aw-collabel='Name' tag='SPAN' innertext='  6.7     Billing verification address (electric, water, gas, phone bill, rental contract) Not older than three months. Please note that bank statements are not valid.       ' /&gt;" Guid="4982a22d-430c-4e9d-add7-f0ede05f294b" InformativeScreenshot="4367c96de1d5fcc873d7d1cdc1a01b8d.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                        </uix:NCheckState.Target>
+                                      </uix:NCheckState>
+                                    </Sequence>
+                                  </uix:NCheckState.IfExists>
+                                  <uix:NCheckState.IfNotExists>
+                                    <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="554,285" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="RecoverAndReturnToMain - Invoke Workflow File (RecoverAndReturnToMain.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="RecoverAndReturnToMain.xaml">
+                                        <ui:InvokeWorkflowFile.Arguments>
+                                          <InArgument x:TypeArguments="x:Boolean" x:Key="in_CloseProfile">False</InArgument>
+                                          <InArgument x:TypeArguments="x:String" x:Key="in_ErrorMessage">Skipping: Couldn't Find Questionnaire Table</InArgument>
+                                          <InArgument x:TypeArguments="x:String" x:Key="in_SupplierId">[supplierId]</InArgument>
+                                        </ui:InvokeWorkflowFile.Arguments>
+                                      </ui:InvokeWorkflowFile>
+                                      <ui:Continue sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Continue_3" />
+                                    </Sequence>
+                                  </uix:NCheckState.IfNotExists>
+                                  <uix:NCheckState.Target>
+                                    <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="23, 857, 166, 16" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl tag='SPAN' /&gt;" Guid="4ad5ff5b-cc5a-4a4d-8765-b63d7664545d" InformativeScreenshot="6a1a782e2554dc270e18826132a0071e.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                                  </uix:NCheckState.Target>
+                                </uix:NCheckState>
+                              </Sequence>
+                            </uix:NCheckState.IfExists>
+                            <uix:NCheckState.IfNotExists>
+                              <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="590,285" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="RecoverAndReturnToMain - Invoke Workflow File (RecoverAndReturnToMain.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="RecoverAndReturnToMain.xaml">
+                                  <ui:InvokeWorkflowFile.Arguments>
+                                    <InArgument x:TypeArguments="x:Boolean" x:Key="in_CloseProfile">False</InArgument>
+                                    <InArgument x:TypeArguments="x:String" x:Key="in_ErrorMessage">Skipping: Supplier results did not load within 45 seconds.</InArgument>
+                                    <InArgument x:TypeArguments="x:String" x:Key="in_SupplierId">[supplierId]</InArgument>
+                                  </ui:InvokeWorkflowFile.Arguments>
+                                </ui:InvokeWorkflowFile>
+                                <ui:Continue sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Continue_2" />
+                              </Sequence>
+                            </uix:NCheckState.IfNotExists>
+                            <uix:NCheckState.Target>
+                              <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="38, 221, 75, 51" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='tab' aw-name='HyperLink' tag='A' /&gt;" Guid="8a6d44db-b8b8-4624-9910-72e9fd884442" InformativeScreenshot="277fc14846729b374fc54e96368204b6.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                            </uix:NCheckState.Target>
+                          </uix:NCheckState>
+                        </Sequence>
+                      </uix:NCheckState.IfExists>
+                      <uix:NCheckState.IfNotExists>
+                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="626,285" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="RecoverAndReturnToMain - Invoke Workflow File (RecoverAndReturnToMain.xaml)" sap:VirtualizedContainerService.HintSize="416,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="RecoverAndReturnToMain.xaml">
+                            <ui:InvokeWorkflowFile.Arguments>
+                              <InArgument x:TypeArguments="x:Boolean" x:Key="in_CloseProfile">False</InArgument>
+                              <InArgument x:TypeArguments="x:String" x:Key="in_ErrorMessage">Skipping: Supplier id page did not load within 45 seconds</InArgument>
+                              <InArgument x:TypeArguments="x:String" x:Key="in_SupplierId">[supplierId]</InArgument>
+                            </ui:InvokeWorkflowFile.Arguments>
+                          </ui:InvokeWorkflowFile>
+                          <ui:Continue sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Continue_1" />
+                        </Sequence>
+                      </uix:NCheckState.IfNotExists>
+                      <uix:NCheckState.Target>
+                        <uix:TargetAnchorable BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="116, 641, 347, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Search Results' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aw-collabel='Organization Name' aw-name='HyperLink' aw-tablerow='0' tag='A' /&gt;" Guid="3acbb4e7-0433-414d-ae90-a490a7ba4b86" InformativeScreenshot="ac0658fb288031cf68287d823f2b2208.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6" />
+                      </uix:NCheckState.Target>
+                    </uix:NCheckState>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.OCREngine>
+                <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+                  <ActivityFunc.Argument>
+                    <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+                  </ActivityFunc.Argument>
+                </ActivityFunc>
+              </uix:NApplicationCard.OCREngine>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="-8, -8, 1552, 742" BrowserType="Chrome" ContentHash="1WZSIK7g-EWBhAISJwXCSw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAM/SURBVFhHxZLLTxNRFMbnT+A/oKm0vsrDtSv3sHGnO9QiolES4kJNFBSJaEStgIJGRUVRhFqKaFDxVV7ScHnYUgWhWC0YpfhAI7r4vPfOnXaGXhVdjF/yy/3Od+6ZMwxVAPxXpKGZSEMzkYZmIg3NRBqaiTQ0E2loJoqtZQoaaZ5kn+aJ6rKoQO9VEn39rD5TT0PeMk0Uy7VJMFLFyX1Dwv+ul9oQjnte67whF/f0s9Zrk8RyI5KipNaNQmNra4RT4I3Es9S6MZ0fhWVBrfZlmdHr56wXx4jl8ngK/xdYa4I443uL2bkftDbqQegjrDUBrD4XMvQrOqJYUhtEwY1xkRg1Ev2KgqYJOhvk81Z6VyOtdoRYz4b4coZS4g3zIZnuD8dgOzGAkpYJkagKRuZgdw0g/8oLkSRr9vN35JwNwEbvsbsM28lBYq8aii9nKPcG3rP7XJcfRbG+ZghF9SG4u6eRU0WHDj9F7/MP4kZC2ZX0BS4ERQW4e6Z53ROaFQlwuj3C5+2H+7D0SB+xHfUbljOU9v539FQV+zSPix2vkXPMj6WlXbBTsiv8omtU3f0INtcOiQqobpuA/UAXiuoSL3WqLcyfsay0mywr60lazlCcVf30TFbnsxmsO+5HeWPiM1d6XgoHhKe+IK+aiAroCsygyjvOc03l15/DvvcxsRX7pMsZyvJdHXAef4qh0eTPPBn9wtGUXerDne6oqOgLuUeFS1bs4zzWFD8mK/Y8/OVyhuIoaofGuoM+nPeO0VyuzsF3CL+ZExX9CjqvKfZhHo33JrF2/xOycufd3y5nKI7tbfxBJxtG4DzUicJjvTT/e7muBuHYflul8A6h/HE5Q9ld2UfPP+uJfzrOzOw3kSbkqg/AUdCK9K2txLHt1qKWM5Qd5Z0YDM5Qb9TEq0/CqT59cwsy8lXKapN/uK5Lw0jP95KMLd5FL2comc6b0HDue4BNFOYzdLmBPI8K9QvukIw8T0pmblNWVm7z4r/Aqo1uMLIYG5pVT884ohfPeZ3oi1mSucn9V3+5hsIeQt9afWCuSrzmvcQy3l+Y5zYTev+fljOkoZlIQzORhmYiDc1EGpqJNDQTaWgm0tA8oPwES1YLjswN8o8AAAAASUVORK5CYII=" InformativeScreenshot="87da7e71a85e4330ba6ab509a3024289.jpg" Reference="dG1J3-IAcUa6xBjAaFO9Bg/_3wODUl_Ik25FXOOa_vosQ" Selector="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" Url="https://s1.ariba.com/Sourcing/Main/aw?awh=r&amp;awssk=ZQ2BBiOO_DB.AaPJ&amp;realm=amc&amp;dard=1" Version="V3">
+                  <uix:TargetApp.Arguments>
+                    <InArgument x:TypeArguments="x:String" />
+                  </uix:TargetApp.Arguments>
+                  <uix:TargetApp.WorkingDirectory>
+                    <InArgument x:TypeArguments="x:String" />
+                  </uix:TargetApp.WorkingDirectory>
+                </uix:TargetApp>
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ui:ForEachRow.Body>
+    </ui:ForEachRow>
+  </Sequence>
+</Activity>

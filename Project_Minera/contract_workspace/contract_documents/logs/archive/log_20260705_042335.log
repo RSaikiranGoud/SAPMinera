@@ -1,0 +1,86 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 04:23:35.557743
+================================================================================
+[INFO]    [P0] 2026-07-05 04:23:39 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-05 04:23:39 | Run Mode: TEST
+[META] 2026-07-05 04:23:39 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-05 04:23:39
+================================================================================
+[INFO]    [P1] 2026-07-05 04:23:47 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-05 04:23:47 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-05 04:23:47 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-05 04:24:05 | Run Mode: TEST
+[META] 2026-07-05 04:24:05 | Test Run: True
+[WARNING]    [P1] 2026-07-05 04:24:11 | Excel file './contract_workspace/data/contract_documents_metadata.xlsx' does not exist.
+[WARNING]    [P1] 2026-07-05 04:24:11 | Excel file './contract_workspace/data/contract_documents_error.xlsx' does not exist.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 31s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-05 04:24:11
+================================================================================
+[ITEM]    [P2] [Contract: 1/2] 2026-07-05 04:24:17 | Fetching Documnets for Contract [CW2243578]
+[INFO]    [P2] 2026-07-05 04:24:50 | Appending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:24:50 | Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:24:50 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:24:50 | Extending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:25:18 | Appending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:25:18 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-05 04:25:53 | LI Appending Len Meta: 2, Data types: [<class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:25:53 | Len Meta: 2, Data types: [<class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:25:53 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:25:53 | Extending Len Meta: 3, Data types: [<class 'dict'>, <class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:26:20 | Appending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:26:20 | Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:26:20 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:26:20 | Extending Len Meta: 4, Data types: [<class 'dict'>, <class 'dict'>, <class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:26:20 | Len Meta: 4, Data types: [<class 'dict'>, <class 'dict'>, <class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:26:20 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:26:20 | [{'id': 'Doc5711491626', 'name': 'SUSTITUIRBorradorClausulado.docx', 'version': '2', 'parentFolderId': 'WS5711491625', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:57:01.283+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Documentos de contrato', 'file_name': 'Doc5711491626_SUSTITUIRBorradorClausulado.docx', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B0C3404BB-4075-469F-908F-72C561E87101%7D&file=Doc5711491626_SUSTITUIRBorradorClausulado.docx&action=default&mobileredirect=true"', 'file_category': 'Documentos de contrato'}, {'id': 'Doc5711491628', 'name': 'SUSTITUIR Contrato firmado.pdf', 'version': '2', 'parentFolderId': 'WS5711491627', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:59:03.226+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Contrato firmado', 'file_name': 'Doc5711491628_SUSTITUIR Contrato firmado.pdf', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents/Contracts/CW2243578/Contrato%20firmado/Doc5711491628_SUSTITUIR%20Contrato%20firmado.pdf"', 'file_category': 'Contrato firmado'}, {'id': 'Doc5711491629', 'name': 'Documento de artículos en línea', 'version': '2', 'parentFolderId': 'WS5711491627', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:57:55.742+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Line Items Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Contrato firmado', 'file_name': 'Documento de art_culos en l_nea.xlsx', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B63D41FE2-138B-4501-8D9C-910922F169A4%7D&file=Documento%20de%20art_culos%20en%20l_nea.xlsx&action=default&mobileredirect=true"', 'file_category': 'Contrato firmado'}, {'id': 'Doc5711491631', 'name': 'SUSTITUIR Documentos Requerimientos.zip', 'version': '2', 'parentFolderId': 'WS5711491630', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:53:00.487+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Requerimientos', 'file_name': 'Doc5711491631_SUSTITUIR Documentos Requerimientos.zip', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents/Contracts/CW2243578/Requerimientos/Doc5711491631_SUSTITUIR%20Documentos%20Requerimientos.zip"', 'file_category': 'Requerimientos'}]
+[ITEM]    [P2] [Contract: 2/2] 2026-07-05 04:26:27 | Fetching Documnets for Contract [CW2243588]
+[INFO]    [P2] 2026-07-05 04:27:00 | Appending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:27:00 | Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:27:00 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:27:00 | Extending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:27:27 | Appending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:27:42 | LI Appending Len Meta: 2, Data types: [<class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:27:42 | Len Meta: 2, Data types: [<class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:27:42 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:27:42 | Extending Len Meta: 3, Data types: [<class 'dict'>, <class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:28:10 | Appending Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:28:10 | Len Meta: 1, Data types: [<class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:28:10 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:28:10 | Extending Len Meta: 4, Data types: [<class 'dict'>, <class 'dict'>, <class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:28:10 | Len Meta: 4, Data types: [<class 'dict'>, <class 'dict'>, <class 'dict'>, <class 'dict'>]
+[INFO]    [P2] 2026-07-05 04:28:10 | Len Error: 0, Data types: []
+[INFO]    [P2] 2026-07-05 04:28:10 | [{'id': 'Doc5713521824', 'name': 'SUSTITUIRBorradorClausulado.docx', 'version': '2', 'parentFolderId': 'WS5713521823', 'projectId': 'CW2243588', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-26T15:58:35.050+0000', 'creationDate': '2026-05-26T15:55:55.629+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243588/Documentos de contrato', 'file_name': 'Doc5713521824_SUSTITUIRBorradorClausulado.docx', 'contract_id': 'CW2243588', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B5284F438-28A9-4B1A-BC10-5CE9E65BD05D%7D&file=Doc5713521824_SUSTITUIRBorradorClausulado.docx&action=default&mobileredirect=true"', 'file_category': 'Documentos de contrato'}, {'id': 'Doc5713521826', 'name': 'SUSTITUIR Contrato firmado.pdf', 'version': '2', 'parentFolderId': 'WS5713521825', 'projectId': 'CW2243588', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-26T15:59:59.699+0000', 'creationDate': '2026-05-26T15:55:55.629+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243588/Contrato firmado', 'file_name': 'Doc5713521826_SUSTITUIR Contrato firmado.pdf', 'contract_id': 'CW2243588', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents/Contracts/CW2243588/Contrato%20firmado/Doc5713521826_SUSTITUIR%20Contrato%20firmado.pdf"', 'file_category': 'Contrato firmado'}, {'id': 'Doc5713521827', 'name': 'Documento de artículos en línea', 'version': '2', 'parentFolderId': 'WS5713521825', 'projectId': 'CW2243588', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-26T15:59:52.866+0000', 'creationDate': '2026-05-26T15:55:55.629+0000', 'documentType': 'Line Items Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243588/Contrato firmado', 'file_name': 'Documento de art_culos en l_nea.xlsx', 'contract_id': 'CW2243588', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BFCE13991-8E61-47B1-B816-D3B939B3AA00%7D&file=Documento%20de%20art_culos%20en%20l_nea.xlsx&action=default&mobileredirect=true"', 'file_category': 'Contrato firmado'}, {'id': 'Doc5713521829', 'name': 'SUSTITUIR Documentos Requerimientos.zip', 'version': '2', 'parentFolderId': 'WS5713521828', 'projectId': 'CW2243588', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-26T15:56:25.571+0000', 'creationDate': '2026-05-26T15:55:55.629+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243588/Requerimientos', 'file_name': 'Doc5713521829_SUSTITUIR Documentos Requerimientos.zip', 'contract_id': 'CW2243588', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents/Contracts/CW2243588/Requerimientos/Doc5713521829_SUSTITUIR%20Documentos%20Requerimientos.zip"', 'file_category': 'Requerimientos'}]
+[INFO]    [P2] 2026-07-05 04:28:10 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-05 04:28:10 | No. of Documents Processed: 8 for total 2 Contracts
+[INFO]    [P2] 2026-07-05 04:28:10 | No. of Documents Downloaded: 8 for total 2 Contracts
+[INFO]    [P2] 2026-07-05 04:28:10 | No. of Contract error: 0
+[INFO]    [P2] 2026-07-05 04:28:10 | No. of Document error: 0
+[INFO]    [P2] 2026-07-05 04:28:10 | Check contract_documents_error excel file for more info on errors.
+[INFO]    [P2] 2026-07-05 04:28:10 | Documents available in SharePoint
+
+PHASE 2 COMPLETE
+DURATION : 00h 03m 58s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-05 04:28:10
+DURATION : 00h 04m 34s
+================================================================================

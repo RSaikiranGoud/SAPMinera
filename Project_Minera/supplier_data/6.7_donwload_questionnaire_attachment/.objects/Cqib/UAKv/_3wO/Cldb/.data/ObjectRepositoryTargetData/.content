@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="H9O1geXQz0mmlER2gzYTgQ" Reference="dG1J3-IAcUa6xBjAaFO9Bg/Cldbb0ktS0yMi8ihPeeEFA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="s1.ariba.com/Sourcing/Main/aw" DesignTimeRectangle="23, 889, 1139, 31" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aw-label='Profile Questionnaire' aw-name='DataTable' tag='TABLE' /&gt;&lt;webctrl aaname=' Name ' tag='TH' /&gt;" Guid="1ee0903c-67bb-4104-b693-4a7691659efa" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ariba Spend Management' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="3c1457454fc37e3895ce6b58bf60754f.jpg" xmlns="">0NfB7dC4L006yYOvfd-KsnQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

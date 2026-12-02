@@ -1,0 +1,68 @@
+================================================================================
+PROCESS STARTED : 2026-07-03 12:55:18.133059
+================================================================================
+[INFO]    [P0] 2026-07-03 12:55:21 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-03 12:55:21 | Run Mode: TEST
+[META] 2026-07-03 12:55:21 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-03 12:55:21
+================================================================================
+[INFO]    [P1] 2026-07-03 12:55:24 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-03 12:55:24 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-03 12:55:24
+================================================================================
+[INFO]    [P2] 2026-07-03 12:55:24 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Documents Extraction Initiated
+################################################################################
+[META] 2026-07-03 12:55:29 | Run Mode: TEST
+[META] 2026-07-03 12:55:29 | Test Run: True
+[ITEM]    [P2] [Contract: 1/2] 2026-07-03 12:55:31 | Fetching Documnets for Contract [CW2243578]
+[ITEM]    [P2] [CW2243578: 1/3] 2026-07-03 12:55:33 | Fetching Document: [WS5711491625] [Contracts/CW2243578]
+[ITEM]    [P2] [CW2243578: 1/1] 2026-07-03 12:55:34 | Fetching Document: [Doc5711491626] [Contracts/CW2243578/Documentos de contrato]
+[ITEM]    [P2] [CW2243578: 2/3] 2026-07-03 12:55:38 | Fetching Document: [WS5711491627] [Contracts/CW2243578]
+[ITEM]    [P2] [CW2243578: 1/2] 2026-07-03 12:55:39 | Fetching Document: [Doc5711491628] [Contracts/CW2243578/Contrato firmado]
+[ITEM]    [P2] [CW2243578: 2/2] 2026-07-03 12:55:49 | Fetching Document: [Doc5711491629] [Contracts/CW2243578/Contrato firmado]
+[INFO]    [P2] 2026-07-03 12:55:49 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P2] 2026-07-03 12:55:49 | Refreshing authentication context for Contract Line Items API...
+[ITEM]    [P2] [CW2243578: 3/3] 2026-07-03 12:56:05 | Fetching Document: [WS5711491630] [Contracts/CW2243578]
+[ITEM]    [P2] [CW2243578: 1/1] 2026-07-03 12:56:11 | Fetching Document: [Doc5711491631] [Contracts/CW2243578/Requerimientos]
+[ITEM]    [P2] [Contract: 2/2] 2026-07-03 12:56:31 | Fetching Documnets for Contract [CW2243588]
+[ITEM]    [P2] [CW2243588: 1/3] 2026-07-03 12:56:38 | Fetching Document: [WS5713521823] [Contracts/CW2243588]
+[ITEM]    [P2] [CW2243588: 1/1] 2026-07-03 12:56:45 | Fetching Document: [Doc5713521824] [Contracts/CW2243588/Documentos de contrato]
+[ITEM]    [P2] [CW2243588: 2/3] 2026-07-03 12:57:04 | Fetching Document: [WS5713521825] [Contracts/CW2243588]
+[ITEM]    [P2] [CW2243588: 1/2] 2026-07-03 12:57:10 | Fetching Document: [Doc5713521826] [Contracts/CW2243588/Contrato firmado]
+[ITEM]    [P2] [CW2243588: 2/2] 2026-07-03 12:57:25 | Fetching Document: [Doc5713521827] [Contracts/CW2243588/Contrato firmado]
+[INFO]    [P2] 2026-07-03 12:57:25 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[ITEM]    [P2] [CW2243588: 3/3] 2026-07-03 12:57:37 | Fetching Document: [WS5713521828] [Contracts/CW2243588]
+[ITEM]    [P2] [CW2243588: 1/1] 2026-07-03 12:57:44 | Fetching Document: [Doc5713521829] [Contracts/CW2243588/Requerimientos]
+[INFO]    [P2] 2026-07-03 12:58:05 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-03 12:58:05 | No. of Documents Processed: 12 for total 2 Contracts
+[INFO]    [P2] 2026-07-03 12:58:05 | No. of Documents Downloaded: 12 for total 2 Contracts
+[INFO]    [P2] 2026-07-03 12:58:05 | No. of Contract error: 0
+[INFO]    [P2] 2026-07-03 12:58:05 | No. of Document error: 0
+[INFO]    [P2] 2026-07-03 12:58:06 | Check contract_documents_error excel file for more info on errors.
+[INFO]    [P2] 2026-07-03 12:58:06 | Documents available in SharePoint
+
+PHASE 2 COMPLETE
+DURATION : 00h 02m 42s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-03 12:58:06
+DURATION : 00h 02m 48s
+================================================================================

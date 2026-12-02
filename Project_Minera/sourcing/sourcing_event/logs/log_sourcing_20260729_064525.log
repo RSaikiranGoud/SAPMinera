@@ -1,0 +1,413 @@
+================================================================================
+PROCESS STARTED : 2026-07-29 06:45:25.621219
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-29 06:45:25 | Run Mode: PROD
+[META] 2026-07-29 06:45:25 | Test Run: False
+[INFO]    [P0] 2026-07-29 06:45:26 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-29 06:45:26
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-29 06:45:39 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-29 06:45:39 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 12s
+
+
+================================================================================
+PHASE 2 : Extrating items of Events
+START : 2026-07-29 06:45:39
+================================================================================
+[ITEM]    [P2] [Project: 1/1 :: Event: 1/1] 2026-07-29 06:45:39 | Fetching items Details of Event: Doc1577084159 [Project ID: WS1390847861]
+[ITEM]    [P2] [/events/Doc1577084159/items] 2026-07-29 06:45:49 | 37 Records Fetched
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 3 : Extrating supplierInvitations of Events
+START : 2026-07-29 06:45:49
+================================================================================
+[ITEM]    [P3] [Project: 1/1 :: Event: 1/1] 2026-07-29 06:45:49 | Fetching supplierInvitations Details of Event: Doc1577084159 [Project ID: WS1390847861]
+[ITEM]    [P3] [/events/Doc1577084159/supplierInvitations] 2026-07-29 06:46:02 | Loop Ended: Totally 9 records fetched [Loop Count: 2.0]
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 12s
+
+
+================================================================================
+PHASE 4 : Extrating supplierBids of Events
+START : 2026-07-29 06:46:02
+================================================================================
+[ITEM]    [P4] [Project: 1/1 :: Event: 1/1] 2026-07-29 06:46:02 | Fetching supplierBids Details of Event: Doc1577084159 [Project ID: WS1390847861]
+[ITEM]    [P4] [/events/Doc1577084159/supplierBids] 2026-07-29 06:46:13 | 152 Records Fetched
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 11s
+
+
+================================================================================
+PHASE 5 : Initiating STAGE Layer Data Upload
+START : 2026-07-29 06:46:13
+================================================================================
+[INFO]    [P5] 2026-07-29 06:46:13 | AribaProduction DB Connection Successful
+[SUCCESS] [P5] 2026-07-29 06:46:14 | sourcing_events_items data loaded into stg_sourcing_events_items table successfully!
+[SUCCESS] [P5] 2026-07-29 06:46:14 | sourcing_events_supplierInvitations data loaded into stg_sourcing_events_supplierInvitations table successfully!
+[SUCCESS] [P5] 2026-07-29 06:46:15 | sourcing_events_supplierBids data loaded into stg_sourcing_events_supplierBids table successfully!
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 6 : Convert Stage Sourcing and Events Details into Excel
+START : 2026-07-29 06:46:15
+================================================================================
+[SUCCESS] [P6] 2026-07-29 06:46:15 | sourcing_events_items_stg data exported to Excel
+[SUCCESS] [P6] 2026-07-29 06:46:15 | sourcing_events_supplierInvitations_stg data exported to Excel
+[SUCCESS] [P6] 2026-07-29 06:46:15 | sourcing_events_supplierBids_stg data exported to Excel
+[INFO]    [P6] 2026-07-29 06:46:15 | Fetching SharePoint access token...
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 19s
+
+
+================================================================================
+PHASE 7 : Extracting Key Metrics for sourcing_events_contents
+START : 2026-07-29 06:46:34
+================================================================================
+[SUCCESS] [P7] 2026-07-29 06:46:35 | Contents_Merged data exported to Excel
+[ITEM]    [P7] [Record: 0/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507411]
+[ERROR]   [P7][itemId: 812507411] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 1/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507411]
+[ERROR]   [P7][itemId: 812507411] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 2/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507411]
+[ERROR]   [P7][itemId: 812507411] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 3/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507411]
+[ERROR]   [P7][itemId: 812507411] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 4/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507412]
+[ERROR]   [P7][itemId: 812507412] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 5/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507412]
+[ERROR]   [P7][itemId: 812507412] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 6/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507412]
+[ERROR]   [P7][itemId: 812507412] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 7/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507412]
+[ERROR]   [P7][itemId: 812507412] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 8/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507415]
+[ERROR]   [P7][itemId: 812507415] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 9/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507415]
+[ERROR]   [P7][itemId: 812507415] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 10/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507415]
+[ERROR]   [P7][itemId: 812507415] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 11/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507415]
+[ERROR]   [P7][itemId: 812507415] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 12/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270841]
+[ERROR]   [P7][itemId: 813270841] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 13/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270841]
+[ERROR]   [P7][itemId: 813270841] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 14/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270841]
+[ERROR]   [P7][itemId: 813270841] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 15/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270841]
+[ERROR]   [P7][itemId: 813270841] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 16/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186616]
+[ERROR]   [P7][itemId: 814186616] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 17/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186616]
+[ERROR]   [P7][itemId: 814186616] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 18/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186616]
+[ERROR]   [P7][itemId: 814186616] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 19/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186616]
+[ERROR]   [P7][itemId: 814186616] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 20/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507413]
+[ERROR]   [P7][itemId: 812507413] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 21/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507413]
+[ERROR]   [P7][itemId: 812507413] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 22/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507413]
+[ERROR]   [P7][itemId: 812507413] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 23/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507413]
+[ERROR]   [P7][itemId: 812507413] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 24/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507414]
+[ERROR]   [P7][itemId: 812507414] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 25/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507414]
+[ERROR]   [P7][itemId: 812507414] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 26/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507414]
+[ERROR]   [P7][itemId: 812507414] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 27/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 812507414]
+[ERROR]   [P7][itemId: 812507414] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 28/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031086]
+[ERROR]   [P7][itemId: 814031086] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 29/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031086]
+[ERROR]   [P7][itemId: 814031086] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 30/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031086]
+[ERROR]   [P7][itemId: 814031086] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 31/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031086]
+[ERROR]   [P7][itemId: 814031086] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 32/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186600]
+[ERROR]   [P7][itemId: 814186600] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 33/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186600]
+[ERROR]   [P7][itemId: 814186600] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 34/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186600]
+[ERROR]   [P7][itemId: 814186600] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 35/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186600]
+[ERROR]   [P7][itemId: 814186600] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 36/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270842]
+[ERROR]   [P7][itemId: 813270842] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 37/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270842]
+[ERROR]   [P7][itemId: 813270842] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 38/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270842]
+[ERROR]   [P7][itemId: 813270842] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 39/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 813270842]
+[ERROR]   [P7][itemId: 813270842] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 40/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031085]
+[ERROR]   [P7][itemId: 814031085] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 41/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031085]
+[ERROR]   [P7][itemId: 814031085] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 42/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031085]
+[ERROR]   [P7][itemId: 814031085] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 43/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031085]
+[ERROR]   [P7][itemId: 814031085] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 44/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186601]
+[ERROR]   [P7][itemId: 814186601] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 45/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186601]
+[ERROR]   [P7][itemId: 814186601] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 46/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186601]
+[ERROR]   [P7][itemId: 814186601] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 47/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186601]
+[ERROR]   [P7][itemId: 814186601] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 48/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186602]
+[ERROR]   [P7][itemId: 814186602] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 49/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186602]
+[ERROR]   [P7][itemId: 814186602] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 50/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186602]
+[ERROR]   [P7][itemId: 814186602] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 51/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186602]
+[ERROR]   [P7][itemId: 814186602] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 52/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186603]
+[ERROR]   [P7][itemId: 814186603] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 53/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186603]
+[ERROR]   [P7][itemId: 814186603] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 54/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186603]
+[ERROR]   [P7][itemId: 814186603] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 55/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186603]
+[ERROR]   [P7][itemId: 814186603] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 56/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031087]
+[ERROR]   [P7][itemId: 814031087] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 57/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031087]
+[ERROR]   [P7][itemId: 814031087] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 58/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031087]
+[ERROR]   [P7][itemId: 814031087] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 59/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031087]
+[ERROR]   [P7][itemId: 814031087] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 60/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031094]
+[ERROR]   [P7][itemId: 814031094] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 61/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031094]
+[ERROR]   [P7][itemId: 814031094] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 62/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031094]
+[ERROR]   [P7][itemId: 814031094] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 63/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031094]
+[ERROR]   [P7][itemId: 814031094] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 64/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031088]
+[ERROR]   [P7][itemId: 814031088] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 65/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031088]
+[ERROR]   [P7][itemId: 814031088] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 66/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031088]
+[ERROR]   [P7][itemId: 814031088] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 67/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031088]
+[ERROR]   [P7][itemId: 814031088] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 68/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031093]
+[ERROR]   [P7][itemId: 814031093] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 69/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031093]
+[ERROR]   [P7][itemId: 814031093] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 70/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031093]
+[ERROR]   [P7][itemId: 814031093] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 71/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031093]
+[ERROR]   [P7][itemId: 814031093] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 72/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031095]
+[ERROR]   [P7][itemId: 814031095] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 73/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031095]
+[ERROR]   [P7][itemId: 814031095] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 74/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031095]
+[ERROR]   [P7][itemId: 814031095] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 75/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031095]
+[ERROR]   [P7][itemId: 814031095] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 76/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031096]
+[ERROR]   [P7][itemId: 814031096] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 77/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031096]
+[ERROR]   [P7][itemId: 814031096] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 78/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031096]
+[ERROR]   [P7][itemId: 814031096] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 79/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031096]
+[ERROR]   [P7][itemId: 814031096] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 80/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031089]
+[ERROR]   [P7][itemId: 814031089] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 81/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031089]
+[ERROR]   [P7][itemId: 814031089] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 82/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031089]
+[ERROR]   [P7][itemId: 814031089] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 83/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031089]
+[ERROR]   [P7][itemId: 814031089] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 84/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031097]
+[ERROR]   [P7][itemId: 814031097] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 85/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031097]
+[ERROR]   [P7][itemId: 814031097] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 86/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031097]
+[ERROR]   [P7][itemId: 814031097] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 87/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031097]
+[ERROR]   [P7][itemId: 814031097] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 88/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031098]
+[ERROR]   [P7][itemId: 814031098] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 89/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031098]
+[ERROR]   [P7][itemId: 814031098] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 90/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031098]
+[ERROR]   [P7][itemId: 814031098] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 91/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031098]
+[ERROR]   [P7][itemId: 814031098] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 92/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031099]
+[ERROR]   [P7][itemId: 814031099] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 93/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031099]
+[ERROR]   [P7][itemId: 814031099] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 94/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031099]
+[ERROR]   [P7][itemId: 814031099] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 95/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031099]
+[ERROR]   [P7][itemId: 814031099] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 96/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031090]
+[ERROR]   [P7][itemId: 814031090] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 97/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031090]
+[ERROR]   [P7][itemId: 814031090] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 98/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031090]
+[ERROR]   [P7][itemId: 814031090] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 99/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031090]
+[ERROR]   [P7][itemId: 814031090] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 100/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186606]
+[ERROR]   [P7][itemId: 814186606] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 101/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186606]
+[ERROR]   [P7][itemId: 814186606] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 102/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186606]
+[ERROR]   [P7][itemId: 814186606] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 103/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186606]
+[ERROR]   [P7][itemId: 814186606] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 104/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031092]
+[ERROR]   [P7][itemId: 814031092] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 105/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031092]
+[ERROR]   [P7][itemId: 814031092] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 106/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031092]
+[ERROR]   [P7][itemId: 814031092] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 107/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031092]
+[ERROR]   [P7][itemId: 814031092] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 108/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186613]
+[ERROR]   [P7][itemId: 814186613] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 109/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186613]
+[ERROR]   [P7][itemId: 814186613] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 110/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186613]
+[ERROR]   [P7][itemId: 814186613] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 111/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186613]
+[ERROR]   [P7][itemId: 814186613] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 112/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186604]
+[ERROR]   [P7][itemId: 814186604] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 113/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186604]
+[ERROR]   [P7][itemId: 814186604] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 114/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186604]
+[ERROR]   [P7][itemId: 814186604] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 115/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186604]
+[ERROR]   [P7][itemId: 814186604] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 116/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186608]
+[ERROR]   [P7][itemId: 814186608] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 117/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186608]
+[ERROR]   [P7][itemId: 814186608] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 118/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186608]
+[ERROR]   [P7][itemId: 814186608] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 119/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186608]
+[ERROR]   [P7][itemId: 814186608] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 120/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186609]
+[ERROR]   [P7][itemId: 814186609] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 121/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186609]
+[ERROR]   [P7][itemId: 814186609] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 122/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186609]
+[ERROR]   [P7][itemId: 814186609] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 123/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186609]
+[ERROR]   [P7][itemId: 814186609] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 124/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186611]
+[ERROR]   [P7][itemId: 814186611] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 125/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186611]
+[ERROR]   [P7][itemId: 814186611] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 126/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186611]
+[ERROR]   [P7][itemId: 814186611] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 127/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186611]
+[ERROR]   [P7][itemId: 814186611] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 128/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031091]
+[ERROR]   [P7][itemId: 814031091] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 129/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031091]
+[ERROR]   [P7][itemId: 814031091] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 130/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031091]
+[ERROR]   [P7][itemId: 814031091] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 131/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814031091]
+[ERROR]   [P7][itemId: 814031091] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 132/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186607]
+[ERROR]   [P7][itemId: 814186607] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 133/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186607]
+[ERROR]   [P7][itemId: 814186607] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 134/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186607]
+[ERROR]   [P7][itemId: 814186607] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 135/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186607]
+[ERROR]   [P7][itemId: 814186607] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 136/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186610]
+[ERROR]   [P7][itemId: 814186610] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 137/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186610]
+[ERROR]   [P7][itemId: 814186610] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 138/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186610]
+[ERROR]   [P7][itemId: 814186610] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 139/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186610]
+[ERROR]   [P7][itemId: 814186610] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 140/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186614]
+[ERROR]   [P7][itemId: 814186614] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 141/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186614]
+[ERROR]   [P7][itemId: 814186614] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 142/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186614]
+[ERROR]   [P7][itemId: 814186614] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 143/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186614]
+[ERROR]   [P7][itemId: 814186614] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 144/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186615]
+[ERROR]   [P7][itemId: 814186615] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 145/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186615]
+[ERROR]   [P7][itemId: 814186615] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 146/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186615]
+[ERROR]   [P7][itemId: 814186615] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+[ITEM]    [P7] [Record: 147/148] 2026-07-29 06:46:35 |  Extracting Content Details [Event: Doc1577084159 :: Item: 814186615]
+[ERROR]   [P7][itemId: 814186615] 2026-07-29 06:46:35 | Error Extracting Content: 'str' object is not callable
+
+PHASE 7 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 8 : Initiating KEY Layer Data Upload
+START : 2026-07-29 06:46:35
+================================================================================
+[INFO]    [P8] 2026-07-29 06:46:35 | AribaProduction DB Connection Successful
+[ERROR]   [P8] 2026-07-29 06:46:35 | Error in sourcing_events_contents Table: Can only use .str accessor with string values, not integer.
+[ERROR]   [P8] 2026-07-29 06:46:35 | Please check the error_log.txt for more details
+
+PHASE 8 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 9 : Convert Key Sourcing and Events Details into Excel
+START : 2026-07-29 06:46:35
+================================================================================
+[SUCCESS] [P9] 2026-07-29 06:46:36 | sourcing_events_contents_key data exported to Excel
+
+PHASE 9 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-29 06:46:36
+DURATION : 00h 01m 10s
+================================================================================

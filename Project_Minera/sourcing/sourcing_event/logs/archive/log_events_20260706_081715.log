@@ -1,0 +1,53 @@
+================================================================================
+PROCESS STARTED : 2026-07-06 08:17:15.808628
+================================================================================
+[INFO]    [P0] 2026-07-06 08:17:21 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-06 08:17:21
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-06 08:17:25 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[SUCCESS] [P1] 2026-07-06 08:17:25 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 06m 20s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_document_file_registry
+START : 2026-07-06 08:23:41
+================================================================================
+[INFO]    [P2] 2026-07-06 08:23:41 | Number of Duplicate Records Removed: 0
+[INFO]    [P2] 2026-07-06 08:23:42 | Check sourcing_document_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P2] 2026-07-06 08:23:42 | sourcing_document_file_registry key metrics extracted
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 3 : Initiating KEY Layer Data Upload
+START : 2026-07-06 08:23:42
+================================================================================
+[INFO]    [P3] 2026-07-06 08:23:42 | AribaStaging DB Connection Successful
+[SUCCESS] [P3] 2026-07-06 08:23:42 | sourcing_document_details data loaded into sourcing_document_details table successfully!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Convert Sourcing and Events Details into Excel
+START : 2026-07-06 08:23:42
+================================================================================
+[SUCCESS] [P4] 2026-07-06 08:23:42 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-06 08:23:42
+DURATION : 00h 06m 26s
+================================================================================

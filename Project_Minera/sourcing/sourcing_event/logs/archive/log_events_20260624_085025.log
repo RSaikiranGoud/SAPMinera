@@ -1,0 +1,282 @@
+================================================================================
+PROCESS STARTED : 2026-06-24 08:50:25.849244
+================================================================================
+[INFO]    [P0] 2026-06-24 08:50:26 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-06-24 08:50:26
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-06-24 08:50:29 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[SUCCESS] [P1] 2026-06-24 08:50:29 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 2 : Extrating metadata of Events
+START : 2026-06-24 08:50:29
+================================================================================
+[ITEM]    [P2] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:50:29 | Fetching metadata Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events] 2026-06-24 08:50:34 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P2] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:50:34 | Fetching metadata Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P2] [/events] 2026-06-24 08:50:39 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 3 : Extrating items of Events
+START : 2026-06-24 08:50:39
+================================================================================
+[ITEM]    [P3] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:50:39 | Fetching items Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P3] [/events/Doc5690780609/items] 2026-06-24 08:50:43 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P3] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:50:43 | Fetching items Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P3] [/events/Doc4549224290/items] 2026-06-24 08:50:48 | Loop Ended: Totally 3 records fetched [Loop Count: 1.0]
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 4 : Extrating terms of Events
+START : 2026-06-24 08:50:48
+================================================================================
+[ITEM]    [P4] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:50:48 | Fetching terms Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P4] [/events/Doc5690780609/terms] 2026-06-24 08:50:53 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P4] 2026-06-24 08:50:53 | Empty Response: terms data couldn't be fetched for event: Doc5690780609
+[ITEM]    [P4] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:50:53 | Fetching terms Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P4] [/events/Doc4549224290/terms] 2026-06-24 08:50:58 | Loop Ended: Totally 5 records fetched [Loop Count: 1.0]
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 10s
+
+
+================================================================================
+PHASE 5 : Extrating tasks of Events
+START : 2026-06-24 08:50:58
+================================================================================
+[ITEM]    [P5] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:50:58 | Fetching tasks Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P5] [/events/Doc5690780609/tasks] 2026-06-24 08:51:04 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[ITEM]    [P5] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:51:04 | Fetching tasks Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P5] [/events/Doc4549224290/tasks] 2026-06-24 08:51:09 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 10s
+
+
+================================================================================
+PHASE 6 : Extrating supplierInvitations of Events
+START : 2026-06-24 08:51:09
+================================================================================
+[ITEM]    [P6] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:51:09 | Fetching supplierInvitations Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P6] [/events/Doc5690780609/supplierInvitations] 2026-06-24 08:51:14 | Loop Ended: Totally 4 records fetched [Loop Count: 1.0]
+[ITEM]    [P6] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:51:14 | Fetching supplierInvitations Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P6] [/events/Doc4549224290/supplierInvitations] 2026-06-24 08:51:19 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P6] 2026-06-24 08:51:19 | Empty Response: supplierInvitations data couldn't be fetched for event: Doc4549224290
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 7 : Extrating supplierBids of Events
+START : 2026-06-24 08:51:19
+================================================================================
+[ITEM]    [P7] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:51:19 | Fetching supplierBids Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P7] [/events/Doc5690780609/supplierBids] 2026-06-24 08:51:23 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P7] 2026-06-24 08:51:23 | Empty Response: supplierBids data couldn't be fetched for event: Doc5690780609
+[ITEM]    [P7] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:51:23 | Fetching supplierBids Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P7] [/events/Doc4549224290/supplierBids] 2026-06-24 08:51:28 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P7] 2026-06-24 08:51:28 | Empty Response: supplierBids data couldn't be fetched for event: Doc4549224290
+
+PHASE 7 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 8 : Extrating bidSummary of Events
+START : 2026-06-24 08:51:28
+================================================================================
+[ITEM]    [P8] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:51:28 | Fetching bidSummary Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P8] [/events/Doc5690780609/bidSummary] 2026-06-24 08:51:32 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P8] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:51:32 | Fetching bidSummary Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P8] [/events/Doc4549224290/bidSummary] 2026-06-24 08:51:36 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+
+PHASE 8 COMPLETE
+DURATION : 00h 00m 08s
+
+
+================================================================================
+PHASE 9 : Extrating awards of Events
+START : 2026-06-24 08:51:36
+================================================================================
+[ITEM]    [P9] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:51:36 | Fetching awards Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P9] [/events/Doc5690780609/awards] 2026-06-24 08:51:40 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P9] 2026-06-24 08:51:40 | Empty Response: awards data couldn't be fetched for event: Doc5690780609
+[ITEM]    [P9] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:51:40 | Fetching awards Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P9] [/events/Doc4549224290/awards] 2026-06-24 08:51:45 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P9] 2026-06-24 08:51:45 | Empty Response: awards data couldn't be fetched for event: Doc4549224290
+
+PHASE 9 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 10 : Extrating scenarios of Events
+START : 2026-06-24 08:51:45
+================================================================================
+[ITEM]    [P10] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:51:45 | Fetching scenarios Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P10] [/events/Doc5690780609/scenarios] 2026-06-24 08:51:50 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P10] 2026-06-24 08:51:50 | Empty Response: scenarios data couldn't be fetched for event: Doc5690780609
+[ITEM]    [P10] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:51:50 | Fetching scenarios Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P10] [/events/Doc4549224290/scenarios] 2026-06-24 08:51:55 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P10] 2026-06-24 08:51:55 | Empty Response: scenarios data couldn't be fetched for event: Doc4549224290
+
+PHASE 10 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 11 : Extrating rules of Events
+START : 2026-06-24 08:51:55
+================================================================================
+[ITEM]    [P11] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:51:55 | Fetching rules Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P11] [/events/Doc5690780609/rules] 2026-06-24 08:52:00 | Loop Ended: Totally 127 records fetched [Loop Count: 1.0]
+[ITEM]    [P11] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:52:00 | Fetching rules Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P11] [/events/Doc4549224290/rules] 2026-06-24 08:52:05 | Loop Ended: Totally 127 records fetched [Loop Count: 1.0]
+
+PHASE 11 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 12 : Extrating messages of Events
+START : 2026-06-24 08:52:05
+================================================================================
+[ITEM]    [P12] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:52:05 | Fetching messages Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P12] [/events/Doc5690780609/messages] 2026-06-24 08:52:10 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P12] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:52:10 | Fetching messages Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P12] [/events/Doc4549224290/messages] 2026-06-24 08:52:14 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P12] 2026-06-24 08:52:14 | Empty Response: messages data couldn't be fetched for event: Doc4549224290
+
+PHASE 12 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 13 : Extrating auditLogs of Events
+START : 2026-06-24 08:52:14
+================================================================================
+[ITEM]    [P13] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:52:14 | Fetching auditLogs Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P13] [/events/Doc5690780609/auditLogs] 2026-06-24 08:52:18 | Loop Ended: Totally 10 records fetched [Loop Count: 1.0]
+[ITEM]    [P13] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:52:18 | Fetching auditLogs Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P13] [/events/Doc4549224290/auditLogs] 2026-06-24 08:52:23 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P13] 2026-06-24 08:52:23 | Empty Response: auditLogs data couldn't be fetched for event: Doc4549224290
+
+PHASE 13 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 14 : Extrating rounds of Events
+START : 2026-06-24 08:52:23
+================================================================================
+[ITEM]    [P14] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:52:23 | Fetching rounds Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ERROR]   [P14] 2026-06-24 08:52:28 | Error in API Endpoint /events/Doc5690780609/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P14] 2026-06-24 08:52:28 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc5690780609 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-24 08:52:28 | Empty Response: rounds data couldn't be fetched for event: Doc5690780609
+[ITEM]    [P14] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:52:28 | Fetching rounds Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ERROR]   [P14] 2026-06-24 08:52:34 | Error in API Endpoint /events/Doc4549224290/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc4549224290/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P14] 2026-06-24 08:52:34 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc4549224290 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-24 08:52:34 | Empty Response: rounds data couldn't be fetched for event: Doc4549224290
+
+PHASE 14 COMPLETE
+DURATION : 00h 00m 10s
+
+
+================================================================================
+PHASE 15 : Extrating grades of Events
+START : 2026-06-24 08:52:34
+================================================================================
+[ITEM]    [P15] [Project: 1/2 :: Event: 1/1] 2026-06-24 08:52:34 | Fetching grades Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P15] [/events/Doc5690780609/grades] 2026-06-24 08:52:38 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+[ITEM]    [P15] [Project: 2/2 :: Event: 1/1] 2026-06-24 08:52:38 | Fetching grades Details of Event: Doc4549224290 [Project ID: WS4549224281]
+[ITEM]    [P15] [/events/Doc4549224290/grades] 2026-06-24 08:52:42 | Loop Ended: Totally 1 records fetched [Loop Count: 1.0]
+
+PHASE 15 COMPLETE
+DURATION : 00h 00m 08s
+
+
+================================================================================
+PHASE 16 : Initiating STAGE Layer Data Upload
+START : 2026-06-24 08:52:42
+================================================================================
+[INFO]    [P16] 2026-06-24 08:52:42 | AribaStaging DB Connection Successful
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_metadata Table: Execution failed on sql 'INSERT INTO stg_events_metadata (title, description, "internalId", currency, status, "baseLanguage", "eventTypeName", "eventStateName", "eventState", "requestId", "documentVersion", "hasAward", "eventOrigin", "templateProjectInternalId", "templateEventInternalId", regions, departments, commodities, "compositeEventStateName", "parentProjectId", "previewDate", "openDate", "closeDate", "timingMultiple", "timingUnit", "timingPublishType", "isTest", "awardApprovalRequired", "isVersionPinned", "lastModified", "createDate", "isMulticurrencyEnabled", "gbProjectUrl", "buyerSystemID", "autoPublish", "webJumperURL", "webJumperURLForSupplier", "availableExternalSystemIntegrationTypes", "isSupplierAnonymizationActive", "isManualInterventionActive", "abacEnabled", "externalIntegrationSupported", "subProject", event_id, project_id, "owner_uniqueName", "owner_passwordAdapter", owner_name, "owner_isRecommended", "baselineSpend_amount", "baselineSpend_currency", "businessSystem_businessSystemId", "businessSystem_businessSystemName", "itemsWeight", "questionsWeight") VALUES (:title, :description, :internalId, :currency, :status, :baseLanguage, :eventTypeName, :eventStateName, :eventState, :requestId, :documentVersion, :hasAward, :eventOrigin, :templateProjectInternalId, :templateEventInternalId, :regions, :departments, :commodities, :compositeEventStateName, :parentProjectId, :previewDate, :openDate, :closeDate, :timingMultiple, :timingUnit, :timingPublishType, :isTest, :awardApprovalRequired, :isVersionPinned, :lastModified, :createDate, :isMulticurrencyEnabled, :gbProjectUrl, :buyerSystemID, :autoPublish, :webJumperURL, :webJumperURLForSupplier, :availableExternalSystemIntegrationTypes, :isSupplierAnonymizationActive, :isManualInterventionActive, :abacEnabled, :externalIntegrationSupported, :subProject, :event_id, :project_id, :owner_uniqueName, :owner_passwordAdapter, :owner_name, :owner_isRecommended, :baselineSpend_amount, :baselineSpend_currency, :businessSystem_businessSystemId, :businessSystem_businessSystemName, :itemsWeight, :questionsWeight)': (pyodbc.DataError) ('22007', '[22007] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string. (241) (SQLExecDirectW)')
+[SQL: INSERT INTO stg_events_metadata (title, description, [internalId], currency, status, [baseLanguage], [eventTypeName], [eventStateName], [eventState], [requestId], [documentVersion], [hasAward], [eventOrigin], [templateProjectInternalId], [templateEve ... 1054 characters truncated ... , ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('"Proyecto de Sourcing sin t\\u00edtulo"', '""', '"Doc5690780609"', '"USD"', '"Selecci\\u00f3n pendiente"', '"en"', '"RFP"', '"PendingSelectionState"', '6', '""', '1', 'false', '"0"', '"SYS0207"', '"SYS0107"', '[{"uniqueName": "All", "name": "All"}]', '[{"uniqueName": "All", "name": "AMC"}]', '[{"uniqueName": "All", "domain": "custom", "name": "Categor\\u00edas de Compra AMC"}]', '"PendingSelectionState"', '"WS5690780600"', '"2026-05-12T16:54:59.327+0000"', '"2026-05-12T17:00:00.000+0000"', '"2026-05-12T17:30:00.000+0000"', '30', '0', '0', 'false', 'false', 'true', '"2026-05-12T16:54:54.338+0000"', '"2026-05-12T16:52:52.207+0000"', 'false', '""', '""', 'false', '"https://amc-T.sourcing.ariba.com/ad/webjumper?enc=true&pl=%7B*ESD4%7DeO7XT3poHUeCKt6ziZnn4PnDd4I6cYoXpLtV4sy7bGwhXdp3TE3uMLS837fcUcYi"', '"https://amc-T.supplier.ariba.com/ad/webjumper?itemID=AJOKAHSMZRTS0Vx&awcharset=UTF-8"', '[]', 'false', 'false', 'false', 'false', 'true', '"Doc5690780609"', '"WS5690780600"', '"914218"', '"PasswordAdapter1"', '"REDDY KIRAN"', 'false', '100.0' ... 10 parameters truncated ... '"es"', '"RFP"', '"NewState"', '0', '""', '1', 'false', '"0"', 'NaN', 'NaN', '[]', '[]', '[]', '"NewState"', '"WS4549224281"', 'NaN', 'NaN', 'NaN', '30', '1', '0', 'false', 'false', 'false', '"2024-04-22T04:42:50.496+0000"', '"2024-04-22T04:42:50.496+0000"', 'false', '""', '""', 'false', '"https://amc-T.sourcing.ariba.com/ad/webjumper?enc=true&pl=%7B*ESD4%7DyHLdgPHV0E%2Bbf7zwQHtAn3pgR3xckSOgLcTjCRnJeBSO5ae6QRF5DeemU5OZM67G"', '"https://amc-T.supplier.ariba.com/ad/webjumper?itemID=AJOKAHSIRcbHL35&awcharset=UTF-8"', '[]', 'false', 'false', 'false', 'false', 'true', '"Doc4549224290"', '"WS4549224281"', '"PG4549224283"', 'NaN', '"Propietario del proyecto"', 'false', 'NaN', 'NaN', 'NaN', 'NaN', '0.0', '0.0')]
+(Background on this error at: https://sqlalche.me/e/20/9h9h).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_items Table: Execution failed on sql 'INSERT INTO stg_events_items ("itemId", title, terms, "supplierDisplayNumber", "buyerDisplayNumber", "itemType", "parentItem", numbering, "competitiveTermFieldId", "isCompetitiveTermEditable", "externalSystemCorrelationId", weight, "teamAccessControl", "additionalEditorGroups", "invitationIds", "hasItemInvitees", question, "bidOnUnit", event_id, project_id, "commodity_uniqueName", commodity_domain, commodity_name, "currency_uniqueName", currency_name, section) VALUES (:itemId, :title, :terms, :supplierDisplayNumber, :buyerDisplayNumber, :itemType, :parentItem, :numbering, :competitiveTermFieldId, :isCompetitiveTermEditable, :externalSystemCorrelationId, :weight, :teamAccessControl, :additionalEditorGroups, :invitationIds, :hasItemInvitees, :question, :bidOnUnit, :event_id, :project_id, :commodity_uniqueName, :commodity_domain, :commodity_name, :currency_uniqueName, :currency_name, :section)': (pyodbc.ProgrammingError) ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Error converting data type varchar to float. (8114) (SQLExecDirectW)')
+[SQL: INSERT INTO stg_events_items ([itemId], title, terms, [supplierDisplayNumber], [buyerDisplayNumber], [itemType], [parentItem], numbering, [competitiveTermFieldId], [isCompetitiveTermEditable], [externalSystemCorrelationId], weight, [teamAccessControl ... 440 characters truncated ... ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('"4681818966"', '"give me your price"', '[{"title": "give me your price", "fieldId": "RQASHORTSTRING2", "valueTypeName": "ShortText", "isMultiValue": false, "acceptableValues": "AnyValue", " ... (835 characters truncated) ... ecificValues": false, "allowParticipantOtherValue": false, "hideResponseFromEachOther": true, "teamAccessControl": [], "additionalEditorGroups": []}]', '"1"', '"1"', '3', '"4681818960"', '1', '""', 'true', '""', '0.0', '[]', '[]', '["ASARCO427", "TRXE-raul.arias@traxys.com", "datoscontacto1@dummy.com", "LLANTERA SOL"]', 'false', 'true', 'true', '"Doc5690780609"', '"WS5690780600"', '"All"', '"custom"', '"Categor\\u00edas de Compra AMC"', '"USD"', '"D\\u00f3lar de EE. UU."', 'NaN', '"4177094404"', '"Introducci\\u00f3n"', '[]', '"1"', '"1"', '2', '"4177094399"', '1', '""', 'true', '""', 'NaN', '[]', '[]', 'NaN', 'false', 'NaN', 'true', '"Doc4549224290"', '"WS4549224281"', 'NaN', 'NaN', 'NaN', '"MXN"' ... 4 parameters truncated ... '[]', '"2"', '"2"', '2', '"4177094399"', '2', '""', 'true', '""', 'NaN', '[]', '[]', 'NaN', 'false', 'NaN', 'true', '"Doc4549224290"', '"WS4549224281"', 'NaN', 'NaN', 'NaN', '"MXN"', '"Peso mexicano"', 'true', '"4177094406"', '"Determinaci\\u00f3n de precios"', '[]', '"3"', '"3"', '2', '"4177094399"', '3', '""', 'true', '""', 'NaN', '[]', '[]', 'NaN', 'false', 'NaN', 'true', '"Doc4549224290"', '"WS4549224281"', 'NaN', 'NaN', 'NaN', '"MXN"', '"Peso mexicano"', 'true')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_terms Table: Execution failed on sql 'INSERT INTO stg_events_terms (title, "fieldId", "valueTypeName", "isMultiValue", "acceptableValues", precision, "isRequirement", "requiredType", "enableParticipantComments", rollup, "historicValueProperty", "reserveValueProperty", "participantVisibility", "isFormula", "references", "canChangeValidValues", "columnDisplay", "rankOrder", "sourceType", protection, "hasParticipantSpecificValues", "allowParticipantOtherValue", "hideResponseFromEachOther", "teamAccessControl", "additionalEditorGroups", event_id, project_id, "listOfChoices", "externalFieldMapping", "validationPattern", "formulaDefinition", "fromValue_moneyValue_amount", "fromValue_moneyValue_currency") VALUES (:title, :fieldId, :valueTypeName, :isMultiValue, :acceptableValues, :precision, :isRequirement, :requiredType, :enableParticipantComments, :rollup, :historicValueProperty, :reserveValueProperty, :participantVisibility, :isFormula, :references, :canChangeValidValues, :columnDisplay, :rankOrder, :sourceType, :protection, :hasParticipantSpecificValues, :allowParticipantOtherValue, :hideResponseFromEachOther, :teamAccessControl, :additionalEditorGroups, :event_id, :project_id, :listOfChoices, :externalFieldMapping, :validationPattern, :formulaDefinition, :fromValue_moneyValue_amount, :fromValue_moneyValue_currency)': (pyodbc.ProgrammingError) ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'AribaStaging.dbo.stg_events_terms', column 'externalFieldMapping'. Truncated value: 'N'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+[SQL: INSERT INTO stg_events_terms (title, [fieldId], [valueTypeName], [isMultiValue], [acceptableValues], [precision], [isRequirement], [requiredType], [enableParticipantComments], rollup, [historicValueProperty], [reserveValueProperty], [participantVisib ... 832 characters truncated ...  (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('"Cantidad"', '"QUANTITY"', '"Quantity"', 'false', '"LimitedRange"', '2', 'false', '2', 'false', 'false', '0', '0', '0', 'false', '[]', 'true', 'true', '0', '2', '55', 'false', 'false', 'true', '[]', '[]', '"Doc4549224290"', '"WS4549224281"', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', '"Por unidad precio"', '"GITABIGDECIFZ000016"', '"DecimalNumber"', 'false', '"ListOfChoices"', '3', 'false', '1', 'false', 'false', '0', '0', '0', 'false', '[]', 'NaN', 'true' ... 65 parameters truncated ... 'true', '1', '2', '55', 'false', 'false', 'true', '[]', '[]', '"Doc4549224290"', '"WS4549224281"', 'NaN', 'NaN', 'NaN', 'NaN', '0.0', '"MXN"', '"Coste total"', '"TOTALCOST"', '"Money"', 'false', '"AnyValue"', '5', 'false', '1', 'false', 'true', '1', '1', '0', 'true', '[]', 'true', 'true', '1', '2', '55', 'false', 'false', 'true', '[]', '[]', '"Doc4549224290"', '"WS4549224281"', 'NaN', 'NaN', 'NaN', '"TotalCost(\\"_THIS_THIS_PRICE\\", \\"_THIS_THIS_QUANTITY\\")"', 'NaN', 'NaN')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_tasks Table: Execution failed on sql 'INSERT INTO stg_events_tasks ("internalId", title, "processId", description, type, "internalType", operation, "flattenedOwnerUsers", "timeCreated", "lastModified", "dueDateOffset", "dueDateFieldPath", "beginDate", "endDate", status, "internalStatus", "altStatus", "isRequired", "tooltipMessage", "availableTaskActions", "documentId", "documentName", "documentProcessId", "workspaceId", "activeApproverUsers", observers, "observerGroups", "approverGroups", approvers, "approvalRuleFlowType", "approvalRequests", dependencies, "documentType", alert, "lockDocument", "reviewerCanEdit", "showPerDocumentDraft", "taskNotificationProfiles", "localizedTaskName", "localizedDescription", "localizedDocumentName", "fromSomeTemplate", "parentProjectType", "parentProjectId", "parentProjectTitle", "localizedParentProjectTitle", "localizedType", required, event_id, project_id, "ownerUser_uniqueName", "ownerUser_passwordAdapter", "ownerUser_name", "ownerUser_emailAddress", "ownerUser_organization", "ownerUser_orgName", "ownerUser_timeZoneID", "ownerUser_localeID", "ownerUser_active", "ownerUser_isSupportAdmin", "ownerUser_isCustomerAdmin", "ownerUser_orgANId", "notificationProfile_internalId", "notificationProfile_name", "notificationProfile_type", "notificationProfile_sendPending", "notificationProfile_pendingBegin", "notificationProfile_pendingReminder", "notificationProfile_pendingRecipients", "notificationProfile_sendOverdue", "notificationProfile_overdueBegin", "notificationProfile_overdueReminder", "notificationProfile_overdueRecipients", "notificationProfile_sendComplete", "notificationProfile_completeRecipients", "forceCompleteStatusValidChoices_Finalizada", "forceCompleteAltStatusValidChoices_Aprobado", "forceCompleteAltStatusValidChoices_Cancelada", rank, "ownerGroup_uniqueName", "ownerGroup_uniqueId", "ownerGroup_name", "ownerGroup_isGlobal", "ownerGroup_isDeletable", "ownerGroup_isOwner", "ownerGroup_isEditable", "ownerGroup_isABACGroup", "ownerGroup_roles", "ownerGroup_childGroups", "ownerGroup_users", "forceCompleteAltStatusValidChoices_Revisado") VALUES (:internalId, :title, :processId, :description, :type, :internalType, :operation, :flattenedOwnerUsers, :timeCreated, :lastModified, :dueDateOffset, :dueDateFieldPath, :beginDate, :endDate, :status, :internalStatus, :altStatus, :isRequired, :tooltipMessage, :availableTaskActions, :documentId, :documentName, :documentProcessId, :workspaceId, :activeApproverUsers, :observers, :observerGroups, :approverGroups, :approvers, :approvalRuleFlowType, :approvalRequests, :dependencies, :documentType, :alert, :lockDocument, :reviewerCanEdit, :showPerDocumentDraft, :taskNotificationProfiles, :localizedTaskName, :localizedDescription, :localizedDocumentName, :fromSomeTemplate, :parentProjectType, :parentProjectId, :parentProjectTitle, :localizedParentProjectTitle, :localizedType, :required, :event_id, :project_id, :ownerUser_uniqueName, :ownerUser_passwordAdapter, :ownerUser_name, :ownerUser_emailAddress, :ownerUser_organization, :ownerUser_orgName, :ownerUser_timeZoneID, :ownerUser_localeID, :ownerUser_active, :ownerUser_isSupportAdmin, :ownerUser_isCustomerAdmin, :ownerUser_orgANId, :notificationProfile_internalId, :notificationProfile_name, :notificationProfile_type, :notificationProfile_sendPending, :notificationProfile_pendingBegin, :notificationProfile_pendingReminder, :notificationProfile_pendingRecipients, :notificationProfile_sendOverdue, :notificationProfile_overdueBegin, :notificationProfile_overdueReminder, :notificationProfile_overdueRecipients, :notificationProfile_sendComplete, :notificationProfile_completeRecipients, :forceCompleteStatusValidChoices_Finalizada, :forceCompleteAltStatusValidChoices_Aprobado, :forceCompleteAltStatusValidChoices_Cancelada, :rank, :ownerGroup_uniqueName, :ownerGroup_uniqueId, :ownerGroup_name, :ownerGroup_isGlobal, :ownerGroup_isDeletable, :ownerGroup_isOwner, :ownerGroup_isEditable, :ownerGroup_isABACGroup, :ownerGroup_roles, :ownerGroup_childGroups, :ownerGroup_users, :forceCompleteAltStatusValidChoices_Revisado)': (pyodbc.DataError) ('22007', '[22007] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string. (241) (SQLParamData)')
+[SQL: INSERT INTO stg_events_tasks ([internalId], title, [processId], description, type, [internalType], operation, [flattenedOwnerUsers], [timeCreated], [lastModified], [dueDateOffset], [dueDateFieldPath], [beginDate], [endDate], status, [internalStatus], ... 2829 characters truncated ... , ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('"TSK5690780611"', '"Aprobaci\\u00f3n de evento publicado"', '"PI944118359"', '"El evento no puede publicarse sin las aprobaciones necesarias."', '"Approval"', '"Launch Approval"', '"Launch Approval"', '[{"uniqueName": "914218", "passwordAdapter": "PasswordAdapter1", "name": "REDDY KIRAN", "emailAddress": "kreddy01@riministreet.com", "organization":  ... (121 characters truncated) ... ZoneID": "America/Hermosillo", "localeID": "es_MX", "active": true, "isSupportAdmin": false, "isCustomerAdmin": false, "orgANId": "AN01052527210-T"}]', '"2026-05-12T16:52:52.602+0000"', '"2026-05-12T16:54:59.326+0000"', '-1', '""', '"2026-05-12T16:54:59.086+0000"', '"2026-05-12T16:54:59.326+0000"', '"Approved"', '"Completed"', '"Aprobado"', 'true', '"Tarea de revisi\\u00f3n/aprobaci\\u00f3n - Finalizado - El evento no puede publicarse sin las aprobaciones necesarias."', '["addTopLevelTaskComment"]', '"Doc5690780609"', '"Proyecto de Sourcing sin \\nt\\u00edtulo"', '"PI944118358"', '"WS5690780600"', '[]', '[]', '[]', '[]', '[]', '2.0', '[]', '[]', '"RFx"', '"Gray"', 'true', 'true', 'true', '[{"internalId": "TNP5690780616", "name": "Default", "type": 0, "sendPending": true, "pendingBegin": 30, "pendingReminder": 7, "pendingRecipients": "T ... (195 characters truncated) ... cipants"}, {"internalId": "TNP5763786226", "name": "Ninguno", "type": 1, "pendingRecipients": "", "overdueRecipients": "", "completeRecipients": ""}]', '[{"localeID": "en", "translation": "Approval for Event Publish"}, {"localeID": "es", "translation": "Aprobaci\\u00f3n de evento publicado"}, {"locale ... (1432 characters truncated) ... leID": "eu_FR", "translation": "Aprobaci\\u00f3n de evento publicado"}, {"localeID": "fr_CA", "translation": "Aprobaci\\u00f3n de evento publicado"}]', '[{"localeID": "en", "translation": "Event cannot be published without required approvals."}, {"localeID": "es", "translation": "El evento no puede pu ... (2031 characters truncated) ... ublicarse sin las aprobaciones necesarias."}, {"localeID": "fr_CA", "translation": "El evento no puede publicarse sin las aprobaciones necesarias."}]', '[{"localeID": "es", "translation": "Proyecto de Sourcing sin t\\u00edtulo"}, {"localeID": "en", "translation": "Proyecto de Sourcing sin t\\u00edtulo"}]', 'true', '"CLASSIC_QUICK_PROJECT"', '"WS5690780600"', '"Proyecto de Sourcing sin t\\u00edtulo"', '[{"localeID": "es", "translation": "Proyecto de Sourcing sin t\\u00edtulo"}, {"localeID": "en", "translation": "Proyecto de Sourcing sin t\\u00edtulo"}]', '"Aprobaci\\u00f3n"', 'true', '"Doc5690780609"', '"WS5690780600"' ... 264 parameters truncated ... 'NaN', '"MINERVA_QUICK_PROJECT"', '"WS4549224281"', '"Sourcing guiado de RFP AMC Replica"', '[{"localeID": "en", "translation": "RFP AMC Replica Guided Sourcing"}, {"localeID": "es", "translation": "Sourcing guiado de RFP AMC Replica"}, {"loc ... (1831 characters truncated) ... "}, {"localeID": "th", "translation": "Sourcing guiado de RFP AMC Replica"}, {"localeID": "ar", "translation": "Sourcing guiado de RFP AMC Replica"}]', '"Revisi\\u00f3n"', 'NaN', '"Doc4549224290"', '"WS4549224281"', '"PG4549224283"', 'NaN', '"Propietario del proyecto"', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'true', 'false', 'false', 'NaN', '"TNP5763786228"', '"Predeterminado"', '0', 'true', '30', '7', '"TaskOwner,TaskParticipants"', 'true', '2', '2', '"TaskOwner,TaskParticipants"', 'true', '"TaskParticipants"', '"Completed"', 'NaN', '"Cancelled"', '10.0', '"PG4549224283"', '"cwa6by7h8.4jqwms9"', '"Propietario del proyecto"', 'false', 'false', 'true', 'true', 'false', '[{"uniqueName": "ProjectManager", "name": "Propietario del proyecto"}]', '[{"uniqueName": "Template Creator", "uniqueId": null, "name": "Creador de plantillas", "isGlobal": true, "isDeletable": false, "isOwner": false, "isEditable": false, "isABACGroup": false, "roles": [], "childGroups": [], "users": []}]', '[{"uniqueName": "aribasystem", "passwordAdapter": "PasswordAdapter1", "name": "aribasystem", "emailAddress": "no-reply@ansmtp.ariba.com", "organizati ... (562 characters truncated) ... ", "timeZoneID": "US/Pacific", "localeID": "en_US", "active": true, "isSupportAdmin": false, "isCustomerAdmin": false, "orgANId": "AN01052527210-T"}]', '"Reviewed"')]
+(Background on this error at: https://sqlalche.me/e/20/9h9h).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_supplierInvitations Table: Execution failed on sql 'INSERT INTO "stg_events_supplierInvitations" (contacts, "isResponseTeam", "invitationId", "orgId", "userId", "qualificationStatus", "registrationStatus", event_id, project_id, "mainContact_uniqueName", "mainContact_passwordAdapter", "mainContact_name", "mainContact_emailAddress", "mainContact_organization", "mainContact_orgName", "mainContact_timeZoneID", "mainContact_localeID", "mainContact_isRecommended", organization_name, "organization_systemID", "organization_smVendorID", "organization_erpVendorID", "organization_taxID", "organization_organizationIDs", organization_address_phone, organization_address_fax, organization_address_lines, organization_address_city, organization_address_state, "organization_address_postalCode", organization_address_country, "inviter_uniqueName", "inviter_passwordAdapter", "mainContact_phone", "mainContact_networkUserId", "mainContact_networkPersonId", "mainContact_orgANId") VALUES (:contacts, :isResponseTeam, :invitationId, :orgId, :userId, :qualificationStatus, :registrationStatus, :event_id, :project_id, :mainContact_uniqueName, :mainContact_passwordAdapter, :mainContact_name, :mainContact_emailAddress, :mainContact_organization, :mainContact_orgName, :mainContact_timeZoneID, :mainContact_localeID, :mainContact_isRecommended, :organization_name, :organization_systemID, :organization_smVendorID, :organization_erpVendorID, :organization_taxID, :organization_organizationIDs, :organization_address_phone, :organization_address_fax, :organization_address_lines, :organization_address_city, :organization_address_state, :organization_address_postalCode, :organization_address_country, :inviter_uniqueName, :inviter_passwordAdapter, :mainContact_phone, :mainContact_networkUserId, :mainContact_networkPersonId, :mainContact_orgANId)': (pyodbc.ProgrammingError) ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'AribaStaging.dbo.stg_events_supplierInvitations', column 'organization_smVendorID'. Truncated value: 'n'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+[SQL: INSERT INTO [stg_events_supplierInvitations] (contacts, [isResponseTeam], [invitationId], [orgId], [userId], [qualificationStatus], [registrationStatus], event_id, project_id, [mainContact_uniqueName], [mainContact_passwordAdapter], [mainContact_name ... 1026 characters truncated ... , ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('[{"uniqueName": "TRXE-raul.arias@traxys.com", "passwordAdapter": "SourcingSupplierUser", "name": "Ra\\ufffdl Arias", "emailAddress": "raul.ariasdummy ... (6 characters truncated) ... s.com", "organization": "TRAXYS EUROPE SA", "orgName": "TRAXYS EUROPE SA", "timeZoneID": "Mexico/General", "localeID": "en", "isRecommended": false}]', 'false', '"TRXE-raul.arias@traxys.com"', '"SA000000TRXE"', '"TRXE-raul.arias@traxys.com"', '"Desconocido"', '"Desconocido"', '"Doc5690780609"', '"WS5690780600"', '"TRXE-raul.arias@traxys.com"', '"SourcingSupplierUser"', '"Ra\\ufffdl Arias"', '"raul.ariasdummy@traxys.com"', '"TRAXYS EUROPE SA"', '"TRAXYS EUROPE SA"', '"Mexico/General"', '"en"', 'false', '"TRAXYS EUROPE SA"', '"SA000000TRXE"', 'null', 'NaN', 'null', '[{"domain": "buyersystemid", "value": "sa000000trxe"}]', '""', '""', '["Route d\'Arlon 19  (21)  STRASSEN, Luxemburgo 8009"]', '""', '""', '""', '"LU"', '"914218"', '"PasswordAdapter1"', 'NaN', 'NaN', 'NaN', 'NaN', '[{"uniqueName": "ASARCO427", "passwordAdapter": "SourcingSupplierUser", "name": "JOSE GONZALEZ", "emailAddress": "arturo.gonzalez@mm.gmexico.com", "p ... (148 characters truncated) ... SARCO 427", "orgName": "PRUEBA ASARCO 427", "timeZoneID": "America/Phoenix", "localeID": "es", "isRecommended": false, "orgANId": "an01682023787-t"}]', 'false', '"ASARCO427"', '"ACM_154936638"', '"ASARCO427"', '"Desconocido"', '"Desconocido"', '"Doc5690780609"', '"WS5690780600"', '"ASARCO427"', '"SourcingSupplierUser"', '"JOSE GONZALEZ"', '"arturo.gonzalez@mm.gmexico.com"' ... 48 parameters truncated ... '""', '""', 'NaN', '"Lima"', '""', '"3455"', '"PE"', '"914218"', '"PasswordAdapter1"', '"444444"', 'NaN', 'NaN', 'NaN', '[{"uniqueName": "LLANTERA SOL", "passwordAdapter": "SourcingSupplierUser", "name": "SOL VAZQUEZ", "emailAddress": "alejo.vazquez@mm.gmexico.com", "ph ... (126 characters truncated) ... : "LLANTERA SOL", "orgName": "LLANTERA SOL", "timeZoneID": "Mexico/General", "localeID": "es", "isRecommended": false, "orgANId": "an01681951377-t"}]', 'false', '"LLANTERA SOL"', '"ACM_154929612"', '"LLANTERA SOL"', '"Desconocido"', '"Desconocido"', '"Doc5690780609"', '"WS5690780600"', '"LLANTERA SOL"', '"SourcingSupplierUser"', '"SOL VAZQUEZ"', '"alejo.vazquez@mm.gmexico.com"', '"LLANTERA SOL"', '"LLANTERA SOL"', '"Mexico/General"', '"es"', 'false', '"LLANTERA SOL"', '"ACM_154929612"', 'null', '"0000025075"', 'null', '[{"domain": "buyersystemid", "value": "acm_154929612"}, {"domain": "sap", "value": "0000025075"}, {"domain": "networkid", "value": "an01681951377-t"}, {"domain": "sourcingnetworkid", "value": "an01681951377-t"}]', '""', '""', '["CALLE 10"]', '"SAN LUIS POTOSI"', '"San Luis Potos\\u00ed"', '"78100"', '"MX"', '"914218"', '"PasswordAdapter1"', '"52-4441335566"', '"llanterasol@mm.gmexico.com"', '"24872427.0000000000"', '"an01681951377-t"')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[SUCCESS] [P16] 2026-06-24 08:52:43 | events_bidSummary data loaded into stg_events_bidSummary table successfully!
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_rules Table: Execution failed on sql 'INSERT INTO stg_events_rules (id, label, "fieldName", "valueType", property, "ruleChoices", validity, event_id, project_id, "ruleValue_booleanValue", "ruleValue_stringValue", "ruleValue_dateValue", "ruleValue", "ruleValue_integerValue", validity_min, validity_max, "validity_errorMessage") VALUES (:id, :label, :fieldName, :valueType, :property, :ruleChoices, :validity, :event_id, :project_id, :ruleValue_booleanValue, :ruleValue_stringValue, :ruleValue_dateValue, :ruleValue, :ruleValue_integerValue, :validity_min, :validity_max, :validity_errorMessage)': (pyodbc.ProgrammingError) ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'AribaStaging.dbo.stg_events_rules', column 'validity'. Truncated value: 'N'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+[SQL: INSERT INTO stg_events_rules (id, label, [fieldName], [valueType], property, [ruleChoices], validity, event_id, project_id, [ruleValue_booleanValue], [ruleValue_stringValue], [ruleValue_dateValue], [ruleValue], [ruleValue_integerValue], validity_min, ... 6464 characters truncated ... ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('1', '"Mostrar valor calculado de condici\\u00f3n competitiva antes de que el participante env\\u00ede la puja"', '"OwnCostInfoRelease"', '7', '1', 'null', 'NaN', '"Doc5690780609"', '"WS5690780600"', 'true', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', '2', '"Pueden los participantes ver las posiciones:"', '"OwnRankingInfoRelease"', '3', '1', '[{"choiceName": "No", "choiceValue": 0, "booleanValue": null}, {"choiceName": "Su propia posici\\u00f3n cuando est\\u00e1n en cabeza", "choiceValue": ... (222 characters truncated) ... me": "Solo cuando est\\u00e9 en cabeza", "choiceValue": 1, "booleanValue": null}, {"choiceName": "S\\u00ed", "choiceValue": 2, "booleanValue": null}]', 'NaN', '"Doc5690780609"', '"WS5690780600"', 'NaN', '"No"', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', '3', '"Mostrar puja l\\u00edder a todos los participantes"', '"LeadBidInfoRelease"', '3', '1', '[{"choiceName": "S\\u00ed", "choiceValue": 0, "booleanValue": null}, {"choiceName": "Una vez que se haya aceptado la primera respuesta del participante", "choiceValue": 1, "booleanValue": null}, {"choiceName": "No", "choiceValue": 2, "booleanValue": null}]', 'NaN', '"Doc5690780609"', '"WS5690780600"', 'NaN', '"No"', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN' ... 1991 parameters truncated ... '"MatchAtleastOneStatusPerProcessType"', '"MatchAtleastOneStatusPerProcessTypeProperty"', '7', '0', 'null', 'NaN', '"Doc5690780609"', '"WS5690780600"', 'false', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', '162', '"FactoryProcessAndStatusList"', '"FactoryProcessAndStatusListProperty"', '101', '0', 'null', 'NaN', '"Doc5690780609"', '"WS5690780600"', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', '170', '"Anonimizar proveedores"', '"AnonymizeSupplierField"', '7', '1', 'null', 'NaN', '"Doc5690780609"', '"WS5690780600"', 'false', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN', 'NaN')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_messages Table: Execution failed on sql 'INSERT INTO stg_events_messages ("messageId", message, subject, attachments, "createDate", labels, participants, "teamGroups", "teamUsers", viewers, "actionName", "recipientGroup", event_id, project_id, "from_uniqueName", "from_passwordAdapter", from_name, "from_emailAddress", from_organization, "from_orgName", "from_timeZoneID", "from_localeID", "from_isRecommended", "from_orgANId") VALUES (:messageId, :message, :subject, :attachments, :createDate, :labels, :participants, :teamGroups, :teamUsers, :viewers, :actionName, :recipientGroup, :event_id, :project_id, :from_uniqueName, :from_passwordAdapter, :from_name, :from_emailAddress, :from_organization, :from_orgName, :from_timeZoneID, :from_localeID, :from_isRecommended, :from_orgANId)': (pyodbc.ProgrammingError) ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table \'AribaStaging.dbo.stg_events_messages\', column \'message\'. Truncated value: \'"Ha sido incorporado como miembro de equipo al evento Doc5690780609 Proyecto de Sourcing sin t\\u00ed\'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)')
+[SQL: INSERT INTO stg_events_messages ([messageId], message, subject, attachments, [createDate], labels, participants, [teamGroups], [teamUsers], viewers, [actionName], [recipientGroup], event_id, project_id, [from_uniqueName], [from_passwordAdapter], from_name, [from_emailAddress], from_organization, [from_orgName], [from_timeZoneID], [from_localeID], [from_isRecommended], [from_orgANId]) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('"MSG679335512"', '"Ha sido incorporado como miembro de equipo al evento Doc5690780609 Proyecto de Sourcing sin t\\u00edtulo, cuyo inicio est\\u00e1 establecido para ma ... (403 characters truncated) ... e alguna pregunta, p\\u00f3ngase en contacto con REDDY KIRAN llamando\\nal  o a trav\\u00e9s del correo electr\\u00f3nico kreddy01@riministreet.com."', '"El evento Proyecto de Sourcing sin t\\u00edtulo publicado por REDDY KIRAN."', '[]', '"2026-05-12T16:55:10.326+0000"', '[]', '[]', '[]', '[]', '[]', '"rfx.state.published"', '"Buyers"', '"Doc5690780609"', '"WS5690780600"', '"914218"', '"PasswordAdapter1"', '"REDDY KIRAN"', '"kreddy01@riministreet.com"', '"Americas Mining Corporation - TEST"', '"Americas Mining Corporation - TEST"', '"America/Hermosillo"', '"es_MX"', 'false', '"AN01052527210-T"')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_auditLogs Table: Execution failed on sql 'INSERT INTO "stg_events_auditLogs" ("dateCreated", action, scope, details, "logType", event_id, project_id, "realUser_uniqueName", "realUser_emailAddress", "realUser_name", "effectiveUser_uniqueName", "effectiveUser_emailAddress", "effectiveUser_name") VALUES (:dateCreated, :action, :scope, :details, :logType, :event_id, :project_id, :realUser_uniqueName, :realUser_emailAddress, :realUser_name, :effectiveUser_uniqueName, :effectiveUser_emailAddress, :effectiveUser_name)': (pyodbc.DataError) ('22007', '[22007] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting date and/or time from character string. (241) (SQLExecDirectW)')
+[SQL: INSERT INTO [stg_events_auditLogs] ([dateCreated], action, scope, details, [logType], event_id, project_id, [realUser_uniqueName], [realUser_emailAddress], [realUser_name], [effectiveUser_uniqueName], [effectiveUser_emailAddress], [effectiveUser_name ... 318 characters truncated ...  ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('"2026-05-12T17:30:00.230+0000"', '"Proceso de sistema: Publicar informe"', 'NaN', '"This event\'s reporting data (available within the event on the Report tab) is ready for transferal to Ariba Analysis."', '"SYSTEM"', '"Doc5690780609"', '"WS5690780600"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"2026-05-12T17:30:00.087+0000"', '"Proceso de sistema: El periodo de puja ha terminado, el evento ha cambiado al estado \'Selecci\\u00f3n pendiente\'"', '"Totals"', '"Event Proyecto de Sourcing sin t\\u00edtulo bidding has ended."', '"SYSTEM"', '"Doc5690780609"', '"WS5690780600"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"2026-05-12T17:00:00.043+0000"', '"Proceso de sistema: El evento ha cambiado a estado abierto"', 'NaN', '"Event Proyecto de Sourcing sin t\\u00edtulo is now Open."', '"SYSTEM"', '"Doc5690780609"', '"WS5690780600"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"2026-05-12T16:55:09.886+0000"', '"Proceso de sistema: Publicar evento; invitaci\\u00f3n para participantes"', 'NaN', '"Event Proyecto de Sourcing sin t\\u00edtulo is published."', '"SYSTEM"', '"Doc5690780609"', '"WS5690780600"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"aribasystem"' ... 30 parameters truncated ... 'NaN', '"PRUEBA_FM (PruebafFM) has been invited to the event."', '"USER"', '"Doc5690780609"', '"WS5690780600"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"2026-05-12T16:55:09.842+0000"', '"El participante ha sido invitado al evento"', 'NaN', '"PRUEBA ASARCO 427 (JOSE GONZALEZ) has been invited to the event."', '"USER"', '"Doc5690780609"', '"WS5690780600"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"2026-05-12T16:54:59.343+0000"', '"Publicar evento; invitaci\\u00f3n para participantes"', 'NaN', '"Event Proyecto de Sourcing sin t\\u00edtulo is published."', '"USER"', '"Doc5690780609"', '"WS5690780600"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"aribasystem"', '"no-reply@ansmtp.ariba.com"', '"aribasystem"', '"2026-05-12T16:54:58.998+0000"', '"Proceso de sistema: Evento enviado para su publicaci\\u00f3n"', 'NaN', '"Event Proyecto de Sourcing sin t\\u00edtulo is submitted for Publish."', '"SYSTEM"', '"Doc5690780609"', '"WS5690780600"', '"914218"', '"kreddy01@riministreet.com"', '"REDDY KIRAN"', '"914218"', '"kreddy01@riministreet.com"', '"REDDY KIRAN"')]
+(Background on this error at: https://sqlalche.me/e/20/9h9h).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+[ERROR]   [P16] 2026-06-24 08:52:43 | Error in stg_events_grades Table: Execution failed on sql 'INSERT INTO stg_events_grades ("eventId", "graderId", event_id, project_id, "grader_uniqueName", grader_name, "grader_emailAddress", "grader_isRecommended") VALUES (:eventId, :graderId, :event_id, :project_id, :grader_uniqueName, :grader_name, :grader_emailAddress, :grader_isRecommended)': (pyodbc.DataError) ('22018', '[22018] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value \'"914222"\' to data type int. (245) (SQLExecDirectW)')
+[SQL: INSERT INTO stg_events_grades ([eventId], [graderId], event_id, project_id, [grader_uniqueName], grader_name, [grader_emailAddress], [grader_isRecommended]) VALUES (?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('"Doc5690780609"', '"914222"', '"Doc5690780609"', '"WS5690780600"', '"914222"', '"VENKAT KARTHI"', '"kvenkat@riministreet.com"', 'false', '"Doc4549224290"', '"914222"', '"Doc4549224290"', '"WS4549224281"', '"914222"', '"VENKAT KARTHI"', '"kvenkat@riministreet.com"', 'false')]
+(Background on this error at: https://sqlalche.me/e/20/9h9h).
+[ERROR]   [P16] 2026-06-24 08:52:43 | Please check the error_log.txt for more details
+
+PHASE 16 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 17 : Convert Sourcing and Events Details into Excel
+START : 2026-06-24 08:52:43
+================================================================================
+[SUCCESS] [P17] 2026-06-24 08:52:44 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 17 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-06-24 08:52:44
+DURATION : 00h 02m 18s
+================================================================================

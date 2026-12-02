@@ -1,0 +1,64 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 15:42:27.609846
+================================================================================
+[INFO]    [P0] 2026-07-05 15:42:34 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extrating metadata of Events
+START : 2026-07-05 15:42:34
+================================================================================
+[ITEM]    [P1] [Project: 1/3 :: Event: 1/1] 2026-07-05 15:42:34 | Fetching metadata Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P1] [/events] 2026-07-05 15:42:40 | 1 Records Fetched
+[ITEM]    [P1] [Project: 2/3 :: Event: 1/1] 2026-07-05 15:42:40 | Fetching metadata Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P1] [/events] 2026-07-05 15:42:47 | 1 Records Fetched
+[ITEM]    [P1] [Project: 3/3 :: Event: 1/1] 2026-07-05 15:42:47 | Fetching metadata Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P1] [/events] 2026-07-05 15:42:53 | 1 Records Fetched
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 19s
+
+
+================================================================================
+PHASE 2 : Extrating awards of Events
+START : 2026-07-05 15:42:53
+================================================================================
+[ITEM]    [P2] [Project: 1/3 :: Event: 1/1] 2026-07-05 15:42:53 | Fetching awards Details of Event: Doc2908901484 [Project ID: WS2908901475]
+[ITEM]    [P2] [/events/Doc2908901484/awards] 2026-07-05 15:43:00 | 1 Records Fetched
+[ITEM]    [P2] [Project: 2/3 :: Event: 1/1] 2026-07-05 15:43:00 | Fetching awards Details of Event: Doc3177542740 [Project ID: WS3177539925]
+[ITEM]    [P2] [/events/Doc3177542740/awards] 2026-07-05 15:43:06 | 0 Records Fetched
+[ALERT]   [P2] 2026-07-05 15:43:06 | Empty Response: awards data couldn't be fetched for event: Doc3177542740
+[ITEM]    [P2] [Project: 3/3 :: Event: 1/1] 2026-07-05 15:43:06 | Fetching awards Details of Event: Doc5690780609 [Project ID: WS5690780600]
+[ITEM]    [P2] [/events/Doc5690780609/awards] 2026-07-05 15:43:12 | 0 Records Fetched
+[ALERT]   [P2] 2026-07-05 15:43:12 | Empty Response: awards data couldn't be fetched for event: Doc5690780609
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 50s
+
+
+================================================================================
+PHASE 3 : Extracting Key Metrics for sourcing_event_list
+START : 2026-07-05 15:43:44
+================================================================================
+[ITEM]    [P3] [/events/Doc2908901484/supplierInvitations/test-selin@ariba.com] 2026-07-05 15:43:50 | 1 Records Fetched
+[INFO]    [P3] 2026-07-05 15:43:50 | Number of Duplicate Records Removed: 0
+[INFO]    [P3] 2026-07-05 15:43:51 | Check sourcing_events_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P3] 2026-07-05 15:43:51 | sourcing_event_list data extracted!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 06s
+
+
+================================================================================
+PHASE 4 : Convert Sourcing and Events Details into Excel
+START : 2026-07-05 15:43:51
+================================================================================
+[SUCCESS] [P4] 2026-07-05 15:43:51 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-05 15:43:51
+DURATION : 00h 01m 23s
+================================================================================

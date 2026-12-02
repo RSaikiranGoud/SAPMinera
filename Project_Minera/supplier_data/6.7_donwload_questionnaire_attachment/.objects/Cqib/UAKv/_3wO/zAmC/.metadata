@@ -1,0 +1,14 @@
+﻿{
+  "Name": "BROUCHER 11Y6 TALENTOS.…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "zAmCkhtlvEm9oMUI4hjurQ",
+  "Reference": "dG1J3-IAcUa6xBjAaFO9Bg/zAmCkhtlvEm9oMUI4hjurQ",
+  "ParentRef": "dG1J3-IAcUa6xBjAaFO9Bg/_3wODUl_Ik25FXOOa_vosQ",
+  "Created": "2026-08-16T18:30:42.5969251Z",
+  "Updated": "2026-08-16T18:30:42.5969251Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.33.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

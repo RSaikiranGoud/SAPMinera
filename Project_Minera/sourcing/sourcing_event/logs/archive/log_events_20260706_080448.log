@@ -1,0 +1,57 @@
+================================================================================
+PROCESS STARTED : 2026-07-06 08:04:48.241578
+================================================================================
+[INFO]    [P0] 2026-07-06 08:04:53 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-06 08:04:53
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-06 08:05:01 | Loop Ended: Totally 2 records fetched [Loop Count: 1.0]
+[SUCCESS] [P1] 2026-07-06 08:05:01 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 07m 05s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_document_file_registry
+START : 2026-07-06 08:11:59
+================================================================================
+[INFO]    [P2] 2026-07-06 08:11:59 | Number of Duplicate Records Removed: 0
+[INFO]    [P2] 2026-07-06 08:12:00 | Check sourcing_document_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P2] 2026-07-06 08:12:00 | sourcing_document_file_registry key metrics extracted
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 3 : Initiating KEY Layer Data Upload
+START : 2026-07-06 08:12:00
+================================================================================
+[INFO]    [P3] 2026-07-06 08:12:00 | AribaStaging DB Connection Successful
+[ERROR]   [P3] 2026-07-06 08:12:00 | Error in sourcing_document_details Table: Execution failed on sql 'INSERT INTO sourcing_document_details (projectid, document_id, filename, file_path, doc_category_key, doc_category_value) VALUES (:projectid, :document_id, :filename, :file_path, :doc_category_key, :doc_category_value)': (pyodbc.ProgrammingError) ('42S22', "[42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'doc_category_key'. (207) (SQLExecDirectW); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'doc_category_value'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'doc_category_key'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'doc_category_value'. (207); [42S22] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Statement(s) could not be prepared. (8180)")
+[SQL: INSERT INTO sourcing_document_details (projectid, document_id, filename, file_path, doc_category_key, doc_category_value) VALUES (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?)]
+[parameters: ('WS1004261129', 'Doc1004261143', 'RFI_Interno.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B35B0E753-B7D6-47DE-ABCB-582D9A3397C7%7D&file=RFI_Interno.xlsx&action=default&mobileredirect=true', 'WS1004261138', 'I - Análisis de Categoría', 'WS1004261129', 'Doc1004261144', 'Ahorros preliminares.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B2BC10039-CEED-40E5-AE72-A61AA56B05E9%7D&file=Ahorros%20preliminares.xlsx&action=default&mobileredirect=true', 'WS1004261138', 'I - Análisis de Categoría', 'WS1004261129', 'Doc1004261142', 'AnálisisSituacionActual.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B3596281E-917C-4BED-B180-0AE4616A8CE7%7D&file=An%C3%A1lisisSituacionActual.pptx&action=edit&mobileredirect=true', 'WS1004261138', 'I - Análisis de Categoría', 'WS1004261129', 'Doc1004261139', 'Analisis cualitativo.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B624AF31E-45ED-4F4C-8866-3E6DB74F2E15%7D&file=Analisis%20cualitativo.xlsx&action=default&mobileredirect=true', 'WS1004261138', 'I - Análisis de Categoría', 'WS1004261129', 'Doc1004261140', 'Gasto Historico.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B8DD45666-6C77-475A-9C42-CFAAC1E7BDCF%7D&file=Gasto%20Historico.xlsx&action=default&mobileredirect=true', 'WS1004261138', 'I - Análisis de Categoría', 'WS1004261129', 'Doc1004261141', 'Baseline.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B51EE1F6D-E8E6-4217-A36B-E62CB8E9E1D2%7D&file=Baseline.xlsx&action=default&mobileredirect=true', 'WS1004261138', 'I - Análisis de Categoría', 'WS1004261129', 'Doc1004261148', 'AnalisisCualitativo.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B1BD012EF-3ACE-429C-BD11-CE5E63A6B2B0%7D&file=AnalisisCualitativo.pptx&action=edit&mobileredirect=true', 'WS1004261145', 'II - Análsis de Mercado', 'WS1004261129', 'Doc1004261146', 'Minuta Reunion.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B67711351-6D79-4119-B757-D3124A43B3A5%7D&file=Minuta%20Reunion.docx&action=default&mobileredirect=true', 'WS1004261145', 'II - Análsis de Mercado', 'WS1004261129', 'Doc1004261147' ... 2 parameters truncated ... 'WS1004261145', 'II - Análsis de Mercado', 'WS1004261129', 'Doc1004261151', 'Conclusiones RFP.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B9CDBA372-3F33-405C-A6C1-67105CE09BC5%7D&file=Conclusiones%20RFP.docx&action=default&mobileredirect=true', 'WS1004261150', 'RFP', 'WS1004261129', 'Doc1004261153', 'formulas.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B19D872E1-6F54-4621-BF3B-844BC2728DD4%7D&file=formulas.xlsx&action=default&mobileredirect=true', 'WS1004261150', 'RFP', 'WS1004261129', 'Doc1004261156', 'Presentacion Final.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BAF2F60A9-7AD0-4AE6-974A-D05297D498C5%7D&file=Presentacion%20Final.pptx&action=edit&mobileredirect=true', 'WS1004261154', 'IV Escenarios y Aprobaciones', 'WS1004261129', 'Doc1004261155', 'Escenarios final.xlsx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BCE8B3A12-6A43-4D18-B083-45CF78CD3ACB%7D&file=Escenarios%20final.xlsx&action=default&mobileredirect=true', 'WS1004261154', 'IV Escenarios y Aprobaciones', 'WS1004261129', 'Doc1004261161', 'Leccionaes Aprendidas.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B2D0DBA65-60FC-4E27-9AD1-079517BDB3FA%7D&file=Leccionaes%20Aprendidas.docx&action=default&mobileredirect=true', 'WS1004261157', 'V - Cierre', 'WS1004261129', 'Doc1004261160', 'Resumen Ejecutivo.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B2C66689B-4AF5-4D04-AFA4-C56FCBA3B88F%7D&file=Resumen%20Ejecutivo.docx&action=default&mobileredirect=true', 'WS1004261157', 'V - Cierre', 'WS1004261129', 'Doc1004261159', 'Guía condiciones comerciales.pptx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7BF6ABA3CE-A428-42A6-BF5D-6339666AAF73%7D&file=Gu%C3%ADa%20condiciones%20comerciales.pptx&action=edit&mobileredirect=true', 'WS1004261157', 'V - Cierre', 'WS1004261129', 'Doc1004261158', 'Acuerdo de suministro.docx', 'https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B4D170F14-3D4F-470D-94FF-91F0BE0951EB%7D&file=Acuerdo%20de%20suministro.docx&action=default&mobileredirect=true', 'WS1004261157', 'V - Cierre')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P3] 2026-07-06 08:12:00 | Please check the error_log.txt for more details
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Convert Sourcing and Events Details into Excel
+START : 2026-07-06 08:12:00
+================================================================================
+[SUCCESS] [P4] 2026-07-06 08:12:00 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-06 08:12:00
+DURATION : 00h 07m 12s
+================================================================================

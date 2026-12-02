@@ -1,0 +1,80 @@
+================================================================================
+PROCESS STARTED : 2026-07-23 09:15:11.140902
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-23 09:15:11 | Run Mode: PROD
+[META] 2026-07-23 09:15:11 | Test Run: False
+[INFO]    [P0] 2026-07-23 09:15:12 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-23 09:15:12
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-23 09:15:24 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-23 09:15:24 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 11s
+
+
+================================================================================
+PHASE 2 : Extrating messages of Events
+START : 2026-07-23 09:15:24
+================================================================================
+[ITEM]    [P2] [Project: 1/1 :: Event: 1/1] 2026-07-23 09:15:24 | Fetching messages Details of Event: Doc5531807385 [Project ID: WS5375058379]
+[ITEM]    [P2] [/events/Doc5531807385/messages] 2026-07-23 09:15:38 | Loop Ended: Totally 6 records fetched [Loop Count: 2.0]
+[INFO]    [P2] 2026-07-23 09:15:38 | Fetching SharePoint access token...
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 38s
+
+
+================================================================================
+PHASE 3 : Extracting Key Metrics for sourcing_events_messages
+START : 2026-07-23 09:16:03
+================================================================================
+[INFO]    [P3] 2026-07-23 09:16:03 | AJOAAGVMTGdCjQT False
+[INFO]    [P3] 2026-07-23 09:16:29 | AJOAAGVMTGdCjJe False
+[INFO]    [P3] 2026-07-23 09:16:52 | AJOAAGVMRqqyJCO False
+[INFO]    [P3] 2026-07-23 09:17:21 | AJOAAGVMRqko+k7 False
+[INFO]    [P3] 2026-07-23 09:17:51 | nan True
+[INFO]    [P3] 2026-07-23 09:17:51 | nan True
+[SUCCESS] [P3] 2026-07-23 09:17:51 | sourcing_events_messages key metrics extracted
+
+PHASE 3 COMPLETE
+DURATION : 00h 01m 48s
+
+
+================================================================================
+PHASE 4 : Initiating KEY Layer Data Upload
+START : 2026-07-23 09:17:51
+================================================================================
+[INFO]    [P4] 2026-07-23 09:17:51 | AribaProduction DB Connection Successful
+[ERROR]   [P4] 2026-07-23 09:17:52 | Error in sourcing_events_messages Table: Execution failed on sql 'INSERT INTO sourcing_events_messages ("actionName", "attachments_contentType", "attachments_fileName", attachments_file_path, attachments_id, attachments_size, "canReply", "createDate", event_id, "from_emailAddress", "from_isRecommended", "from_localeID", from_name, "from_orgANId", "from_orgName", from_organization, "from_passwordAdapter", "from_timeZoneID", "from_uniqueName", labels, message, "messageId", participants, project_id, "recipientGroup", subject, "teamGroups", "teamUsers", viewers) VALUES (:actionName, :attachments_contentType, :attachments_fileName, :attachments_file_path, :attachments_id, :attachments_size, :canReply, :createDate, :event_id, :from_emailAddress, :from_isRecommended, :from_localeID, :from_name, :from_orgANId, :from_orgName, :from_organization, :from_passwordAdapter, :from_timeZoneID, :from_uniqueName, :labels, :message, :messageId, :participants, :project_id, :recipientGroup, :subject, :teamGroups, :teamUsers, :viewers)': (pyodbc.ProgrammingError) ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'AribaProduction.dbo.sourcing_events_messages', column 'participants'. Truncated value: 'XIMENA AGUIRRE OLAECHEA (xaguirre@intersales.cl) (ID_25049_01); XIMENA AGUIRRE OLAECHEA (xaguirre@in'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+[SQL: INSERT INTO sourcing_events_messages ([actionName], [attachments_contentType], [attachments_fileName], attachments_file_path, attachments_id, attachments_size, [canReply], [createDate], event_id, [from_emailAddress], [from_isRecommended], [from_local ... 688 characters truncated ... ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('rfx.message.create', 'application/pdf', 'TDC - Non-Assignment Letter SPCC.pdf', 'https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents_Prod/Sourcing/WS5375058379/Doc5531807385/Messages/TDC%20-%20Non-Assignment%20Letter%20SPCC.pdf', 'AJOAAGVMTGdCjQT', 357071.0, 1, datetime.datetime(2026, 4, 24, 1, 25, 3, 405000), 'Doc5531807385', 'mariano.benavides@mm.gmexico.com', 0, 'es_MX', 'MARIANO BENAVIDES LOZANO', 'AN01052527210', 'Americas Mining Corporation', 'Americas Mining Corporation', 'PasswordAdapter1', 'America/Mexico_City', '560620', '', '<div style="color: rgb(81, 85, 89); font-family: SAP-72-Regular, Arial, Verdana, sans-serif; font-size: 13px;">Dear Supplier,</div><div style="color: ... (945 characters truncated) ... ;"></div><div style="color: rgb(81, 85, 89); font-family: SAP-72-Regular, Arial, Verdana, sans-serif; font-size: 13px;">Strategic Sourcing Team</div>', 'MSG673818001', 'Amy Farrell (Amy.Farrell@genlp.com) (TDC, LLC)', 'WS5375058379', 'Buyers', 'Southern Peru Allocation - RFT_AE_NaHS SCC 2025', '[]', 'Cynthia Gomez (cynthia.gomez@mm.gmexico.com) (cynthia.gomez)', 'Amy Farrell (Amy.Farrell@genlp.com) (TDC, LLC)', 'rfx.message.create', 'application/pdf', 'INTERSALES - Carta Asignación - NaHS SPCC.pdf', 'https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents_Prod/Sourcing/WS5375058379/Doc5531807385/Messages/INTERSALES%20-%20Carta%20Asignaci%C3%B3n%20-%20NaHS%20SPCC.pdf', 'AJOAAGVMTGdCjJe', 447462.0, 1, datetime.datetime(2026, 4, 24, 1, 23, 18, 665000), 'Doc5531807385', 'mariano.benavides@mm.gmexico.com', 0, 'es_MX', 'MARIANO BENAVIDES LOZANO', 'AN01052527210', 'Americas Mining Corporation', 'Americas Mining Corporation', 'PasswordAdapter1', 'America/Mexico_City', '560620', '', '<span style="color: rgb(81, 85, 89); font-family: SAP-72-Regular, Arial, Verdana, sans-serif; font-size: 13px;">Estimado proveedor,</span><br style=" ... (1395 characters truncated) ... px;" /><span style="color: rgb(81, 85, 89); font-family: SAP-72-Regular, Arial, Verdana, sans-serif; font-size: 13px;">Strategic Sourcing Team</span>' ... 74 parameters truncated ... 'Doc5531807385', 'mariano.benavides@mm.gmexico.com', 0, 'es_MX', 'MARIANO BENAVIDES LOZANO', 'AN01052527210', 'Americas Mining Corporation', 'Americas Mining Corporation', 'PasswordAdapter1', 'America/Mexico_City', '560620', '', '<span>Estimado proveedor,\n \nEl motivo de la presente comunicación es informarle que actualmente nos encontramos en proceso de revisión interna de l ... (406 characters truncated) ... a hacia finales del mes d abril.\n \nAgradecemos su paciencia y apoyo durante este proceso.\n\n\nSaludos Cordiales,\nStrategic Sourcing Team\n</span>', 'MSG666867446', 'Samanta Rosas (srosas@cqs.pe) (srosas@cqs.pe); XIMENA AGUIRRE OLAECHEA (xaguirre@intersales.cl) (ID_25049_01); Gerardo Solis (gsolis@cqs.pe) (gsolis@ ... (178 characters truncated) ... @intersales.cl) (INGENIERIA VENTAS Y REPRESENTACIONES..); Amy Farrell (Amy.Farrell@genlp.com) (TDC, LLC); Sergio Reul (sreul@cqs.pe) (GERARDO MACEDO)', 'WS5375058379', 'Buyers', 'Doc5531807385 - RFT_AE_NaHS SCC 2025', '[]', 'Cynthia Gomez (cynthia.gomez@mm.gmexico.com) (cynthia.gomez)', 'MARIANO BENAVIDES LOZANO (mariano.benavides@mm.gmexico.com) (560620)', 'rfx.state.published', None, None, None, None, None, None, datetime.datetime(2026, 1, 30, 19, 29, 2, 245000), 'Doc5531807385', 'mariano.benavides@mm.gmexico.com', 0, 'es_MX', 'MARIANO BENAVIDES LOZANO', 'AN01052527210', 'Americas Mining Corporation', 'Americas Mining Corporation', 'PasswordAdapter1', 'America/Mexico_City', '560620', '', 'You have been added as a team member for Event Doc5531807385 RFT_AE_NaHS SCC 2025, set to begin on Friday, January 30, 2026 at 12:30 PM, Mexican Paci ... (229 characters truncated) ... and password.\n\nIf you have questions, please contact MARIANO BENAVIDES LOZANO via\ntelephone at  or via e-mail at mariano.benavides@mm.gmexico.com.', 'MSG648350954', '', 'WS5375058379', 'Buyers', 'Event RFT_AE_NaHS SCC 2025 published by MARIANO BENAVIDES LOZANO.', '[]', 'Cynthia Gomez (cynthia.gomez@mm.gmexico.com) (cynthia.gomez)', 'JESSICA ANETTE URQUIDI OLGUIN (JESSICA.URQUIDI@MM.GMEXICO.COM) (559550)')]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P4] 2026-07-23 09:17:52 | Please check the error_log.txt for more details
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 5 : Convert Sourcing and Events Details into Excel
+START : 2026-07-23 09:17:52
+================================================================================
+[SUCCESS] [P5] 2026-07-23 09:17:53 | sourcing_events_messages_stg data exported to Excel
+[SUCCESS] [P5] 2026-07-23 09:17:53 | sourcing_events_messages_key data exported to Excel
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-23 09:17:53
+DURATION : 00h 02m 42s
+================================================================================

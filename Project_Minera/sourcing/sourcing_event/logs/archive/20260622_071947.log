@@ -1,0 +1,291 @@
+================================================================================
+PROCESS STARTED : 2026-06-22 07:19:47.860156
+================================================================================
+[INFO]    [P0] 2026-06-22 07:19:49 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-06-22 07:19:49
+================================================================================
+[INFO]    [P1] 2026-06-22 07:19:49 | Running Extraction Loop for Endpoint: /events/identifiers
+[INFO]    [P1] 2026-06-22 07:19:51 | Loop 1.0: 2 records fetched
+[INFO]    [P1] 2026-06-22 07:19:51 | Extraction Loop Completed (/events/identifiers)
+[SUCCESS] [P1] 2026-06-22 07:19:51 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 2 : Extrating metadata of Events
+START : 2026-06-22 07:19:51
+================================================================================
+[INFO]    [P2] 2026-06-22 07:19:51 | Fetching Events metadata Details of Project: WS5690780600
+[INFO]    [P2] 2026-06-22 07:19:51 | Running Extraction Loop for Endpoint: /events
+[INFO]    [P2] 2026-06-22 07:19:52 | Loop 1.0: 1 records fetched
+[INFO]    [P2] 2026-06-22 07:19:52 | Extraction Loop Completed (/events)
+[INFO]    [P2] 2026-06-22 07:19:52 | Fetching Events metadata Details of Project: WS4549224281
+[INFO]    [P2] 2026-06-22 07:19:52 | Running Extraction Loop for Endpoint: /events
+[INFO]    [P2] 2026-06-22 07:19:53 | Loop 1.0: 1 records fetched
+[INFO]    [P2] 2026-06-22 07:19:53 | Extraction Loop Completed (/events)
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 3 : Extrating items of Events
+START : 2026-06-22 07:19:53
+================================================================================
+[INFO]    [P3] 2026-06-22 07:19:53 | Fetching Events items Details of Project: WS5690780600
+[INFO]    [P3] 2026-06-22 07:19:53 | Running Extraction Loop for Endpoint: /events/Doc5690780609/items
+[ERROR]   [P3] 2026-06-22 07:19:54 | Error in API Endpoint /events/Doc5690780609/items: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/items?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P3] 2026-06-22 07:19:54 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P3] 2026-06-22 07:19:54 | Empty Response: items data couldn't be fetched for event: Doc5690780609
+[INFO]    [P3] 2026-06-22 07:19:54 | Fetching Events items Details of Project: WS4549224281
+[INFO]    [P3] 2026-06-22 07:19:54 | Running Extraction Loop for Endpoint: /events/Doc4549224290/items
+[ERROR]   [P3] 2026-06-22 07:19:55 | Error in API Endpoint /events/Doc4549224290/items: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc4549224290/items?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P3] 2026-06-22 07:19:55 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P3] 2026-06-22 07:19:55 | Empty Response: items data couldn't be fetched for event: Doc4549224290
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 4 : Extrating terms of Events
+START : 2026-06-22 07:19:55
+================================================================================
+[INFO]    [P4] 2026-06-22 07:19:55 | Fetching Events terms Details of Project: WS5690780600
+[INFO]    [P4] 2026-06-22 07:19:55 | Running Extraction Loop for Endpoint: /events/Doc5690780609/terms
+[INFO]    [P4] 2026-06-22 07:19:56 | Loop 1.0: 0 records fetched
+[INFO]    [P4] 2026-06-22 07:19:56 | Loop Ended: Totally 0 records fetched
+[INFO]    [P4] 2026-06-22 07:19:56 | Extraction Loop Completed (/events/Doc5690780609/terms)
+[ALERT]   [P4] 2026-06-22 07:19:56 | Empty Response: terms data couldn't be fetched for event: Doc5690780609
+[INFO]    [P4] 2026-06-22 07:19:56 | Fetching Events terms Details of Project: WS4549224281
+[INFO]    [P4] 2026-06-22 07:19:56 | Running Extraction Loop for Endpoint: /events/Doc4549224290/terms
+[INFO]    [P4] 2026-06-22 07:19:57 | Loop 1.0: 5 records fetched
+[INFO]    [P4] 2026-06-22 07:19:57 | Extraction Loop Completed (/events/Doc4549224290/terms)
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 5 : Extrating tasks of Events
+START : 2026-06-22 07:19:57
+================================================================================
+[INFO]    [P5] 2026-06-22 07:19:57 | Fetching Events tasks Details of Project: WS5690780600
+[INFO]    [P5] 2026-06-22 07:19:57 | Running Extraction Loop for Endpoint: /events/Doc5690780609/tasks
+[INFO]    [P5] 2026-06-22 07:19:58 | Loop 1.0: 2 records fetched
+[INFO]    [P5] 2026-06-22 07:19:58 | Extraction Loop Completed (/events/Doc5690780609/tasks)
+[INFO]    [P5] 2026-06-22 07:19:58 | Fetching Events tasks Details of Project: WS4549224281
+[INFO]    [P5] 2026-06-22 07:19:58 | Running Extraction Loop for Endpoint: /events/Doc4549224290/tasks
+[INFO]    [P5] 2026-06-22 07:19:59 | Loop 1.0: 2 records fetched
+[INFO]    [P5] 2026-06-22 07:19:59 | Extraction Loop Completed (/events/Doc4549224290/tasks)
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 6 : Extrating supplierInvitations of Events
+START : 2026-06-22 07:19:59
+================================================================================
+[INFO]    [P6] 2026-06-22 07:19:59 | Fetching Events supplierInvitations Details of Project: WS5690780600
+[INFO]    [P6] 2026-06-22 07:19:59 | Running Extraction Loop for Endpoint: /events/Doc5690780609/supplierInvitations
+[INFO]    [P6] 2026-06-22 07:20:00 | Loop 1.0: 4 records fetched
+[INFO]    [P6] 2026-06-22 07:20:00 | Extraction Loop Completed (/events/Doc5690780609/supplierInvitations)
+[INFO]    [P6] 2026-06-22 07:20:00 | Fetching Events supplierInvitations Details of Project: WS4549224281
+[INFO]    [P6] 2026-06-22 07:20:00 | Running Extraction Loop for Endpoint: /events/Doc4549224290/supplierInvitations
+[INFO]    [P6] 2026-06-22 07:20:01 | Loop 1.0: 0 records fetched
+[INFO]    [P6] 2026-06-22 07:20:01 | Loop Ended: Totally 0 records fetched
+[INFO]    [P6] 2026-06-22 07:20:01 | Extraction Loop Completed (/events/Doc4549224290/supplierInvitations)
+[ALERT]   [P6] 2026-06-22 07:20:01 | Empty Response: supplierInvitations data couldn't be fetched for event: Doc4549224290
+
+PHASE 6 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 7 : Extrating supplierBids of Events
+START : 2026-06-22 07:20:01
+================================================================================
+[INFO]    [P7] 2026-06-22 07:20:01 | Fetching Events supplierBids Details of Project: WS5690780600
+[INFO]    [P7] 2026-06-22 07:20:01 | Running Extraction Loop for Endpoint: /events/Doc5690780609/supplierBids
+[ERROR]   [P7] 2026-06-22 07:20:02 | Error in API Endpoint /events/Doc5690780609/supplierBids: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/supplierBids?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P7] 2026-06-22 07:20:02 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P7] 2026-06-22 07:20:02 | Empty Response: supplierBids data couldn't be fetched for event: Doc5690780609
+[INFO]    [P7] 2026-06-22 07:20:02 | Fetching Events supplierBids Details of Project: WS4549224281
+[INFO]    [P7] 2026-06-22 07:20:02 | Running Extraction Loop for Endpoint: /events/Doc4549224290/supplierBids
+[ERROR]   [P7] 2026-06-22 07:20:03 | Error in API Endpoint /events/Doc4549224290/supplierBids: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc4549224290/supplierBids?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P7] 2026-06-22 07:20:03 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P7] 2026-06-22 07:20:03 | Empty Response: supplierBids data couldn't be fetched for event: Doc4549224290
+
+PHASE 7 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 8 : Extrating bidSummary of Events
+START : 2026-06-22 07:20:03
+================================================================================
+[INFO]    [P8] 2026-06-22 07:20:03 | Fetching Events bidSummary Details of Project: WS5690780600
+[INFO]    [P8] 2026-06-22 07:20:03 | Running Extraction Loop for Endpoint: /events/Doc5690780609/bidSummary
+[INFO]    [P8] 2026-06-22 07:20:04 | Loop 1.0: 3 records fetched
+[INFO]    [P8] 2026-06-22 07:20:04 | Loop Ended: Totally 1 records fetched
+[INFO]    [P8] 2026-06-22 07:20:04 | Extraction Loop Completed (/events/Doc5690780609/bidSummary)
+[INFO]    [P8] 2026-06-22 07:20:04 | Fetching Events bidSummary Details of Project: WS4549224281
+[INFO]    [P8] 2026-06-22 07:20:04 | Running Extraction Loop for Endpoint: /events/Doc4549224290/bidSummary
+[INFO]    [P8] 2026-06-22 07:20:05 | Loop 1.0: 3 records fetched
+[INFO]    [P8] 2026-06-22 07:20:05 | Loop Ended: Totally 1 records fetched
+[INFO]    [P8] 2026-06-22 07:20:05 | Extraction Loop Completed (/events/Doc4549224290/bidSummary)
+
+PHASE 8 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 9 : Extrating awards of Events
+START : 2026-06-22 07:20:05
+================================================================================
+[INFO]    [P9] 2026-06-22 07:20:05 | Fetching Events awards Details of Project: WS5690780600
+[INFO]    [P9] 2026-06-22 07:20:05 | Running Extraction Loop for Endpoint: /events/Doc5690780609/awards
+[INFO]    [P9] 2026-06-22 07:20:06 | Loop 1.0: 0 records fetched
+[INFO]    [P9] 2026-06-22 07:20:06 | Loop Ended: Totally 0 records fetched
+[INFO]    [P9] 2026-06-22 07:20:06 | Extraction Loop Completed (/events/Doc5690780609/awards)
+[ALERT]   [P9] 2026-06-22 07:20:06 | Empty Response: awards data couldn't be fetched for event: Doc5690780609
+[INFO]    [P9] 2026-06-22 07:20:06 | Fetching Events awards Details of Project: WS4549224281
+[INFO]    [P9] 2026-06-22 07:20:06 | Running Extraction Loop for Endpoint: /events/Doc4549224290/awards
+[INFO]    [P9] 2026-06-22 07:20:06 | Loop 1.0: 0 records fetched
+[INFO]    [P9] 2026-06-22 07:20:06 | Loop Ended: Totally 0 records fetched
+[INFO]    [P9] 2026-06-22 07:20:06 | Extraction Loop Completed (/events/Doc4549224290/awards)
+[ALERT]   [P9] 2026-06-22 07:20:06 | Empty Response: awards data couldn't be fetched for event: Doc4549224290
+
+PHASE 9 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 10 : Extrating scenarios of Events
+START : 2026-06-22 07:20:06
+================================================================================
+[INFO]    [P10] 2026-06-22 07:20:06 | Fetching Events scenarios Details of Project: WS5690780600
+[INFO]    [P10] 2026-06-22 07:20:06 | Running Extraction Loop for Endpoint: /events/Doc5690780609/scenarios
+[ERROR]   [P10] 2026-06-22 07:20:07 | Error in API Endpoint /events/Doc5690780609/scenarios: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/scenarios?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P10] 2026-06-22 07:20:07 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P10] 2026-06-22 07:20:07 | Empty Response: scenarios data couldn't be fetched for event: Doc5690780609
+[INFO]    [P10] 2026-06-22 07:20:07 | Fetching Events scenarios Details of Project: WS4549224281
+[INFO]    [P10] 2026-06-22 07:20:07 | Running Extraction Loop for Endpoint: /events/Doc4549224290/scenarios
+[ERROR]   [P10] 2026-06-22 07:20:08 | Error in API Endpoint /events/Doc4549224290/scenarios: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc4549224290/scenarios?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P10] 2026-06-22 07:20:08 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P10] 2026-06-22 07:20:08 | Empty Response: scenarios data couldn't be fetched for event: Doc4549224290
+
+PHASE 10 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 11 : Extrating rules of Events
+START : 2026-06-22 07:20:08
+================================================================================
+[INFO]    [P11] 2026-06-22 07:20:08 | Fetching Events rules Details of Project: WS5690780600
+[INFO]    [P11] 2026-06-22 07:20:08 | Running Extraction Loop for Endpoint: /events/Doc5690780609/rules
+[INFO]    [P11] 2026-06-22 07:20:09 | Loop 1.0: 127 records fetched
+[INFO]    [P11] 2026-06-22 07:20:09 | Extraction Loop Completed (/events/Doc5690780609/rules)
+[INFO]    [P11] 2026-06-22 07:20:09 | Fetching Events rules Details of Project: WS4549224281
+[INFO]    [P11] 2026-06-22 07:20:09 | Running Extraction Loop for Endpoint: /events/Doc4549224290/rules
+[INFO]    [P11] 2026-06-22 07:20:10 | Loop 1.0: 127 records fetched
+[INFO]    [P11] 2026-06-22 07:20:10 | Extraction Loop Completed (/events/Doc4549224290/rules)
+
+PHASE 11 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 12 : Extrating messages of Events
+START : 2026-06-22 07:20:10
+================================================================================
+[INFO]    [P12] 2026-06-22 07:20:10 | Fetching Events messages Details of Project: WS5690780600
+[INFO]    [P12] 2026-06-22 07:20:10 | Running Extraction Loop for Endpoint: /events/Doc5690780609/messages
+[INFO]    [P12] 2026-06-22 07:20:11 | Loop 1.0: 1 records fetched
+[INFO]    [P12] 2026-06-22 07:20:11 | Extraction Loop Completed (/events/Doc5690780609/messages)
+[INFO]    [P12] 2026-06-22 07:20:11 | Fetching Events messages Details of Project: WS4549224281
+[INFO]    [P12] 2026-06-22 07:20:11 | Running Extraction Loop for Endpoint: /events/Doc4549224290/messages
+[INFO]    [P12] 2026-06-22 07:20:12 | Loop 1.0: 0 records fetched
+[INFO]    [P12] 2026-06-22 07:20:12 | Loop Ended: Totally 0 records fetched
+[INFO]    [P12] 2026-06-22 07:20:12 | Extraction Loop Completed (/events/Doc4549224290/messages)
+[ALERT]   [P12] 2026-06-22 07:20:12 | Empty Response: messages data couldn't be fetched for event: Doc4549224290
+
+PHASE 12 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 13 : Extrating auditLogs of Events
+START : 2026-06-22 07:20:12
+================================================================================
+[INFO]    [P13] 2026-06-22 07:20:12 | Fetching Events auditLogs Details of Project: WS5690780600
+[INFO]    [P13] 2026-06-22 07:20:12 | Running Extraction Loop for Endpoint: /events/Doc5690780609/auditLogs
+[ERROR]   [P13] 2026-06-22 07:20:13 | Error in API Endpoint /events/Doc5690780609/auditLogs: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/auditLogs?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P13] 2026-06-22 07:20:13 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P13] 2026-06-22 07:20:13 | Empty Response: auditLogs data couldn't be fetched for event: Doc5690780609
+[INFO]    [P13] 2026-06-22 07:20:13 | Fetching Events auditLogs Details of Project: WS4549224281
+[INFO]    [P13] 2026-06-22 07:20:13 | Running Extraction Loop for Endpoint: /events/Doc4549224290/auditLogs
+[ERROR]   [P13] 2026-06-22 07:20:14 | Error in API Endpoint /events/Doc4549224290/auditLogs: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc4549224290/auditLogs?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P13] 2026-06-22 07:20:14 | Error Response: {'error': {'errorCode': 10108, 'description': '', 'message': 'Filter operation eq not allowed for field internalId'}}
+[ALERT]   [P13] 2026-06-22 07:20:14 | Empty Response: auditLogs data couldn't be fetched for event: Doc4549224290
+
+PHASE 13 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 14 : Extrating rounds of Events
+START : 2026-06-22 07:20:14
+================================================================================
+[INFO]    [P14] 2026-06-22 07:20:14 | Fetching Events rounds Details of Project: WS5690780600
+[INFO]    [P14] 2026-06-22 07:20:14 | Running Extraction Loop for Endpoint: /events/Doc5690780609/rounds
+[ERROR]   [P14] 2026-06-22 07:20:15 | Error in API Endpoint /events/Doc5690780609/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5690780609/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P14] 2026-06-22 07:20:15 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc5690780609 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-22 07:20:15 | Empty Response: rounds data couldn't be fetched for event: Doc5690780609
+[INFO]    [P14] 2026-06-22 07:20:15 | Fetching Events rounds Details of Project: WS4549224281
+[INFO]    [P14] 2026-06-22 07:20:15 | Running Extraction Loop for Endpoint: /events/Doc4549224290/rounds
+[ERROR]   [P14] 2026-06-22 07:20:15 | Error in API Endpoint /events/Doc4549224290/rounds: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc4549224290/rounds?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1&%24filter=%28internalId+eq+Doc4549224290%29
+[ERROR]   [P14] 2026-06-22 07:20:15 | Error Response: {'error': {'errorCode': 10176, 'description': '', 'message': 'RoundData for event:Doc4549224290 is not found. Event is not a multi-round event'}}
+[ALERT]   [P14] 2026-06-22 07:20:15 | Empty Response: rounds data couldn't be fetched for event: Doc4549224290
+
+PHASE 14 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 15 : Extrating grades of Events
+START : 2026-06-22 07:20:15
+================================================================================
+[INFO]    [P15] 2026-06-22 07:20:15 | Fetching Events grades Details of Project: WS5690780600
+[INFO]    [P15] 2026-06-22 07:20:15 | Running Extraction Loop for Endpoint: /events/Doc5690780609/grades
+[INFO]    [P15] 2026-06-22 07:20:17 | Loop 1.0: 1 records fetched
+[INFO]    [P15] 2026-06-22 07:20:17 | Extraction Loop Completed (/events/Doc5690780609/grades)
+[INFO]    [P15] 2026-06-22 07:20:17 | Fetching Events grades Details of Project: WS4549224281
+[INFO]    [P15] 2026-06-22 07:20:17 | Running Extraction Loop for Endpoint: /events/Doc4549224290/grades
+[INFO]    [P15] 2026-06-22 07:20:17 | Loop 1.0: 1 records fetched
+[INFO]    [P15] 2026-06-22 07:20:17 | Extraction Loop Completed (/events/Doc4549224290/grades)
+
+PHASE 15 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 16 : Convert Events Details into Excel
+START : 2026-06-22 07:20:18
+================================================================================
+[SUCCESS] [P16] 2026-06-22 07:20:18 | Events Details Excel are uploaded in data folder!
+
+PHASE 16 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-06-22 07:20:18
+================================================================================

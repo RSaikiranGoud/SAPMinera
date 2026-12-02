@@ -1,0 +1,37 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 04:50:52.086527
+================================================================================
+[INFO]    [P0] 2026-07-05 04:50:53 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-05 04:50:53 | Run Mode: TEST
+[META] 2026-07-05 04:50:53 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-05 04:50:53
+================================================================================
+[INFO]    [P1] 2026-07-05 04:50:54 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-05 04:50:54 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-05 04:50:54 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-05 04:50:57 | Run Mode: TEST
+[META] 2026-07-05 04:50:57 | Test Run: True
+[WARNING]    [P1] 2026-07-05 04:50:58 | Excel file './contract_workspace/data/contract_documents_error.xlsx' does not exist.
+[INFO]    [P1] 2026-07-05 04:50:58 | 0 Processed Ids: set()
+[INFO]    [P1] 2026-07-05 04:50:58 | 2 Unprocessed Ids: ['CW2243578', 'CW2243588']
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 05s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-05 04:50:58
+================================================================================
+[ITEM]    [P2] [Contract: 1/2] 2026-07-05 04:50:59 | Fetching Documnets for Contract [CW2243578]

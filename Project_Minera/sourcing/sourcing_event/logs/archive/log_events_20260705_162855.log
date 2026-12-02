@@ -1,0 +1,42 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 16:28:55.195781
+================================================================================
+[INFO]    [P0] 2026-07-05 16:29:02 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Key Metrics for sourcing_document_file_registry
+START : 2026-07-05 16:29:02
+================================================================================
+[INFO]    [P1] 2026-07-05 16:29:02 | Number of Duplicate Records Removed: 0
+[INFO]    [P1] 2026-07-05 16:29:03 | Check sourcing_document_duplicates file to know more about duplicae contracts!
+[SUCCESS] [P1] 2026-07-05 16:29:03 | sourcing_document_file_registry key metrics extracted
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PHASE 2 : Initiating KEY Layer Data Upload
+START : 2026-07-05 16:29:03
+================================================================================
+[INFO]    [P2] 2026-07-05 16:29:03 | AribaStaging DB Connection Successful
+[SUCCESS] [P2] 2026-07-05 16:29:03 | sourcing_document_details data loaded into sourcing_document_details table successfully!
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 3 : Convert Sourcing and Events Details into Excel
+START : 2026-07-05 16:29:03
+================================================================================
+[SUCCESS] [P3] 2026-07-05 16:29:03 | Sourcing and Events Details Excels are uploaded in data folder!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-05 16:29:03
+DURATION : 00h 00m 08s
+================================================================================

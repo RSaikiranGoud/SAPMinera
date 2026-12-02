@@ -1,0 +1,14 @@
+﻿{
+  "Name": "VIGENCIA PODERES 11Y6 -…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "4_sDN6D7RE2StbVI_6-kyg",
+  "Reference": "dG1J3-IAcUa6xBjAaFO9Bg/4_sDN6D7RE2StbVI_6-kyg",
+  "ParentRef": "dG1J3-IAcUa6xBjAaFO9Bg/_3wODUl_Ik25FXOOa_vosQ",
+  "Created": "2026-08-25T12:43:04.9728701Z",
+  "Updated": "2026-08-25T12:43:04.9728701Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.33.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

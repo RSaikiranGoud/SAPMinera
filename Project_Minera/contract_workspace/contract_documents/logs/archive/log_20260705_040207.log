@@ -1,0 +1,50 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 04:02:07.165291
+================================================================================
+[INFO]    [P0] 2026-07-05 04:02:08 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-05 04:02:08 | Run Mode: TEST
+[META] 2026-07-05 04:02:08 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-05 04:02:08
+================================================================================
+[INFO]    [P1] 2026-07-05 04:02:10 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-05 04:02:10 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-05 04:02:10 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-05 04:02:13 | Run Mode: TEST
+[META] 2026-07-05 04:02:13 | Test Run: True
+[WARNING]    [P1] 2026-07-05 04:02:14 | Excel file './contract_workspace/data/contract_documents_metadata.xlsx' does not exist.
+[WARNING]    [P1] 2026-07-05 04:02:14 | Excel file './contract_workspace/data/contract_documents_error.xlsx' does not exist.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 06s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-05 04:02:14
+================================================================================
+[ITEM]    [P2] [Contract: 1/2] 2026-07-05 04:02:15 | Fetching Documnets for Contract [CW2243578]
+[INFO]    [P2] 2026-07-05 04:02:33 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-05 04:03:19 | [[{'id': 'Doc5711491626', 'name': 'SUSTITUIRBorradorClausulado.docx', 'version': '2', 'parentFolderId': 'WS5711491625', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:57:01.283+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Documentos de contrato', 'file_name': 'Doc5711491626_SUSTITUIRBorradorClausulado.docx', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B0C3404BB-4075-469F-908F-72C561E87101%7D&file=Doc5711491626_SUSTITUIRBorradorClausulado.docx&action=default&mobileredirect=true"', 'file_category': 'Documentos de contrato'}], [], [{'id': 'Doc5711491628', 'name': 'SUSTITUIR Contrato firmado.pdf', 'version': '2', 'parentFolderId': 'WS5711491627', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:59:03.226+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Contrato firmado', 'file_name': 'Doc5711491628_SUSTITUIR Contrato firmado.pdf', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents/Contracts/CW2243578/Contrato%20firmado/Doc5711491628_SUSTITUIR%20Contrato%20firmado.pdf"', 'file_category': 'Contrato firmado'}, {'id': 'Doc5711491629', 'name': 'Documento de artículos en línea', 'version': '2', 'parentFolderId': 'WS5711491627', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:57:55.742+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Line Items Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Contrato firmado', 'file_name': 'Documento de art_culos en l_nea.xlsx', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/_layouts/15/Doc.aspx?sourcedoc=%7B63D41FE2-138B-4501-8D9C-910922F169A4%7D&file=Documento%20de%20art_culos%20en%20l_nea.xlsx&action=default&mobileredirect=true"', 'file_category': 'Contrato firmado'}], [], [{'id': 'Doc5711491631', 'name': 'SUSTITUIR Documentos Requerimientos.zip', 'version': '2', 'parentFolderId': 'WS5711491630', 'projectId': 'CW2243578', 'owner': 'Propietario del proyecto', 'lastModifiedDate': '2026-05-25T15:53:00.487+0000', 'creationDate': '2026-05-25T15:51:29.443+0000', 'documentType': 'Document', 'active': True, 'status': 'Published', 'file_location': 'Ariba_Documents/Contracts/CW2243578/Requerimientos', 'file_name': 'Doc5711491631_SUSTITUIR Documentos Requerimientos.zip', 'contract_id': 'CW2243578', 'download_status': 'Success', 'file_path': '"https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents/Contracts/CW2243578/Requerimientos/Doc5711491631_SUSTITUIR%20Documentos%20Requerimientos.zip"', 'file_category': 'Requerimientos'}], []]
+[ERROR]   [P2] 2026-07-05 04:03:19 | Error fetching Contract Document details of CW2243578 : 'list' object has no attribute 'items'
+[INFO]    [P2] 2026-07-05 04:03:19 | [{'contract_id': 'CW2243578', 'error': AttributeError("'list' object has no attribute 'items'")}]
+[ERROR]   [P2] 2026-07-05 04:03:19 | Error in Contract Workspaces: Cannot convert AttributeError("'list' object has no attribute 'items'") to Excel
+
+PHASE 2 COMPLETE
+DURATION : 00h 01m 05s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-05 04:03:19
+DURATION : 00h 01m 12s
+================================================================================

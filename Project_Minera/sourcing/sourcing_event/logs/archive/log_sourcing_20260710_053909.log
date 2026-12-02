@@ -1,0 +1,29 @@
+================================================================================
+PROCESS STARTED : 2026-07-10 05:39:09.277619
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-10 05:39:09 | Run Mode: TEST
+[META] 2026-07-10 05:39:09 | Test Run: False
+[LIST_FETCH]    [P0] 2026-07-10 05:39:09 | Fetching Sourcing Projects Page 1 (Skip=0)...
+[AUTH]    [P0] 2026-07-10 05:39:09 | Requesting Sourcing OAuth token for Environment: TEST...
+[AUTH]    [P0] 2026-07-10 05:39:15 | Sourcing OAuth Token Cache Refreshed (TTL=1440s)
+[LIST_FETCH]    [P0] 2026-07-10 05:39:20 |    -> Appended 400 records (Total Master Count = 400)
+[LIST_FETCH]    [P0] 2026-07-10 05:39:21 | Fetching Sourcing Projects Page 2 (Skip=400)...
+[LIST_FETCH]    [P0] 2026-07-10 05:39:26 |    -> Appended 400 records (Total Master Count = 800)
+[LIST_FETCH]    [P0] 2026-07-10 05:39:27 | Fetching Sourcing Projects Page 3 (Skip=800)...
+[LIST_FETCH]    [P0] 2026-07-10 05:39:32 |    -> Appended 338 records (Total Master Count = 1138)
+[LIST_FETCH]    [P0] 2026-07-10 05:39:33 | Fetching Sourcing Projects Page 4 (Skip=1200)...
+[LIST_FETCH]    [P0] 2026-07-10 05:39:38 | No payload returned or terminal endpoint iteration achieved.
+[INFO]    [P0] 2026-07-10 05:39:43 | Sourcing Event Access Token Fetched
+[METADATA]    [P0] 2026-07-10 05:39:43 | [1/1138] Processing Dependent Profiles for: WS5692024658
+[DOCS_WS5692024658]    [P0] 2026-07-10 05:39:47 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[INFO]    [P0] 2026-07-10 05:39:47 | Fetching SharePoint access token...
+[METADATA]    [P0] 2026-07-10 05:40:06 | [2/1138] Processing Dependent Profiles for: SR3340000663
+[DOCS_SR3340000663]    [P0] 2026-07-10 05:40:12 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[INFO]    [P0] 2026-07-10 05:40:12 | Fetching SharePoint access token...
+[METADATA]    [P0] 2026-07-10 05:40:27 | [3/1138] Processing Dependent Profiles for: SR3334605337
+[DOCS_SR3334605337]    [P0] 2026-07-10 05:40:32 |    -> Received HTTP 400 (Resource unconfigured/empty payload skipped).
+[INFO]    [P0] 2026-07-10 05:40:32 | Fetching SharePoint access token...

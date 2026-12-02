@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Descargar este adjunto",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "tYCa2H7uUk2Nc-9WOB5BVQ",
+  "Reference": "dG1J3-IAcUa6xBjAaFO9Bg/tYCa2H7uUk2Nc-9WOB5BVQ",
+  "ParentRef": "dG1J3-IAcUa6xBjAaFO9Bg/_3wODUl_Ik25FXOOa_vosQ",
+  "Created": "2026-08-16T18:31:42.9663889Z",
+  "Updated": "2026-08-16T18:31:42.9663889Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.33.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

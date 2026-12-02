@@ -1,0 +1,233 @@
+================================================================================
+PROCESS STARTED : 2026-07-02 08:23:07.922790
+================================================================================
+[INFO]    [P0] 2026-07-02 08:23:12 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-02 08:23:12 | Run Mode: TEST
+[META] 2026-07-02 08:23:12 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-02 08:23:12
+================================================================================
+[INFO]    [P1] 2026-07-02 08:23:22 | Loop 1.0: 38 contracts fetched
+[SUCCESS] [P1] 2026-07-02 08:23:22 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 09s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-02 08:23:22
+================================================================================
+[INFO]    [P2] 2026-07-02 08:23:22 | Fetching access token...
+[INFO]    [P2] 2026-07-02 08:24:02 | Folder ready at: Ariba_Documents/Test/Contracts/CW2224420
+[INFO]    [P2] 2026-07-02 08:24:10 | Folder ready at: Ariba_Documents/Test/Contracts/CW2224420/Contract Documents
+[INFO]    [P2] 2026-07-02 08:24:31 | Folder ready at: Ariba_Documents/Test/Contracts/CW2224420/PDF
+[INFO]    [P2] 2026-07-02 08:25:33 | Processing Line Item File Context -> ID: Doc1546349582 for Contract Workspace: CW2224420
+[INFO]    [P2] 2026-07-02 08:25:33 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-02 08:25:56 | Folder ready at: Ariba_Documents/Test/Contracts/CW2224420/Requerimientos
+[ERROR]   [P2] 2026-07-02 08:26:42 | 
+Error downloading Doc1546350016 of contract Test/Contracts/CW2224420: 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/Doc1546350016/files?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 08:26:48 | API Call Rate limited. Waiting 12 seconds...
+[ERROR]   [P2] 2026-07-02 08:27:07 | Error fetching Contract Document details of LCP5600020177-CA2001 : 404 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/LCP5600020177-CA2001?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 08:27:19 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239758
+[INFO]    [P2] 2026-07-02 08:27:27 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239758/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:27:47 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239758/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:27:53 | API Call Rate limited. Waiting 7 seconds...
+[INFO]    [P2] 2026-07-02 08:28:09 | Processing Line Item File Context -> ID: Doc4469966607 for Contract Workspace: CW2239758
+[INFO]    [P2] 2026-07-02 08:28:34 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240032
+[INFO]    [P2] 2026-07-02 08:28:40 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240032/Contract Documents
+[INFO]    [P2] 2026-07-02 08:28:45 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240032/PDF
+[INFO]    [P2] 2026-07-02 08:28:45 | Processing Line Item File Context -> ID: Doc4559028617 for Contract Workspace: CW2240032
+[INFO]    [P2] 2026-07-02 08:29:08 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240047
+[INFO]    [P2] 2026-07-02 08:29:12 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240047/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:29:34 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240047/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:29:52 | API Call Rate limited. Waiting 9 seconds...
+[INFO]    [P2] 2026-07-02 08:30:13 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240049
+[INFO]    [P2] 2026-07-02 08:30:20 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240049/Contract Documents
+[INFO]    [P2] 2026-07-02 08:30:27 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240049/PDF
+[INFO]    [P2] 2026-07-02 08:30:27 | Processing Line Item File Context -> ID: Doc4563724133 for Contract Workspace: CW2240049
+[INFO]    [P2] 2026-07-02 08:30:52 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240334
+[INFO]    [P2] 2026-07-02 08:30:59 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240334/Contract Documents
+[INFO]    [P2] 2026-07-02 08:31:18 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240334/PDF
+[INFO]    [P2] 2026-07-02 08:31:39 | Processing Line Item File Context -> ID: Doc4666503890 for Contract Workspace: CW2240334
+[INFO]    [P2] 2026-07-02 08:32:09 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240334/Requerimientos
+[INFO]    [P2] 2026-07-02 08:32:49 | API Call Rate limited. Waiting 11 seconds...
+[ERROR]   [P2] 2026-07-02 08:33:04 | 
+Error downloading Doc4666536331 of contract Test/Contracts/CW2240334: 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/Doc4666536331/files?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 08:33:13 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240009
+[INFO]    [P2] 2026-07-02 08:33:18 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240009/Contract Documents
+[INFO]    [P2] 2026-07-02 08:33:34 | Folder ready at: Ariba_Documents/Test/Contracts/CW2240009/PDF
+[INFO]    [P2] 2026-07-02 08:33:40 | API Call Rate limited. Waiting 20 seconds...
+[INFO]    [P2] 2026-07-02 08:34:26 | Processing Line Item File Context -> ID: Doc4552526313 for Contract Workspace: CW2240009
+[INFO]    [P2] 2026-07-02 08:34:46 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239748
+[INFO]    [P2] 2026-07-02 08:34:51 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239748/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:34:55 | API Call Rate limited. Waiting 5 seconds...
+[INFO]    [P2] 2026-07-02 08:35:15 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239748/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:35:36 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239611
+[INFO]    [P2] 2026-07-02 08:35:41 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239611/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:35:46 | API Call Rate limited. Waiting 14 seconds...
+[ERROR]   [P2] 2026-07-02 08:36:06 | 
+Error downloading Doc4426435201 of contract Test/Contracts/CW2239611/Documentos de contrato: 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/Doc4426435201/files?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 08:36:11 | Folder ready at: Ariba_Documents/Test/Contracts/CW2239611/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:36:37 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241862
+[INFO]    [P2] 2026-07-02 08:36:43 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241862/Contract Documents
+[INFO]    [P2] 2026-07-02 08:36:49 | API Call Rate limited. Waiting 12 seconds...
+[INFO]    [P2] 2026-07-02 08:37:23 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241862/PDF
+[INFO]    [P2] 2026-07-02 08:37:23 | Processing Line Item File Context -> ID: Doc5212293954 for Contract Workspace: CW2241862
+[INFO]    [P2] 2026-07-02 08:37:43 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241888
+[INFO]    [P2] 2026-07-02 08:37:48 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241888/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:38:09 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241888/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:38:34 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241888/Requerimientos
+[INFO]    [P2] 2026-07-02 08:39:13 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241966
+[INFO]    [P2] 2026-07-02 08:39:18 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241966/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:39:47 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241966/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:40:05 | Processing Line Item File Context -> ID: Doc5245277771 for Contract Workspace: CW2241966
+[INFO]    [P2] 2026-07-02 08:40:25 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241966/Requerimientos
+[INFO]    [P2] 2026-07-02 08:41:04 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241968
+[INFO]    [P2] 2026-07-02 08:41:12 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241968/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:41:42 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241968/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:42:02 | Processing Line Item File Context -> ID: Doc5246048617 for Contract Workspace: CW2241968
+[INFO]    [P2] 2026-07-02 08:42:19 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241968/Requerimientos
+[INFO]    [P2] 2026-07-02 08:43:08 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241970
+[INFO]    [P2] 2026-07-02 08:43:13 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241970/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:43:37 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241970/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:43:54 | Processing Line Item File Context -> ID: Doc5246128585 for Contract Workspace: CW2241970
+[INFO]    [P2] 2026-07-02 08:44:14 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241970/Requerimientos
+[INFO]    [P2] 2026-07-02 08:45:01 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241972
+[INFO]    [P2] 2026-07-02 08:45:06 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241972/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:45:32 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241972/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:45:46 | Processing Line Item File Context -> ID: Doc5246128636 for Contract Workspace: CW2241972
+[INFO]    [P2] 2026-07-02 08:46:03 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241972/Requerimientos
+[INFO]    [P2] 2026-07-02 08:46:30 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241978
+[INFO]    [P2] 2026-07-02 08:46:35 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241978/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:46:53 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241978/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:46:59 | API Call Rate limited. Waiting 1 seconds...
+[INFO]    [P2] 2026-07-02 08:47:15 | Processing Line Item File Context -> ID: Doc5247301900 for Contract Workspace: CW2241978
+[INFO]    [P2] 2026-07-02 08:47:34 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241981
+[INFO]    [P2] 2026-07-02 08:47:38 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241981/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:48:00 | Folder ready at: Ariba_Documents/Test/Contracts/CW2241981/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:48:15 | Processing Line Item File Context -> ID: Doc5247535982 for Contract Workspace: CW2241981
+[INFO]    [P2] 2026-07-02 08:48:35 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242007
+[INFO]    [P2] 2026-07-02 08:48:40 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242007/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:49:00 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242007/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:49:11 | Processing Line Item File Context -> ID: Doc5255532042 for Contract Workspace: CW2242007
+[INFO]    [P2] 2026-07-02 08:49:37 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242009
+[INFO]    [P2] 2026-07-02 08:49:44 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242009/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:49:59 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242009/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:50:12 | Processing Line Item File Context -> ID: Doc5255611429 for Contract Workspace: CW2242009
+[INFO]    [P2] 2026-07-02 08:50:12 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-02 08:50:45 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242037
+[INFO]    [P2] 2026-07-02 08:51:30 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242037/Requerimientos
+[INFO]    [P2] 2026-07-02 08:52:03 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242044
+[INFO]    [P2] 2026-07-02 08:52:07 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242044/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:52:30 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242044/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:53:03 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242044/Requerimientos
+[INFO]    [P2] 2026-07-02 08:53:42 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242057
+[INFO]    [P2] 2026-07-02 08:53:48 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242057/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:54:15 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242057/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:54:34 | Processing Line Item File Context -> ID: Doc5263580086 for Contract Workspace: CW2242057
+[INFO]    [P2] 2026-07-02 08:54:53 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242057/Requerimientos
+[INFO]    [P2] 2026-07-02 08:55:23 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242057/Requerimientos (MSA PRUEBA 1)
+[INFO]    [P2] 2026-07-02 08:56:00 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242062
+[INFO]    [P2] 2026-07-02 08:56:06 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242062/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:56:29 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242062/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:57:05 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242062/Requerimientos
+[INFO]    [P2] 2026-07-02 08:57:38 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242027
+[INFO]    [P2] 2026-07-02 08:57:44 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242027/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:58:09 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242027/Contrato firmado
+[INFO]    [P2] 2026-07-02 08:58:26 | Processing Line Item File Context -> ID: Doc5259651348 for Contract Workspace: CW2242027
+[INFO]    [P2] 2026-07-02 08:58:44 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242027/Requerimientos
+[INFO]    [P2] 2026-07-02 08:59:19 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242293
+[INFO]    [P2] 2026-07-02 08:59:26 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242293/Documentos de contrato
+[INFO]    [P2] 2026-07-02 08:59:52 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242293/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:00:12 | Processing Line Item File Context -> ID: Doc5336261397 for Contract Workspace: CW2242293
+[INFO]    [P2] 2026-07-02 09:00:38 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242745
+[INFO]    [P2] 2026-07-02 09:00:45 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242745/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:01:11 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242745/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:01:27 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242745/Requerimientos
+[INFO]    [P2] 2026-07-02 09:01:52 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242747
+[INFO]    [P2] 2026-07-02 09:01:56 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242747/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:02:16 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242747/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:02:30 | Processing Line Item File Context -> ID: Doc5460738528 for Contract Workspace: CW2242747
+[INFO]    [P2] 2026-07-02 09:02:44 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242747/Requerimientos
+[INFO]    [P2] 2026-07-02 09:03:05 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242747/Documentos de contrato (Prueba MSA)
+[INFO]    [P2] 2026-07-02 09:03:26 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242747/Contrato firmado (Prueba MSA)
+[INFO]    [P2] 2026-07-02 09:03:44 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242747/Requerimientos (Prueba MSA)
+[INFO]    [P2] 2026-07-02 09:04:15 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242802
+[INFO]    [P2] 2026-07-02 09:04:21 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242802/Contract Documents
+[INFO]    [P2] 2026-07-02 09:04:27 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242802/PDF
+[INFO]    [P2] 2026-07-02 09:04:27 | Processing Line Item File Context -> ID: Doc5475771300 for Contract Workspace: CW2242802
+[INFO]    [P2] 2026-07-02 09:04:52 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242804
+[INFO]    [P2] 2026-07-02 09:04:56 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242804/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:05:14 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242804/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:05:27 | Processing Line Item File Context -> ID: Doc5475771365 for Contract Workspace: CW2242804
+[INFO]    [P2] 2026-07-02 09:05:52 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242810
+[INFO]    [P2] 2026-07-02 09:05:59 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242810/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:06:25 | Folder ready at: Ariba_Documents/Test/Contracts/CW2242810/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:06:37 | Processing Line Item File Context -> ID: Doc5477825714 for Contract Workspace: CW2242810
+[INFO]    [P2] 2026-07-02 09:07:03 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243182
+[INFO]    [P2] 2026-07-02 09:07:09 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243182/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:07:29 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243182/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:07:45 | Processing Line Item File Context -> ID: Doc5587693251 for Contract Workspace: CW2243182
+[INFO]    [P2] 2026-07-02 09:08:02 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243182/Requerimientos
+[INFO]    [P2] 2026-07-02 09:08:26 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243411
+[INFO]    [P2] 2026-07-02 09:08:32 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243411/Contract Documents
+[INFO]    [P2] 2026-07-02 09:08:38 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243411/PDF
+[INFO]    [P2] 2026-07-02 09:08:38 | Processing Line Item File Context -> ID: Doc5663387523 for Contract Workspace: CW2243411
+[INFO]    [P2] 2026-07-02 09:09:01 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243451
+[INFO]    [P2] 2026-07-02 09:09:07 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243451/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:09:28 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243451/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:09:42 | Processing Line Item File Context -> ID: Doc5678094521 for Contract Workspace: CW2243451
+[INFO]    [P2] 2026-07-02 09:09:59 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243451/Requerimientos
+[INFO]    [P2] 2026-07-02 09:10:31 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243470
+[INFO]    [P2] 2026-07-02 09:10:38 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243470/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:11:01 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243470/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:11:17 | Processing Line Item File Context -> ID: Doc5678835702 for Contract Workspace: CW2243470
+[INFO]    [P2] 2026-07-02 09:11:33 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243470/Requerimientos
+[INFO]    [P2] 2026-07-02 09:11:49 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243470/Requerimientos/SUSTITUIR Documentos Requerimientos
+[ERROR]   [P2] 2026-07-02 09:12:11 | 
+Error downloading Doc5678208542 of contract Test/Contracts/CW2243470/Requerimientos/SUSTITUIR Documentos Requerimientos: 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/Doc5678208542/files?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:12:54 | API Call Rate limited. Waiting 6 seconds...
+[ERROR]   [P2] 2026-07-02 09:13:07 | Error fetching Contract Document details of CW2234340 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2234340?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:13:12 | Error fetching Contract Document details of CW2243578 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243578?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:13:18 | Error fetching Contract Document details of CW2243588 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243588?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:13:19 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-02 09:13:19 | No. of Documents Processed: 121 for total 38 Contracts!!!
+[INFO]    [P2] 2026-07-02 09:13:19 | No. of contract error: 4
+[INFO]    [P2] 2026-07-02 09:13:19 | Documents available in F:\Ariba_share_test
+
+PHASE 2 COMPLETE
+DURATION : 00h 49m 56s
+
+
+================================================================================
+PHASE 3 : Uploading Documnet metadata into SQL...
+START : 2026-07-02 09:13:19
+================================================================================
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Uploading Contract Workspaces to DB
+START : 2026-07-02 09:13:19
+================================================================================
+[INFO]    [P4] 2026-07-02 09:13:19 | AribaStaging DB Connection Successful
+[ERROR]   [P4] 2026-07-02 09:13:19 | Failed to connect DB or execute query.
+[ERROR]   [P4] 2026-07-02 09:13:19 | Please check the error_log.txt for more details
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-02 09:13:19
+DURATION : 00h 50m 11s
+================================================================================

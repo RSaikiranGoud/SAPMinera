@@ -1,0 +1,61 @@
+================================================================================
+PROCESS STARTED : 2026-07-01 17:07:32.741724
+================================================================================
+[INFO]    [P0] 2026-07-01 17:07:41 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-01 17:07:41 | Run Mode: TEST
+[META] 2026-07-01 17:07:41 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-01 17:07:41
+================================================================================
+[INFO]    [P1] 2026-07-01 17:07:45 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-01 17:07:45 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 04s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-01 17:07:45
+================================================================================
+[INFO]    [P2] 2026-07-01 17:07:45 | Fetching access token...
+[INFO]    [P2] 2026-07-01 17:08:14 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578
+[INFO]    [P2] 2026-07-01 17:08:19 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Documentos de contrato
+[ERROR]   [P2] 2026-07-01 17:08:23 | 
+Error downloading Doc5711491626 of contract Test/Contracts/CW2243578/Documentos de contrato: The source API response must provide a 'Content-Length' header so SharePoint knows how much data to expect for the chunked session.
+[INFO]    [P2] 2026-07-01 17:08:28 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Contrato firmado
+[ERROR]   [P2] 2026-07-01 17:08:33 | 
+Error downloading Doc5711491628 of contract Test/Contracts/CW2243578/Contrato firmado: The source API response must provide a 'Content-Length' header so SharePoint knows how much data to expect for the chunked session.
+[INFO]    [P2] 2026-07-01 17:08:33 | Processing Line Item File Context -> ID: Doc5711491629 for Contract Workspace: CW2243578
+[INFO]    [P2] 2026-07-01 17:08:33 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-01 17:08:49 | Streaming data directly from API to SharePoint: Documento de art_culos en l_nea.xlsx (5514 bytes)
+[ERROR]   [P2] 2026-07-01 17:08:54 | 
+Error downloading Doc5711491629 of contract Test/Contracts/CW2243578/Contrato firmado: SharePoint upload session failed: 409
+{"error":{"code":"nameAlreadyExists","message":"A file with the same name is currently being uploaded. Change the filename and try to save again.","innerError":{"date":"2026-07-01T23:08:54","request-id":"2625e16b-98e2-4c1d-ba01-8d47a789eb73","client-request-id":"2625e16b-98e2-4c1d-ba01-8d47a789eb73"}}}
+[INFO]    [P2] 2026-07-01 17:08:58 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243578/Requerimientos
+[ERROR]   [P2] 2026-07-01 17:09:02 | 
+Error downloading Doc5711491631 of contract Test/Contracts/CW2243578/Requerimientos: The source API response must provide a 'Content-Length' header so SharePoint knows how much data to expect for the chunked session.
+[INFO]    [P2] 2026-07-01 17:09:14 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588
+[INFO]    [P2] 2026-07-01 17:09:19 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Documentos de contrato
+[ERROR]   [P2] 2026-07-01 17:09:26 | 
+Error downloading Doc5713521824 of contract Test/Contracts/CW2243588/Documentos de contrato: The source API response must provide a 'Content-Length' header so SharePoint knows how much data to expect for the chunked session.
+[INFO]    [P2] 2026-07-01 17:09:31 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Contrato firmado
+[INFO]    [P2] 2026-07-01 17:09:36 | API Call Rate limited. Waiting 24 seconds...
+[INFO]    [P2] 2026-07-01 17:10:06 | Streaming data directly from API to SharePoint: Doc5713521826_SUSTITUIR Contrato firmado.pdf (93660 bytes)
+[ERROR]   [P2] 2026-07-01 17:10:18 | 
+Error downloading Doc5713521826 of contract Test/Contracts/CW2243588/Contrato firmado: Chunk upload failed at byte 0: 400
+{"error":{"code":"invalidRequest","message":"The Content-Range header is missing or malformed."}}
+[INFO]    [P2] 2026-07-01 17:10:18 | Processing Line Item File Context -> ID: Doc5713521827 for Contract Workspace: CW2243588
+[INFO]    [P2] 2026-07-01 17:10:26 | Streaming data directly from API to SharePoint: Documento de art_culos en l_nea.xlsx (5487 bytes)
+[ERROR]   [P2] 2026-07-01 17:10:36 | 
+Error downloading Doc5713521827 of contract Test/Contracts/CW2243588/Contrato firmado: SharePoint upload session failed: 409
+{"error":{"code":"nameAlreadyExists","message":"A file with the same name is currently being uploaded. Change the filename and try to save again.","innerError":{"date":"2026-07-01T23:10:36","request-id":"e6a80cc8-efa0-415c-9ca8-d57884d2342e","client-request-id":"e6a80cc8-efa0-415c-9ca8-d57884d2342e"}}}
+[INFO]    [P2] 2026-07-01 17:10:41 | Folder ready at: Ariba_Documents/Test/Contracts/CW2243588/Requerimientos
+[ERROR]   [P2] 2026-07-01 17:10:46 | 
+Error downloading Doc5713521829 of contract Test/Contracts/CW2243588/Requerimientos: The source API response must provide a 'Content-Length' header so SharePoint knows how much data to expect for the chunked session.

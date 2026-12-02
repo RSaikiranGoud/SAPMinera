@@ -1,0 +1,41 @@
+================================================================================
+PROCESS STARTED : 2026-07-23 08:38:25.290992
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-23 08:38:25 | Run Mode: PROD
+[META] 2026-07-23 08:38:25 | Test Run: False
+[INFO]    [P0] 2026-07-23 08:38:26 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-23 08:38:26
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-23 08:38:29 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-23 08:38:29 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 2 : Extrating messages of Events
+START : 2026-07-23 08:38:29
+================================================================================
+[ITEM]    [P2] [Project: 1/70 :: Event: 1/2] 2026-07-23 08:38:29 | Fetching messages Details of Event: Doc5597714190 [Project ID: WS5597616066]
+[ITEM]    [P2] [/events/Doc5597714190/messages] 2026-07-23 08:38:33 | Loop Ended: Totally 4 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 1/70 :: Event: 2/2] 2026-07-23 08:38:33 | Fetching messages Details of Event: Doc5597714187 [Project ID: WS5597616066]
+[ITEM]    [P2] [/events/Doc5597714187/messages] 2026-07-23 08:38:36 | Loop Ended: Totally 2 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 2/70 :: Event: 1/5] 2026-07-23 08:38:36 | Fetching messages Details of Event: Doc5585554741 [Project ID: WS5480085898]
+[ITEM]    [P2] [/events/Doc5585554741/messages] 2026-07-23 08:38:39 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 2/70 :: Event: 2/5] 2026-07-23 08:38:39 | Fetching messages Details of Event: Doc5556265994 [Project ID: WS5480085898]
+[ITEM]    [P2] [/events/Doc5556265994/messages] 2026-07-23 08:38:40 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-23 08:38:40 | Empty Response: messages data couldn't be fetched for event: Doc5556265994
+[ITEM]    [P2] [Project: 2/70 :: Event: 3/5] 2026-07-23 08:38:40 | Fetching messages Details of Event: Doc5556265990 [Project ID: WS5480085898]
+[ITEM]    [P2] [/events/Doc5556265990/messages] 2026-07-23 08:38:43 | Loop Ended: Totally 0 records fetched [Loop Count: 1.0]
+[ALERT]   [P2] 2026-07-23 08:38:43 | Empty Response: messages data couldn't be fetched for event: Doc5556265990
+[ITEM]    [P2] [Project: 2/70 :: Event: 4/5] 2026-07-23 08:38:43 | Fetching messages Details of Event: Doc5480166800 [Project ID: WS5480085898]
+[ITEM]    [P2] [/events/Doc5480166800/messages] 2026-07-23 08:38:59 | Loop Ended: Totally 1 records fetched [Loop Count: 2.0]
+[ITEM]    [P2] [Project: 2/70 :: Event: 5/5] 2026-07-23 08:38:59 | Fetching messages Details of Event: Doc5480166799 [Project ID: WS5480085898]

@@ -1,0 +1,38 @@
+================================================================================
+PROCESS STARTED : 2026-07-06 03:36:22.540304
+================================================================================
+[INFO]    [P0] 2026-07-06 03:36:23 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-06 03:36:23 | Run Mode: TEST
+[META] 2026-07-06 03:36:23 | Test Run: False
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-06 03:36:23
+================================================================================
+[INFO]    [P1] 2026-07-06 03:36:31 | Loop 1.0: 396 contracts fetched
+[INFO]    [P1] 2026-07-06 03:36:45 | Loop 2.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-06 03:37:00 | Loop 3.0: 400 contracts fetched
+[INFO]    [P1] 2026-07-06 03:37:11 | Loop 4.0: 118 contracts fetched
+[INFO]    [P1] 2026-07-06 03:37:17 | Loop Ended: Totally 1314 contracts fetched
+[SUCCESS] [P1] 2026-07-06 03:37:17 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-06 03:37:17 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-06 03:37:35 | Run Mode: TEST
+[META] 2026-07-06 03:37:35 | Test Run: False
+[ERROR]   [P1] 2026-07-06 03:37:42 | Error in Contract Workspaces: set expected at most 1 argument, got 3706
+
+PHASE 1 COMPLETE
+DURATION : 00h 01m 18s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-06 03:37:42
+DURATION : 00h 01m 19s
+================================================================================

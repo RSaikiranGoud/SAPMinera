@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Ariba Spend Management",
+  "Type": "Screen",
+  "Id": "_3wODUl_Ik25FXOOa_vosQ",
+  "Reference": "dG1J3-IAcUa6xBjAaFO9Bg/_3wODUl_Ik25FXOOa_vosQ",
+  "ParentRef": "dG1J3-IAcUa6xBjAaFO9Bg/UAKvZSUvwE-I1r7xfOED5g",
+  "Created": "2026-08-16T17:54:34.9219677Z",
+  "Updated": "2026-08-16T17:54:34.9219677Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.33.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

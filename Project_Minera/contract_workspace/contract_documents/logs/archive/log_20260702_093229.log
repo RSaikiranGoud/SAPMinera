@@ -1,0 +1,169 @@
+================================================================================
+PROCESS STARTED : 2026-07-02 09:32:29.589622
+================================================================================
+[INFO]    [P0] 2026-07-02 09:32:33 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-02 09:32:33 | Run Mode: TEST
+[META] 2026-07-02 09:32:33 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-02 09:32:33
+================================================================================
+[INFO]    [P1] 2026-07-02 09:32:40 | Loop 1.0: 38 contracts fetched
+[SUCCESS] [P1] 2026-07-02 09:32:40 | Contract Workspace Data Extraction Completed.
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 06s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-02 09:32:40
+================================================================================
+[INFO]    [P2] 2026-07-02 09:32:40 | Fetching access token...
+[INFO]    [P2] 2026-07-02 09:33:13 | Folder ready at: Ariba_Documents/Contracts/CW2224420
+[INFO]    [P2] 2026-07-02 09:33:18 | Folder ready at: Ariba_Documents/Contracts/CW2224420/Contract Documents
+[INFO]    [P2] 2026-07-02 09:33:38 | Folder ready at: Ariba_Documents/Contracts/CW2224420/PDF
+[INFO]    [P2] 2026-07-02 09:34:34 | Processing Line Item File Context -> ID: Doc1546349582 for Contract Workspace: CW2224420
+[INFO]    [P2] 2026-07-02 09:34:34 | Refreshing authentication context for Contract Line Items API...
+[INFO]    [P2] 2026-07-02 09:34:55 | Folder ready at: Ariba_Documents/Contracts/CW2224420/Requerimientos
+[ERROR]   [P2] 2026-07-02 09:35:27 | 
+Error downloading Doc1546350016 of contract Contracts/CW2224420: 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/Doc1546350016/files?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:35:33 | Error fetching Contract Document details of LCP5600020177-CA2001 : 404 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/LCP5600020177-CA2001?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:35:38 | API Call Rate limited. Waiting 22 seconds...
+[INFO]    [P2] 2026-07-02 09:36:12 | Folder ready at: Ariba_Documents/Contracts/CW2239758
+[INFO]    [P2] 2026-07-02 09:36:16 | Folder ready at: Ariba_Documents/Contracts/CW2239758/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:36:36 | Folder ready at: Ariba_Documents/Contracts/CW2239758/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:36:58 | Processing Line Item File Context -> ID: Doc4469966607 for Contract Workspace: CW2239758
+[INFO]    [P2] 2026-07-02 09:37:24 | Folder ready at: Ariba_Documents/Contracts/CW2240032
+[INFO]    [P2] 2026-07-02 09:37:30 | Folder ready at: Ariba_Documents/Contracts/CW2240032/Contract Documents
+[INFO]    [P2] 2026-07-02 09:37:35 | Folder ready at: Ariba_Documents/Contracts/CW2240032/PDF
+[INFO]    [P2] 2026-07-02 09:37:35 | Processing Line Item File Context -> ID: Doc4559028617 for Contract Workspace: CW2240032
+[INFO]    [P2] 2026-07-02 09:37:58 | Folder ready at: Ariba_Documents/Contracts/CW2240047
+[INFO]    [P2] 2026-07-02 09:38:03 | Folder ready at: Ariba_Documents/Contracts/CW2240047/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:38:21 | Folder ready at: Ariba_Documents/Contracts/CW2240047/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:38:41 | Folder ready at: Ariba_Documents/Contracts/CW2240049
+[INFO]    [P2] 2026-07-02 09:38:47 | Folder ready at: Ariba_Documents/Contracts/CW2240049/Contract Documents
+[INFO]    [P2] 2026-07-02 09:38:54 | Folder ready at: Ariba_Documents/Contracts/CW2240049/PDF
+[INFO]    [P2] 2026-07-02 09:38:54 | Processing Line Item File Context -> ID: Doc4563724133 for Contract Workspace: CW2240049
+[INFO]    [P2] 2026-07-02 09:39:18 | Folder ready at: Ariba_Documents/Contracts/CW2240334
+[INFO]    [P2] 2026-07-02 09:39:23 | Folder ready at: Ariba_Documents/Contracts/CW2240334/Contract Documents
+[INFO]    [P2] 2026-07-02 09:39:45 | Folder ready at: Ariba_Documents/Contracts/CW2240334/PDF
+[INFO]    [P2] 2026-07-02 09:40:08 | Processing Line Item File Context -> ID: Doc4666503890 for Contract Workspace: CW2240334
+[INFO]    [P2] 2026-07-02 09:40:43 | Folder ready at: Ariba_Documents/Contracts/CW2240334/Requerimientos
+[ERROR]   [P2] 2026-07-02 09:41:26 | 
+Error downloading Doc4666536331 of contract Contracts/CW2240334: 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/Doc4666536331/files?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:41:31 | API Call Rate limited. Waiting 29 seconds...
+[INFO]    [P2] 2026-07-02 09:42:12 | Folder ready at: Ariba_Documents/Contracts/CW2240009
+[INFO]    [P2] 2026-07-02 09:42:19 | Folder ready at: Ariba_Documents/Contracts/CW2240009/Contract Documents
+[INFO]    [P2] 2026-07-02 09:42:44 | Folder ready at: Ariba_Documents/Contracts/CW2240009/PDF
+[INFO]    [P2] 2026-07-02 09:43:20 | Processing Line Item File Context -> ID: Doc4552526313 for Contract Workspace: CW2240009
+[INFO]    [P2] 2026-07-02 09:43:42 | Folder ready at: Ariba_Documents/Contracts/CW2239748
+[INFO]    [P2] 2026-07-02 09:43:47 | Folder ready at: Ariba_Documents/Contracts/CW2239748/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:44:07 | Folder ready at: Ariba_Documents/Contracts/CW2239748/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:44:32 | Folder ready at: Ariba_Documents/Contracts/CW2239611
+[INFO]    [P2] 2026-07-02 09:44:38 | Folder ready at: Ariba_Documents/Contracts/CW2239611/Documentos de contrato
+[ERROR]   [P2] 2026-07-02 09:44:42 | 
+Error downloading Doc4426435201 of contract Contracts/CW2239611/Documentos de contrato: 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/Doc4426435201/files?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:44:47 | Folder ready at: Ariba_Documents/Contracts/CW2239611/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:44:53 | API Call Rate limited. Waiting 7 seconds...
+[INFO]    [P2] 2026-07-02 09:45:29 | Folder ready at: Ariba_Documents/Contracts/CW2241862
+[INFO]    [P2] 2026-07-02 09:45:35 | Folder ready at: Ariba_Documents/Contracts/CW2241862/Contract Documents
+[INFO]    [P2] 2026-07-02 09:45:59 | Folder ready at: Ariba_Documents/Contracts/CW2241862/PDF
+[INFO]    [P2] 2026-07-02 09:45:59 | Processing Line Item File Context -> ID: Doc5212293954 for Contract Workspace: CW2241862
+[INFO]    [P2] 2026-07-02 09:46:25 | Folder ready at: Ariba_Documents/Contracts/CW2241888
+[INFO]    [P2] 2026-07-02 09:46:31 | Folder ready at: Ariba_Documents/Contracts/CW2241888/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:46:54 | Folder ready at: Ariba_Documents/Contracts/CW2241888/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:47:22 | Folder ready at: Ariba_Documents/Contracts/CW2241888/Requerimientos
+[INFO]    [P2] 2026-07-02 09:47:54 | Folder ready at: Ariba_Documents/Contracts/CW2241966
+[INFO]    [P2] 2026-07-02 09:47:59 | Folder ready at: Ariba_Documents/Contracts/CW2241966/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:48:20 | Folder ready at: Ariba_Documents/Contracts/CW2241966/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:48:37 | Processing Line Item File Context -> ID: Doc5245277771 for Contract Workspace: CW2241966
+[INFO]    [P2] 2026-07-02 09:48:55 | Folder ready at: Ariba_Documents/Contracts/CW2241966/Requerimientos
+[INFO]    [P2] 2026-07-02 09:49:26 | Folder ready at: Ariba_Documents/Contracts/CW2241968
+[INFO]    [P2] 2026-07-02 09:49:32 | Folder ready at: Ariba_Documents/Contracts/CW2241968/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:49:53 | Folder ready at: Ariba_Documents/Contracts/CW2241968/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:49:59 | API Call Rate limited. Waiting 1 seconds...
+[INFO]    [P2] 2026-07-02 09:50:21 | Processing Line Item File Context -> ID: Doc5246048617 for Contract Workspace: CW2241968
+[INFO]    [P2] 2026-07-02 09:50:45 | Folder ready at: Ariba_Documents/Contracts/CW2241968/Requerimientos
+[INFO]    [P2] 2026-07-02 09:51:35 | Folder ready at: Ariba_Documents/Contracts/CW2241970
+[INFO]    [P2] 2026-07-02 09:51:41 | Folder ready at: Ariba_Documents/Contracts/CW2241970/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:52:08 | Folder ready at: Ariba_Documents/Contracts/CW2241970/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:52:30 | Processing Line Item File Context -> ID: Doc5246128585 for Contract Workspace: CW2241970
+[INFO]    [P2] 2026-07-02 09:52:46 | Folder ready at: Ariba_Documents/Contracts/CW2241970/Requerimientos
+[INFO]    [P2] 2026-07-02 09:53:31 | Folder ready at: Ariba_Documents/Contracts/CW2241972
+[INFO]    [P2] 2026-07-02 09:53:36 | Folder ready at: Ariba_Documents/Contracts/CW2241972/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:53:53 | Folder ready at: Ariba_Documents/Contracts/CW2241972/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:54:03 | Processing Line Item File Context -> ID: Doc5246128636 for Contract Workspace: CW2241972
+[INFO]    [P2] 2026-07-02 09:54:20 | Folder ready at: Ariba_Documents/Contracts/CW2241972/Requerimientos
+[INFO]    [P2] 2026-07-02 09:54:43 | Folder ready at: Ariba_Documents/Contracts/CW2241978
+[INFO]    [P2] 2026-07-02 09:54:49 | Folder ready at: Ariba_Documents/Contracts/CW2241978/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:55:07 | Folder ready at: Ariba_Documents/Contracts/CW2241978/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:55:30 | Processing Line Item File Context -> ID: Doc5247301900 for Contract Workspace: CW2241978
+[INFO]    [P2] 2026-07-02 09:55:56 | Folder ready at: Ariba_Documents/Contracts/CW2241981
+[INFO]    [P2] 2026-07-02 09:56:03 | Folder ready at: Ariba_Documents/Contracts/CW2241981/Documentos de contrato
+[INFO]    [P2] 2026-07-02 09:56:27 | Folder ready at: Ariba_Documents/Contracts/CW2241981/Contrato firmado
+[INFO]    [P2] 2026-07-02 09:56:47 | Processing Line Item File Context -> ID: Doc5247535982 for Contract Workspace: CW2241981
+[ERROR]   [P2] 2026-07-02 09:57:08 | Error fetching Contract Document details of CW2242007 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242007?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:57:14 | Error fetching Contract Document details of CW2242009 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242009?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:57:20 | Error fetching Contract Document details of CW2242037 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242037?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:57:27 | API Call Rate limited. Waiting 33 seconds...
+[ERROR]   [P2] 2026-07-02 09:58:07 | Error fetching Contract Document details of CW2242044 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242044?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:58:11 | Error fetching Contract Document details of CW2242057 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242057?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:58:16 | Error fetching Contract Document details of CW2242062 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242062?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:58:21 | API Call Rate limited. Waiting 39 seconds...
+[ERROR]   [P2] 2026-07-02 09:59:06 | Error fetching Contract Document details of CW2242027 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242027?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:59:12 | Error fetching Contract Document details of CW2242293 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242293?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 09:59:17 | Error fetching Contract Document details of CW2242745 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242745?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 09:59:23 | API Call Rate limited. Waiting 37 seconds...
+[ERROR]   [P2] 2026-07-02 10:00:01 | Error fetching Contract Document details of CW2242747 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242747?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 10:00:07 | Error fetching Contract Document details of CW2242802 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242802?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 10:00:12 | Error fetching Contract Document details of CW2242804 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242804?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 10:00:17 | API Call Rate limited. Waiting 43 seconds...
+[ERROR]   [P2] 2026-07-02 10:01:06 | Error fetching Contract Document details of CW2242810 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2242810?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 10:01:13 | Error fetching Contract Document details of CW2243182 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243182?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 10:01:20 | Error fetching Contract Document details of CW2243411 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243411?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 10:01:25 | API Call Rate limited. Waiting 35 seconds...
+[ERROR]   [P2] 2026-07-02 10:02:06 | Error fetching Contract Document details of CW2243451 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243451?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 10:02:12 | Error fetching Contract Document details of CW2243470 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243470?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 10:02:18 | Error fetching Contract Document details of CW2234340 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2234340?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 10:02:24 | API Call Rate limited. Waiting 36 seconds...
+[ERROR]   [P2] 2026-07-02 10:03:01 | Error fetching Contract Document details of CW2243578 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243578?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[ERROR]   [P2] 2026-07-02 10:03:08 | Error fetching Contract Document details of CW2243588 : 401 Client Error:  for url: https://openapi.ariba.com/api/retrieve-project-document/v1/prod/projectDocuments/CW2243588?realm=amc-T&user=914222&passwordAdapter=PasswordAdapter1
+[INFO]    [P2] 2026-07-02 10:03:08 | Contract Document Extraction Completed!
+[INFO]    [P2] 2026-07-02 10:03:08 | No. of Documents Processed: 57 for total 38 Contracts!!!
+[INFO]    [P2] 2026-07-02 10:03:08 | No. of contract error: 21
+[INFO]    [P2] 2026-07-02 10:03:08 | Documents available in SharePoint
+
+PHASE 2 COMPLETE
+DURATION : 00h 30m 28s
+
+
+================================================================================
+PHASE 3 : Uploading Documnet metadata into SQL...
+START : 2026-07-02 10:03:08
+================================================================================
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 4 : Uploading Contract Workspaces to DB
+START : 2026-07-02 10:03:08
+================================================================================
+[INFO]    [P4] 2026-07-02 10:03:08 | AribaStaging DB Connection Successful
+[SUCCESS] [P4] 2026-07-02 10:03:09 | Documents Metadata has been uploaded into SQL!
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 01s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-02 10:03:10
+DURATION : 00h 30m 40s
+================================================================================

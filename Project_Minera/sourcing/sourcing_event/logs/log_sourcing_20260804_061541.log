@@ -1,0 +1,132 @@
+================================================================================
+PROCESS STARTED : 2026-08-04 06:15:41.155389
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-08-04 06:15:41 | Run Mode: PROD
+[META] 2026-08-04 06:15:41 | Test Run: False
+[INFO]    [P0] 2026-08-04 06:15:46 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-08-04 06:15:46
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-08-04 06:15:57 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-08-04 06:15:57 | Events Ids Extracted!
+[INFO]    [P1] 2026-08-04 06:15:57 | Fetching SharePoint access token...
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 25s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_events_contents
+START : 2026-08-04 06:16:12
+================================================================================
+[SUCCESS] [P2] 2026-08-04 06:16:52 | contents_merged_processed data exported to Excel
+[SUCCESS] [P2] 2026-08-04 06:17:23 | contents_flattened_no_attachments data exported to Excel
+[INFO]    [P2] 2026-08-04 06:17:30 | Attachments pending download: 905
+[ERROR]   [P2] 2026-08-04 06:17:36 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJLz33Fz/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJLz33Fz/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000694&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-04 06:17:36 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000694; fieldId: RQAATTACH; attachmentId: AJOAAEkLJLz33Fz'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJLz33Fz] 2026-08-04 06:17:41 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ERROR]   [P2] 2026-08-04 06:17:46 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSj/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSj/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000695&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-04 06:17:46 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000695; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSj'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSj] 2026-08-04 06:17:51 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ERROR]   [P2] 2026-08-04 06:17:55 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSq/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSq/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000698&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-04 06:17:56 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000698; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSq'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSq] 2026-08-04 06:18:01 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ERROR]   [P2] 2026-08-04 06:18:06 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSx/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSx/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000699&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-04 06:18:06 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000699; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSx'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSx] 2026-08-04 06:18:11 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ERROR]   [P2] 2026-08-04 06:18:16 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJMFWv!0/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJMFWv!0/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506003101&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-04 06:18:16 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506003101; fieldId: RQAATTACH; attachmentId: AJOAAEkLJMFWv!0'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJMFWv!0] 2026-08-04 06:18:21 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ERROR]   [P2] 2026-08-04 06:18:26 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJO2eviN/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJO2eviN/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506003102&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-04 06:18:26 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506003102; fieldId: RQAATTACH; attachmentId: AJOAAEkLJO2eviN'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJO2eviN] 2026-08-04 06:18:31 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[INFO]    [P2] 2026-08-04 06:40:17 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 07:04:44 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 07:21:02 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 07:21:02 | Fetching SharePoint access token...
+[INFO]    [P2] 2026-08-04 07:28:54 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 07:53:07 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 08:17:45 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 08:26:27 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 08:26:27 | Fetching SharePoint access token...
+[ALERT]   [P2] 2026-08-04 08:41:46 | {'error': {'errorCode': 10001, 'message': 'token is expired', 'description': None}}
+[INFO]    [P2] 2026-08-04 08:41:46 | Got 401 Error, Retring with new access token
+[INFO]    [P2] 2026-08-04 08:41:50 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 09:06:18 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 09:30:43 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 09:31:35 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 09:31:35 | Fetching SharePoint access token...
+[ALERT]   [P2] 2026-08-04 09:54:45 | {'error': {'errorCode': 10001, 'message': 'token is expired', 'description': None}}
+[INFO]    [P2] 2026-08-04 09:54:45 | Got 401 Error, Retring with new access token
+[INFO]    [P2] 2026-08-04 09:54:51 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 10:19:08 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 10:36:53 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 10:36:53 | Fetching SharePoint access token...
+[INFO]    [P2] 2026-08-04 10:43:16 | Sourcing Event Access Token Fetched
+[ALERT]   [P2] 2026-08-04 11:07:19 | {'error': {'errorCode': 10001, 'message': 'token is expired', 'description': None}}
+[INFO]    [P2] 2026-08-04 11:07:19 | Got 401 Error, Retring with new access token
+[INFO]    [P2] 2026-08-04 11:07:26 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 11:32:05 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 11:42:00 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 11:42:00 | Fetching SharePoint access token...
+[INFO]    [P2] 2026-08-04 11:56:20 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 12:20:28 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 12:44:44 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 12:47:25 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 12:47:25 | Fetching SharePoint access token...
+[INFO]    [P2] 2026-08-04 13:08:52 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 13:33:32 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 13:52:54 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 13:52:54 | Fetching SharePoint access token...
+[INFO]    [P2] 2026-08-04 13:58:01 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 14:22:50 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 14:47:40 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 14:58:35 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 14:58:35 | Fetching SharePoint access token...
+[INFO]    [P2] 2026-08-04 15:12:10 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 15:36:23 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 16:01:04 | Sourcing Event Access Token Fetched
+[INFO]    [P2] 2026-08-04 16:03:41 | Access token expired or unauthorized. Refreshing token and retrying...
+[INFO]    [P2] 2026-08-04 16:03:41 | Fetching SharePoint access token...
+[INFO]    [P2] 2026-08-04 16:25:52 | Sourcing Event Access Token Fetched
+[SUCCESS] [P2] 2026-08-04 16:37:22 | sourcing_events_contents_key data exported to Excel
+
+PHASE 2 COMPLETE
+DURATION : 10h 21m 10s
+
+
+================================================================================
+PHASE 3 : Initiating KEY Layer Data Upload
+START : 2026-08-04 16:37:22
+================================================================================
+[INFO]    [P3] 2026-08-04 16:37:22 | AribaProduction DB Connection Successful
+[ERROR]   [P3] 2026-08-04 16:37:24 | Error in sourcing_events_contents Table: Execution failed on sql 'INSERT INTO sourcing_events_contents (item_id, title, event_id, project_id, alternative_id, invitation_id, supplier_display_number, buyer_display_number, parent_item, description, term_field_id, term_title, term_type, value, currency, supplier_name, supplier_organization_name, attachment_id, attachment_file_name, attachment_file_path) VALUES (:item_id, :title, :event_id, :project_id, :alternative_id, :invitation_id, :supplier_display_number, :buyer_display_number, :parent_item, :description, :term_field_id, :term_title, :term_type, :value, :currency, :supplier_name, :supplier_organization_name, :attachment_id, :attachment_file_name, :attachment_file_path)': (pyodbc.ProgrammingError) ('42000', "[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]String or binary data would be truncated in table 'AribaProduction.dbo.sourcing_events_contents', column 'invitation_id'. Truncated value: 'ID_VEGA INDUSTRIES PERU LTD. SOCIEDAD ANONIMA CERR'. (2628) (SQLParamData); [42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+[SQL: INSERT INTO sourcing_events_contents (item_id, title, event_id, project_id, alternative_id, invitation_id, supplier_display_number, buyer_display_number, parent_item, description, term_field_id, term_title, term_type, value, currency, supplier_name,  ... 6440 characters truncated ... ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (4636490845, 'Adjunte un documento en el que se detalle la logística prevista desde el sitio de producción hasta el suministro en mina para cada una de las operaci ... (123 characters truncated) ... ogístico será prestado directamente o a través de un tercero. En este último caso, señale el plazo contractual vigente con la empresa que lo ejecuta.', 'Doc5597714187', 'WS5597616066', 'ID4043076741', 'luis.vega@totalenergies.com', '4.1.2', '4.1.2', 4636490843, None, 'RQAATTACH', 'Adjunte un documento en el que se detalle la logística prevista desde el sitio de producción hasta el suministro en mina para cada una de las operaci ... (123 characters truncated) ... ogístico será prestado directamente o a través de un tercero. En este último caso, señale el plazo contractual vigente con la empresa que lo ejecuta.', 'Attachment', None, None, 'Luis Vega', 'TotalEnergies Perú ', 'AJOAAEkMPL3euDM', 'GM Peru TotalEnergies - RFP Diluyene Estrategia de Suministro y Logistica.pdf', 'https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents_Prod/Sourcing/WS5597616066/Doc5597714187/Content/GM%20Peru%20TotalEnergies%20-%20RFP%20Diluyene%20Estrategia%20de%20Suministro%20y%20Logistica.pdf', 4636490846, 'Propuesta de Valor', 'Doc5597714187', 'WS5597616066', 'ID4043124207', 'AE_GONZALO.ESCALANTE', '4.2', '4.2', 4636490842, None, None, None, None, None, None, 'GONZALO ESCALANTE', 'AE_TERPEL', None, None, None, 4636490846, 'Propuesta de Valor', 'Doc5597714187', 'WS5597616066', 'ID4035142709', 'omar.durand@brenntag.com', '4.2', '4.2', 4636490842, None ... 1980 parameters truncated ... 'RQASHORTSTRING2', 'For the proper monitoring of the test, it is essential that the supplier have technical personnel with experience in metallurgical testing. If awarded the contract, would you be able to provide qualified technical personnel to support the execution and monitoring of the test?', 'ShortText', 'Si, de ser adjudicado Magotteaux cuenta con personla calificado para la supervisión de la prueba.', None, 'Jose Martinez', 'MAGOTTEAUX PERU S.A.C.', None, None, None, 4633763398, 'For the proper monitoring of the test, it is essential that the supplier have technical personnel with experience in metallurgical testing. If awarded the contract, would you be able to provide qualified technical personnel to support the execution and monitoring of the test?', 'Doc5585554741', 'WS5480085898', 'ID3992817034', 'ID_VEGA INDUSTRIES PERU LTD. SOCIEDAD ANONIMA CERRADA', '3.3.2.2', '3.3.2.2', 4633763381, None, 'RQASHORTSTRING2', 'For the proper monitoring of the test, it is essential that the supplier have technical personnel with experience in metallurgical testing. If awarded the contract, would you be able to provide qualified technical personnel to support the execution and monitoring of the test?', 'ShortText', 'Yes.', None, 'Juan Carlos Ames', 'VEGA INDUSTRIES PERU LTD. SOCIEDAD ANONIMA CERRADA', None, None, None, 4633763398, 'For the proper monitoring of the test, it is essential that the supplier have technical personnel with experience in metallurgical testing. If awarded the contract, would you be able to provide qualified technical personnel to support the execution and monitoring of the test?', 'Doc5585554741', 'WS5480085898', 'ID3995849186', 'gabriela.hernandez@aceroschilca.com', '3.3.2.2', '3.3.2.2', 4633763381, None, 'RQASHORTSTRING2', 'For the proper monitoring of the test, it is essential that the supplier have technical personnel with experience in metallurgical testing. If awarded the contract, would you be able to provide qualified technical personnel to support the execution and monitoring of the test?', 'ShortText', 'Yes, we will work with our partner PROESMMA to develop this test.', None, 'Eliot Torres', 'ACEROS CHILCA', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/f405).
+[ERROR]   [P3] 2026-08-04 16:37:24 | Please check the error_log.txt for more details
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 02s
+
+
+================================================================================
+PHASE 4 : Convert Key Sourcing and Events Details into Excel
+START : 2026-08-04 16:37:25
+================================================================================
+[SUCCESS] [P4] 2026-08-04 16:38:07 | sourcing_events_contents_key data exported to Excel
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 42s
+
+
+================================================================================
+PROCESS FINISHED : 2026-08-04 16:38:07
+DURATION : 10h 22m 26s
+================================================================================

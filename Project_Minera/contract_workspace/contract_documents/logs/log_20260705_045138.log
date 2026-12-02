@@ -1,0 +1,55 @@
+================================================================================
+PROCESS STARTED : 2026-07-05 04:51:38.526061
+================================================================================
+[INFO]    [P0] 2026-07-05 04:51:45 | Contract Workspaces Access Token Fetched
+
+################################################################################
+HEADER : Contract Workspace Extraction Initiated
+################################################################################
+[META] 2026-07-05 04:51:45 | Run Mode: TEST
+[META] 2026-07-05 04:51:45 | Test Run: True
+
+================================================================================
+PHASE 1 : Extracting Contract Workspaces
+START : 2026-07-05 04:51:45
+================================================================================
+[INFO]    [P1] 2026-07-05 04:51:52 | Loop 1.0: 2 contracts fetched
+[SUCCESS] [P1] 2026-07-05 04:51:52 | Contract Workspace Data Extraction Completed.
+[INFO]    [P1] 2026-07-05 04:51:52 | Fetching SharePoint access token...
+
+################################################################################
+HEADER : Contract Document Object Created
+################################################################################
+[META] 2026-07-05 04:52:11 | Run Mode: TEST
+[META] 2026-07-05 04:52:11 | Test Run: True
+[WARNING]    [P1] 2026-07-05 04:52:16 | Excel file './contract_workspace/data/contract_documents_metadata.xlsx' does not exist.
+[WARNING]    [P1] 2026-07-05 04:52:16 | Excel file './contract_workspace/data/contract_documents_error.xlsx' does not exist.
+[INFO]    [P1] 2026-07-05 04:52:16 | 0 Processed Ids: set()
+[INFO]    [P1] 2026-07-05 04:52:16 | 2 Unprocessed Ids: ['CW2243578', 'CW2243588']
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 30s
+
+
+================================================================================
+PHASE 2 : Fetching Contract Documents...
+START : 2026-07-05 04:52:16
+================================================================================
+[ITEM]    [P2] [Contract: 1/2] 2026-07-05 04:52:22 | Fetching Documnets for Contract [CW2243578]
+[ERROR]   [P2] 2026-07-05 04:52:45 | 
+Error downloading Doc5711491626 of contract Contracts/CW2243578/Documentos de contrato: SharePoint session setup failed: 409
+{"error":{"code":"nameAlreadyExists","message":"A file with the same name is currently being uploaded. Change the filename and try to save again.","innerError":{"date":"2026-07-05T10:52:45","request-id":"ceede00e-12e4-43cc-be68-85bdb6807ff6","client-request-id":"ceede00e-12e4-43cc-be68-85bdb6807ff6"}}}
+[ERROR]   [P2] 2026-07-05 04:53:03 | 
+Error downloading Doc5711491628 of contract Contracts/CW2243578/Contrato firmado: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+[INFO]    [P2] 2026-07-05 04:53:03 | Refreshing authentication context for Contract Line Items API...
+[ERROR]   [P2] 2026-07-05 04:53:40 | Error fetching Contract Document details of CW2243578 : Cannot convert RuntimeError('SharePoint session setup failed: 409\n{"error":{"code":"nameAlreadyExists","message":"A file with the same name is currently being uploaded. Change the filename and try to save again.","innerError":{"date":"2026-07-05T10:52:45","request-id":"ceede00e-12e4-43cc-be68-85bdb6807ff6","client-request-id":"ceede00e-12e4-43cc-be68-85bdb6807ff6"}}}') to Excel
+[ERROR]   [P2] 2026-07-05 04:53:40 | Error in Contract Workspaces: Cannot convert ValueError('Cannot convert RuntimeError(\'SharePoint session setup failed: 409\\n{"error":{"code":"nameAlreadyExists","message":"A file with the same name is currently being uploaded. Change the filename and try to save again.","innerError":{"date":"2026-07-05T10:52:45","request-id":"ceede00e-12e4-43cc-be68-85bdb6807ff6","client-request-id":"ceede00e-12e4-43cc-be68-85bdb6807ff6"}}}\') to Excel') to Excel
+
+PHASE 2 COMPLETE
+DURATION : 00h 01m 24s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-05 04:53:40
+DURATION : 00h 02m 01s
+================================================================================

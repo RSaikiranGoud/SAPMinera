@@ -1,0 +1,61 @@
+================================================================================
+PROCESS STARTED : 2026-08-07 10:36:59.230046
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-08-07 10:36:59 | Run Mode: PROD
+[META] 2026-08-07 10:36:59 | Test Run: False
+[INFO]    [P0] 2026-08-07 10:37:08 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-08-07 10:37:08
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-08-07 10:37:19 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-08-07 10:37:19 | Events Ids Extracted!
+[INFO]    [P1] 2026-08-07 10:37:19 | Fetching SharePoint access token...
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 26s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_events_contents
+START : 2026-08-07 10:37:34
+================================================================================
+[SUCCESS] [P2] 2026-08-07 10:38:25 | contents_merged_processed data exported to Excel
+[SUCCESS] [P2] 2026-08-07 10:39:25 | contents_flattened_no_attachments data exported to Excel
+[INFO]    [P2] 2026-08-07 10:39:34 | Attachments pending download: 0
+[SUCCESS] [P2] 2026-08-07 10:40:06 | sourcing_events_contents_key data exported to Excel
+
+PHASE 2 COMPLETE
+DURATION : 00h 02m 32s
+
+
+================================================================================
+PHASE 3 : Initiating KEY Layer Data Upload
+START : 2026-08-07 10:40:06
+================================================================================
+[INFO]    [P3] 2026-08-07 10:40:06 | AribaProduction DB Connection Successful
+[SUCCESS] [P3] 2026-08-07 10:40:56 | sourcing_events_contents data loaded into sourcing_events_contents table successfully!
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 49s
+
+
+================================================================================
+PHASE 4 : Convert Key Sourcing and Events Details into Excel
+START : 2026-08-07 10:40:56
+================================================================================
+[SUCCESS] [P4] 2026-08-07 10:41:42 | sourcing_events_contents_key data exported to Excel
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 46s
+
+
+================================================================================
+PROCESS FINISHED : 2026-08-07 10:41:42
+DURATION : 00h 04m 43s
+================================================================================

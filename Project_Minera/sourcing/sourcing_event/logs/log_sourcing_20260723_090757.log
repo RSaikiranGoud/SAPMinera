@@ -1,0 +1,75 @@
+================================================================================
+PROCESS STARTED : 2026-07-23 09:07:57.361295
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-07-23 09:07:57 | Run Mode: PROD
+[META] 2026-07-23 09:07:57 | Test Run: False
+[INFO]    [P0] 2026-07-23 09:07:58 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-07-23 09:07:58
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-07-23 09:08:01 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-07-23 09:08:01 | Events Ids Extracted!
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 03s
+
+
+================================================================================
+PHASE 2 : Extrating messages of Events
+START : 2026-07-23 09:08:01
+================================================================================
+[ITEM]    [P2] [Project: 1/1 :: Event: 1/1] 2026-07-23 09:08:01 | Fetching messages Details of Event: Doc5531807385 [Project ID: WS5375058379]
+[ITEM]    [P2] [/events/Doc5531807385/messages] 2026-07-23 09:08:05 | Loop Ended: Totally 6 records fetched [Loop Count: 2.0]
+[INFO]    [P2] 2026-07-23 09:08:05 | Fetching SharePoint access token...
+
+PHASE 2 COMPLETE
+DURATION : 00h 00m 23s
+
+
+================================================================================
+PHASE 3 : Extracting Key Metrics for sourcing_events_messages
+START : 2026-07-23 09:08:25
+================================================================================
+[INFO]    [P3] 2026-07-23 09:08:25 | AJOAAGVMTGdCjQT False False
+[INFO]    [P3] 2026-07-23 09:08:56 | AJOAAGVMTGdCjJe False False
+[INFO]    [P3] 2026-07-23 09:09:31 | AJOAAGVMRqqyJCO False False
+[INFO]    [P3] 2026-07-23 09:10:00 | AJOAAGVMRqko+k7 False False
+[INFO]    [P3] 2026-07-23 09:10:37 | nan False False
+[ERROR]   [P3] 2026-07-23 09:10:43 | Error in API Endpoint /events/Doc5531807385/messages/MSG666867446/attachments/nan/content: 400 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5531807385/messages/MSG666867446/attachments/nan/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&%24top=400&%24skip=0
+[ERROR]   [P3] 2026-07-23 09:10:43 | Error Response: {'error': {'errorCode': 10166, 'description': '', 'message': 'Event message attachment not found.'}}
+[ERROR]   [P3] 2026-07-23 09:10:51 | Error: 'NoneType' object has no attribute 'raw'
+
+PHASE 3 COMPLETE
+DURATION : 00h 02m 26s
+
+
+================================================================================
+PHASE 4 : Initiating KEY Layer Data Upload
+START : 2026-07-23 09:10:51
+================================================================================
+[INFO]    [P4] 2026-07-23 09:10:51 | AribaProduction DB Connection Successful
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PHASE 5 : Convert Sourcing and Events Details into Excel
+START : 2026-07-23 09:10:51
+================================================================================
+[SUCCESS] [P5] 2026-07-23 09:10:51 | sourcing_events_messages_stg data exported to Excel
+
+PHASE 5 COMPLETE
+DURATION : 00h 00m 00s
+
+
+================================================================================
+PROCESS FINISHED : 2026-07-23 09:10:51
+DURATION : 00h 02m 54s
+================================================================================

@@ -1,0 +1,89 @@
+================================================================================
+PROCESS STARTED : 2026-08-05 05:26:59.474870
+================================================================================
+
+################################################################################
+HEADER : Sourcing Project Class Object Created
+################################################################################
+[META] 2026-08-05 05:26:59 | Run Mode: PROD
+[META] 2026-08-05 05:26:59 | Test Run: False
+[INFO]    [P0] 2026-08-05 05:27:06 | Sourcing Event Access Token Fetched
+
+================================================================================
+PHASE 1 : Extracting Event Ids
+START : 2026-08-05 05:27:06
+================================================================================
+[ITEM]    [P1] [/events/identifiers] 2026-08-05 05:27:18 | Loop Ended: Totally 299 records fetched [Loop Count: 2.0]
+[SUCCESS] [P1] 2026-08-05 05:27:18 | Events Ids Extracted!
+[INFO]    [P1] 2026-08-05 05:27:18 | Fetching SharePoint access token...
+
+PHASE 1 COMPLETE
+DURATION : 00h 00m 24s
+
+
+================================================================================
+PHASE 2 : Extracting Key Metrics for sourcing_events_contents
+START : 2026-08-05 05:27:31
+================================================================================
+[SUCCESS] [P2] 2026-08-05 05:28:10 | contents_merged_processed data exported to Excel
+[SUCCESS] [P2] 2026-08-05 05:28:50 | contents_flattened_no_attachments data exported to Excel
+[INFO]    [P2] 2026-08-05 05:28:57 | Attachments pending download: 6
+[ITEM]    [P2] [Document: 7187/6] 2026-08-05 05:28:57 | Downloading Attachment [Id: AJOAAEkLJLz33Fz]
+[ERROR]   [P2] 2026-08-05 05:29:02 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJLz33Fz/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJLz33Fz/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000694&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:29:02 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000694; fieldId: RQAATTACH; attachmentId: AJOAAEkLJLz33Fz'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJLz33Fz] 2026-08-05 05:29:08 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7192/6] 2026-08-05 05:29:08 | Downloading Attachment [Id: AJOAAEkLIwrnUSj]
+[ERROR]   [P2] 2026-08-05 05:29:13 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSj/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSj/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000695&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:29:13 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000695; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSj'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSj] 2026-08-05 05:29:19 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7197/6] 2026-08-05 05:29:19 | Downloading Attachment [Id: AJOAAEkLIwrnUSq]
+[ERROR]   [P2] 2026-08-05 05:29:24 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSq/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSq/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000698&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:29:24 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000698; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSq'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSq] 2026-08-05 05:29:29 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7202/6] 2026-08-05 05:29:29 | Downloading Attachment [Id: AJOAAEkLIwrnUSx]
+[ERROR]   [P2] 2026-08-05 05:29:34 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSx/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLIwrnUSx/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506000699&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:29:34 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506000699; fieldId: RQAATTACH; attachmentId: AJOAAEkLIwrnUSx'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLIwrnUSx] 2026-08-05 05:29:39 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7212/6] 2026-08-05 05:29:39 | Downloading Attachment [Id: AJOAAEkLJMFWv!0]
+[ERROR]   [P2] 2026-08-05 05:29:44 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJMFWv!0/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJMFWv!0/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506003101&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:29:44 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506003101; fieldId: RQAATTACH; attachmentId: AJOAAEkLJMFWv!0'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJMFWv!0] 2026-08-05 05:29:50 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[ITEM]    [P2] [Document: 7217/6] 2026-08-05 05:29:50 | Downloading Attachment [Id: AJOAAEkLJO2eviN]
+[ERROR]   [P2] 2026-08-05 05:29:54 | Error in API Endpoint /events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJO2eviN/content: 404 Client Error:  for url: https://openapi.ariba.com/api/sourcing-event/v2/prod/events/Doc5321714614/supplierBids/jose.cardenas1@valero.com/attachments/AJOAAEkLJO2eviN/content?realm=amc&user=914222&passwordAdapter=PasswordAdapter1&itemId=4506003102&fieldId=RQAATTACH&%24top=400&%24skip=0
+[ERROR]   [P2] 2026-08-05 05:29:54 | Error Response: {'error': {'errorCode': 10021, 'description': '', 'message': 'No attachment found. for itemId: 4506003102; fieldId: RQAATTACH; attachmentId: AJOAAEkLJO2eviN'}}
+[ERROR]   [P2] [attachment_id=AJOAAEkLJO2eviN] 2026-08-05 05:29:59 | Attachment download failed: 'NoneType' object has no attribute 'raw'
+[SUCCESS] [P2] 2026-08-05 05:30:22 | sourcing_events_contents_key data exported to Excel
+
+PHASE 2 COMPLETE
+DURATION : 00h 02m 50s
+
+
+================================================================================
+PHASE 3 : Initiating KEY Layer Data Upload
+START : 2026-08-05 05:30:22
+================================================================================
+[INFO]    [P3] 2026-08-05 05:30:22 | AribaProduction DB Connection Successful
+[ERROR]   [P3] 2026-08-05 05:30:56 | Error in sourcing_events_contents Table: Execution failed on sql 'INSERT INTO sourcing_events_contents (item_id, title, event_id, project_id, alternative_id, invitation_id, supplier_display_number, buyer_display_number, parent_item, description, term_field_id, term_title, term_type, value, currency, supplier_name, supplier_organization_name, attachment_id, attachment_file_name, attachment_file_path) VALUES (:item_id, :title, :event_id, :project_id, :alternative_id, :invitation_id, :supplier_display_number, :buyer_display_number, :parent_item, :description, :term_field_id, :term_title, :term_type, :value, :currency, :supplier_name, :supplier_organization_name, :attachment_id, :attachment_file_name, :attachment_file_path)': (pyodbc.IntegrityError) ('23000', "[23000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'title', table 'AribaProduction.dbo.sourcing_events_contents'; column does not allow nulls. INSERT fails. (515) (SQLParamData); [23000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+[SQL: INSERT INTO sourcing_events_contents (item_id, title, event_id, project_id, alternative_id, invitation_id, supplier_display_number, buyer_display_number, parent_item, description, term_field_id, term_title, term_type, value, currency, supplier_name,  ... 6440 characters truncated ... ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?), (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: (814186615, 'Tricone Bit - 9"', 'Doc1577084159', 'WS1390847861', 'ID997638149', 'jeanpauldroguett@mincon.com', '4.3.3.3', '4.3.3.3', 814186607, 'Tricone Bit with 9" Diameter  \n   \nPin Connection: 4 1/2" in API Regular  \n Gage Inserts: 53  \nTotal Inserts: 154  \nBack Row: SRT  \nGage Row: C ... (151 characters truncated) ... cs:  \n - Rotary Speed: 70-120 RPM  \n - Max Pulldown: 45,000 lbs  \n - Make-up Torque: 12,000 - 16,000 ft-Lbs\n \nIADC: 532  \n   \nTungsten Inserts', 'RITAATTACHIFZ000001', 'Data Sheet', 'Attachment', None, None, 'JEAN PAUL DROGUETT', 'MINCON S.A.C.', 'AJOAAEkBQ6fNWZh', '9XP51 Bit.pdf', 'https://americasmining.sharepoint.com/sites/RIA/2026/Ariba_Documents_Prod/Sourcing/WS1390847861/Doc1577084159/Content/9XP51%20Bit.pdf', 814186615, 'Tricone Bit - 9"', 'Doc1577084159', 'WS1390847861', 'ID997638149', 'jeanpauldroguett@mincon.com', '4.3.3.3', '4.3.3.3', 814186607, 'Tricone Bit with 9" Diameter  \n   \nPin Connection: 4 1/2" in API Regular  \n Gage Inserts: 53  \nTotal Inserts: 154  \nBack Row: SRT  \nGage Row: C ... (151 characters truncated) ... cs:  \n - Rotary Speed: 70-120 RPM  \n - Max Pulldown: 45,000 lbs  \n - Make-up Torque: 12,000 - 16,000 ft-Lbs\n \nIADC: 532  \n   \nTungsten Inserts', 'RITAINTEGERIFZ000001', 'Guaranteed Meters of Drilling', 'WholeNumber', '1580', None, 'JEAN PAUL DROGUETT', 'MINCON S.A.C.', None, None, None, 768139377, 'Introduction', 'Doc1533766914', 'WS1390847861', None, None, '1', '1', 768139375, '<p style="text-align: left; text-indent: 0in; language: es-PE;">Dear Supplier,</p><p style="text-align: left; text-indent: 0in; language: es-PE;">\nG ... (2338 characters truncated) ... e Crosby        \n                                                                                                  AMC Strategic Sourcing Leader</p>' ... 1980 parameters truncated ... None, None, None, None, None, 'EDUARDO CHAVEZ', 'ALMACENADORA DE GAS WINDSTAR S.A. DE C.V.', None, None, None, 1742800656, 'Company Name', 'Doc2486026223', 'WS2224045763', 'ID1378461279', 'MARIA DEL ROSARIO ZAVALA ROSAS', '3.2.1.1.1', '3.2.1.1.1', 1742800655, None, 'RQASHORTSTRING2', 'Company Name', 'ShortText', 'RIVERA GAS TRANSPORTADORA SA DE CV', None, 'MARIA ROSAS', 'RIVERA GAS S.A. de C.V.', None, None, None, 1742800656, 'Company Name', 'Doc2486026223', 'WS2224045763', 'ID1382692087', 'JOSE ALBERTO MARTINEZ RODRIGUEZ.', '3.2.1.1.1', '3.2.1.1.1', 1742800655, None, 'RQASHORTSTRING2', 'Company Name', 'ShortText', 'GAS TOMZA DE MEXICO, S.A. DE C.V.', None, 'JOSE ALBERTO MARTINEZ RODRIGUEZ', 'HIDRO GAS DE AGUA PRIETA, S.A. DE C.V.', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj).
+[ERROR]   [P3] 2026-08-05 05:30:56 | Please check the error_log.txt for more details
+
+PHASE 3 COMPLETE
+DURATION : 00h 00m 33s
+
+
+================================================================================
+PHASE 4 : Convert Key Sourcing and Events Details into Excel
+START : 2026-08-05 05:30:56
+================================================================================
+[SUCCESS] [P4] 2026-08-05 05:31:19 | sourcing_events_contents_key data exported to Excel
+
+PHASE 4 COMPLETE
+DURATION : 00h 00m 23s
+
+
+================================================================================
+PROCESS FINISHED : 2026-08-05 05:31:19
+DURATION : 00h 04m 20s
+================================================================================
